@@ -1,8 +1,8 @@
- /* ms.morimoto <Laforet Pario <parioetlaforet@gmail.com>  */
 
-	 /*2026年11月25日 15:22*/
 
-    /* parioetlaforet@Gmail.com  M.morimoto   11_25_2026  */
+    /* parioetlaforet@Gmail.com  M.morimoto  ms.morimoto <ms.morimoto@suido.city.kyoto.lg.jp>	2026年11月30日 15:36
+To: parioetlaforet@gmail.com
+ 11_18_2026  */
 // ======================================================================
 // 【第1章：基盤環境・幾何座標・システム設定 (Environment & Layout)】
 // 2D作業キャンバス寸法、グリッド吸着ピッチ、3Dビューア基本定数
@@ -1035,6 +1035,48 @@ const MOLECULE_DB = [
       ]
     }
   },
+
+{
+    id: "C6H6",
+    formula: "C6H6",
+    name: "ベンゼン (Benzene)",
+    geometry: "正六角形平面構造 (6π電子芳香族)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "6個の炭素原子が正六角形に結合した最も基本的な芳香族炭化水素だ。6個のπ電子が環全体に非局在化しており、高い共鳴安定性を持つ。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "H", x: 2.48, y: 0.00, z: 0.00 },
+        { type: "H", x: 1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -2.48, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 }
+      ]
+    }
+  },
+
+
+
   {
     id: "C10H8",
     formula: "C10H8",
@@ -3104,7 +3146,7 @@ const MOLECULE_DB = [
   {
     id: "C2H6",
     formula: "C2H6",
-    name: "エタン (Ethylene)",
+    name: "エタン (Ethane)",
     geometry: "二重四面体・ねじれ形配置",
     signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
     desc: "天然ガスに含まれる第2の炭化水素で、プラスチック原料であるエチレンの供給源だ。中央のC-C単結合は軸回転でき、電子雲の反発を避けるためプロペラのようにねじれて安定する。",
@@ -4431,7 +4473,1155 @@ const MOLECULE_DB = [
     }
   },
 
+{
+    id: "C4H9NO3",
+    formula: "C4H9NO3",
+    name: "トレオニン (Threonine)",
+    geometry: "主鎖アミノ酸骨格 + 1-ヒドロキシエチル側鎖",
+    signature: "C(C-1,C-1,H-1,N-1)|C(C-1,C-1,H-1,O-1)|C(C-1,H-1,H-1,H-1)|C(C-1,O-1,O-2)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(N-1)|H(N-1)|H(O-1)|H(O-1)|N(C-1,H-1,H-1)|O(C-1,H-1)|O(C-1,H-1)|O(C-2)",
+    desc: "側鎖にヒドロキシ基(-OH)とメチル基を持つ必須アミノ酸だ。セリンと並ぶ代表的なリン酸化サイトであり、タンパク質の立体構造や免疫関連タンパク質の機能にも関わる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "N", x: 0.00, y: -1.42, z: 0.00 },
+        { type: "C", x: 1.32, y: 0.72, z: 0.00 },
+        { type: "C", x: -1.32, y: 0.72, z: 0.00 },
+        { type: "H", x: 0.00, y: 0.42, z: 1.01 },
+        { type: "H", x: 0.88, y: -1.90, z: 0.00 },
+        { type: "H", x: -0.84, y: -1.94, z: 0.00 },
+        { type: "O", x: 2.38, y: 0.12, z: 0.00 },
+        { type: "O", x: 1.24, y: 2.06, z: 0.00 },
+        { type: "O", x: -1.32, y: 2.12, z: 0.00 },
+        { type: "C", x: -2.56, y: 0.12, z: 0.00 },
+        { type: "H", x: -1.32, y: 0.42, z: -1.04 },
+        { type: "H", x: 2.08, y: 2.51, z: 0.00 },
+        { type: "H", x: -2.22, y: 2.51, z: 0.00 },
+        { type: "H", x: -3.45, y: 0.74, z: 0.00 },
+        { type: "H", x: -2.58, y: -0.51, z: 0.89 },
+        { type: "H", x: -2.58, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 7, order: 2 },
+        { from: 2, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 8, to: 12, order: 1 },
+        { from: 9, to: 13, order: 1 },
+        { from: 10, to: 14, order: 1 },
+        { from: 10, to: 15, order: 1 },
+        { from: 10, to: 16, order: 1 }
+      ]
+    }
+  },
 
+{
+    id: "C4H9NO2",
+    formula: "C4H9NO2",
+    name: "GABA / γ-アミノ酪酸 (GABA)",
+    geometry: "柔軟な直鎖γ-アミノ酸骨格 (アミノ基 + 酪酸鎖)",
+    signature: "C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,N-1)|C(C-1,O-1,O-2)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(N-1)|H(N-1)|H(O-1)|N(C-1,H-1,H-1)|O(C-1,H-1)|O(C-2)",
+    desc: "中枢神経系で働く代表的な抑制性神経伝達物質だ。グルタミン酸から作られ、神経の過剰な興奮を抑えてリラックスや睡眠調節などに関わり、食品成分としても親しまれている。",
+    model3D: {
+      atoms: [
+        { type: "N", x: -2.45, y: 0.25, z: 0.00 },
+        { type: "C", x: -1.25, y: -0.55, z: 0.00 },
+        { type: "C", x: 0.00, y: 0.25, z: 0.00 },
+        { type: "C", x: 1.25, y: -0.55, z: 0.00 },
+        { type: "C", x: 2.50, y: 0.25, z: 0.00 },
+        { type: "O", x: 2.50, y: 1.48, z: 0.00 },
+        { type: "O", x: 3.60, y: -0.45, z: 0.00 },
+        { type: "H", x: -3.28, y: -0.32, z: 0.00 },
+        { type: "H", x: -2.45, y: 0.85, z: 0.82 },
+        { type: "H", x: -1.25, y: -1.18, z: 0.89 },
+        { type: "H", x: -1.25, y: -1.18, z: -0.89 },
+        { type: "H", x: 0.00, y: 0.88, z: 0.89 },
+        { type: "H", x: 0.00, y: 0.88, z: -0.89 },
+        { type: "H", x: 1.25, y: -1.18, z: 0.89 },
+        { type: "H", x: 1.25, y: -1.18, z: -0.89 },
+        { type: "H", x: 4.35, y: 0.15, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 4, to: 6, order: 1 },
+        { from: 0, to: 7, order: 1 },
+        { from: 0, to: 8, order: 1 },
+        { from: 1, to: 9, order: 1 },
+        { from: 1, to: 10, order: 1 },
+        { from: 2, to: 11, order: 1 },
+        { from: 2, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 },
+        { from: 3, to: 14, order: 1 },
+        { from: 6, to: 15, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "C4H4O4",
+    formula: "C4H4O4",
+    name: "フマル酸 (Fumaric Acid)",
+    geometry: "トランス不飽和ジカルボン酸骨格 (C=C二重結合)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,O-1,O-2)|C(C-1,O-1,O-2)|H(C-1)|H(C-1)|H(O-1)|H(O-1)|O(C-1,H-1)|O(C-1,H-1)|O(C-2)|O(C-2)",
+    desc: "クエン酸回路(TCAサイクル)や尿素回路の中間体として働く不飽和ジカルボン酸だ。コハク酸の酸化で生じ、さらにリンゴ酸へと変換されるエネルギー代謝の要の一つであり、酸味料などにも利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.85, y: 0.25, z: 0.00 },
+        { type: "C", x: -0.67, y: -0.45, z: 0.00 },
+        { type: "C", x: 0.67, y: 0.45, z: 0.00 },
+        { type: "C", x: 1.85, y: -0.25, z: 0.00 },
+        { type: "O", x: -1.85, y: 1.48, z: 0.00 },
+        { type: "O", x: -2.98, y: -0.45, z: 0.00 },
+        { type: "H", x: -0.67, y: -1.53, z: 0.00 },
+        { type: "H", x: 0.67, y: 1.53, z: 0.00 },
+        { type: "O", x: 1.85, y: -1.48, z: 0.00 },
+        { type: "O", x: 2.98, y: 0.45, z: 0.00 },
+        { type: "H", x: -3.72, y: 0.18, z: 0.00 },
+        { type: "H", x: 3.72, y: -0.18, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 4, order: 2 },
+        { from: 0, to: 5, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 3, to: 8, order: 2 },
+        { from: 3, to: 9, order: 1 },
+        { from: 5, to: 10, order: 1 },
+        { from: 9, to: 11, order: 1 }
+      ]
+    }
+  },
+
+
+{
+    id: "C3H8",
+    formula: "C3H8",
+    name: "プロパン (Propane)",
+    geometry: "鎖式飽和炭化水素 (sp3ジグザグ構造)",
+    signature: "C(C-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "炭素原子3個が単結合で連なった直鎖アルカンだ。常温常圧では無色の気体であり、加圧して液化しやすい性質からLPガス（プロパンガス）の主成分として広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.26, y: -0.44, z: 0.00 },
+        { type: "C", x: 0.00, y: 0.45, z: 0.00 },
+        { type: "C", x: 1.26, y: -0.44, z: 0.00 },
+        { type: "H", x: -2.15, y: 0.19, z: 0.00 },
+        { type: "H", x: -1.26, y: -1.07, z: 0.89 },
+        { type: "H", x: -1.26, y: -1.07, z: -0.89 },
+        { type: "H", x: 0.00, y: 1.08, z: 0.89 },
+        { type: "H", x: 0.00, y: 1.08, z: -0.89 },
+        { type: "H", x: 2.15, y: 0.19, z: 0.00 },
+        { type: "H", x: 1.26, y: -1.07, z: 0.89 },
+        { type: "H", x: 1.26, y: -1.07, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C6H14",
+    formula: "C6H14",
+    name: "ヘキサン (Hexane)",
+    geometry: "直鎖飽和炭化水素 (オールトランス・ジグザグ構造)",
+    signature: "C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "炭素原子6個が直鎖状に連なったアルカンだ。極性が極めて低い無色の揮発性液体で、油脂の抽出や有機合成における代表的な無極性溶媒として用いられる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -3.15, y: -0.45, z: 0.00 },
+        { type: "C", x: -1.89, y: 0.45, z: 0.00 },
+        { type: "C", x: -0.63, y: -0.45, z: 0.00 },
+        { type: "C", x: 0.63, y: 0.45, z: 0.00 },
+        { type: "C", x: 1.89, y: -0.45, z: 0.00 },
+        { type: "C", x: 3.15, y: 0.45, z: 0.00 },
+        { type: "H", x: -4.04, y: 0.18, z: 0.00 },
+        { type: "H", x: -3.15, y: -1.08, z: 0.89 },
+        { type: "H", x: -3.15, y: -1.08, z: -0.89 },
+        { type: "H", x: -1.89, y: 1.08, z: 0.89 },
+        { type: "H", x: -1.89, y: 1.08, z: -0.89 },
+        { type: "H", x: -0.63, y: -1.08, z: 0.89 },
+        { type: "H", x: -0.63, y: -1.08, z: -0.89 },
+        { type: "H", x: 0.63, y: 1.08, z: 0.89 },
+        { type: "H", x: 0.63, y: 1.08, z: -0.89 },
+        { type: "H", x: 1.89, y: -1.08, z: 0.89 },
+        { type: "H", x: 1.89, y: -1.08, z: -0.89 },
+        { type: "H", x: 4.04, y: -0.18, z: 0.00 },
+        { type: "H", x: 3.15, y: 1.08, z: 0.89 },
+        { type: "H", x: 3.15, y: 1.08, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 0, to: 7, order: 1 },
+        { from: 0, to: 8, order: 1 },
+        { from: 1, to: 9, order: 1 },
+        { from: 1, to: 10, order: 1 },
+        { from: 2, to: 11, order: 1 },
+        { from: 2, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 },
+        { from: 3, to: 14, order: 1 },
+        { from: 4, to: 15, order: 1 },
+        { from: 4, to: 16, order: 1 },
+        { from: 5, to: 17, order: 1 },
+        { from: 5, to: 18, order: 1 },
+        { from: 5, to: 19, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C6H12",
+    formula: "C6H12",
+    name: "シクロヘキサン (Cyclohexane)",
+    geometry: "六員環脂環式飽和構造 (イス型配座)",
+    signature: "C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "6個の炭素原子が単結合で環状に結ばれた代表的なシクロアルカンだ。結合角ひずみとねじれひずみを完全に解消した「イス型配座」をとることで極めて安定している。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.45, y: 0.00, z: 0.25 },
+        { type: "C", x: 0.73, y: 1.26, z: -0.25 },
+        { type: "C", x: -0.73, y: 1.26, z: 0.25 },
+        { type: "C", x: -1.45, y: 0.00, z: -0.25 },
+        { type: "C", x: -0.73, y: -1.26, z: 0.25 },
+        { type: "C", x: 0.73, y: -1.26, z: -0.25 },
+        { type: "H", x: 1.45, y: 0.00, z: 1.34 },
+        { type: "H", x: 0.73, y: 1.26, z: -1.34 },
+        { type: "H", x: -0.73, y: 1.26, z: 1.34 },
+        { type: "H", x: -1.45, y: 0.00, z: -1.34 },
+        { type: "H", x: -0.73, y: -1.26, z: 1.34 },
+        { type: "H", x: 0.73, y: -1.26, z: -1.34 },
+        { type: "H", x: 2.48, y: 0.00, z: -0.11 },
+        { type: "H", x: 1.24, y: 2.15, z: 0.11 },
+        { type: "H", x: -1.24, y: 2.15, z: -0.11 },
+        { type: "H", x: -2.48, y: 0.00, z: 0.11 },
+        { type: "H", x: -1.24, y: -2.15, z: -0.11 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.11 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 0, to: 12, order: 1 },
+        { from: 1, to: 13, order: 1 },
+        { from: 2, to: 14, order: 1 },
+        { from: 3, to: 15, order: 1 },
+        { from: 4, to: 16, order: 1 },
+        { from: 5, to: 17, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "C10H18",
+    formula: "C10H18",
+    name: "デカヒドロナフタレン (Decalin)",
+    geometry: "縮合二環式飽和炭化水素 (トランス-イス型配座)",
+    signature: "C(C-1,C-1,C-1,H-1)|C(C-1,C-1,C-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "ナフタレンに水素を完全付加して得られる二環式飽和炭化水素（通称デカリン）だ。2つのイス型シクロヘキサン環が縮合したトランス体は極めて高い構造安定性を持つ。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.52, y: -0.73, z: -0.25 },
+        { type: "C", x: -2.52, y: 0.73, z: 0.25 },
+        { type: "C", x: -1.26, y: 1.46, z: -0.25 },
+        { type: "C", x: 0.00, y: 0.73, z: 0.25 },
+        { type: "C", x: 0.00, y: -0.73, z: -0.25 },
+        { type: "C", x: -1.26, y: -1.46, z: 0.25 },
+        { type: "C", x: 1.26, y: 1.46, z: -0.25 },
+        { type: "C", x: 2.52, y: 0.73, z: 0.25 },
+        { type: "C", x: 2.52, y: -0.73, z: -0.25 },
+        { type: "C", x: 1.26, y: -1.46, z: 0.25 },
+        { type: "H", x: 0.00, y: 0.73, z: 1.34 },
+        { type: "H", x: 0.00, y: -0.73, z: -1.34 },
+        { type: "H", x: -2.52, y: -0.73, z: -1.34 },
+        { type: "H", x: -3.41, y: -1.24, z: 0.11 },
+        { type: "H", x: -2.52, y: 0.73, z: 1.34 },
+        { type: "H", x: -3.41, y: 1.24, z: -0.11 },
+        { type: "H", x: -1.26, y: 1.46, z: -1.34 },
+        { type: "H", x: -1.26, y: 2.49, z: 0.11 },
+        { type: "H", x: -1.26, y: -1.46, z: 1.34 },
+        { type: "H", x: -1.26, y: -2.49, z: -0.11 },
+        { type: "H", x: 1.26, y: 1.46, z: -1.34 },
+        { type: "H", x: 1.26, y: 2.49, z: 0.11 },
+        { type: "H", x: 2.52, y: 0.73, z: 1.34 },
+        { type: "H", x: 3.41, y: 1.24, z: -0.11 },
+        { type: "H", x: 2.52, y: -0.73, z: -1.34 },
+        { type: "H", x: 3.41, y: -1.24, z: 0.11 },
+        { type: "H", x: 1.26, y: -1.46, z: 1.34 },
+        { type: "H", x: 1.26, y: -2.49, z: -0.11 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 1 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 4, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 0, to: 12, order: 1 },
+        { from: 0, to: 13, order: 1 },
+        { from: 1, to: 14, order: 1 },
+        { from: 1, to: 15, order: 1 },
+        { from: 2, to: 16, order: 1 },
+        { from: 2, to: 17, order: 1 },
+        { from: 5, to: 18, order: 1 },
+        { from: 5, to: 19, order: 1 },
+        { from: 6, to: 20, order: 1 },
+        { from: 6, to: 21, order: 1 },
+        { from: 7, to: 22, order: 1 },
+        { from: 7, to: 23, order: 1 },
+        { from: 8, to: 24, order: 1 },
+        { from: 8, to: 25, order: 1 },
+        { from: 9, to: 26, order: 1 },
+        { from: 9, to: 27, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C7H8",
+    formula: "C7H8",
+    name: "トルエン (Toluene)",
+    geometry: "一置換芳香族炭化水素 (ベンゼン環＋メチル基)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "ベンゼン環の水素原子1個がメチル基に置換された最も代表的な芳香族炭化水素だ。工業的な有機溶媒や化学製品の原料として極めて広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 2.91, y: 0.00, z: 0.00 },
+        { type: "H", x: 1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -2.48, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 3.27, y: 1.03, z: 0.00 },
+        { type: "H", x: 3.27, y: -0.51, z: 0.89 },
+        { type: "H", x: 3.27, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 6, to: 12, order: 1 },
+        { from: 6, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C8H10",
+    formula: "C8H10",
+    name: "p-キシレン (p-Xylene)",
+    geometry: "パラ位二置換芳香族炭化水素 (高対称構造)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "ベンゼン環の対向する位置（パラ位）に2つのメチル基が結合した分子だ。高い対称性ゆえ結晶化しやすく、ペットボトルの原料となるテレフタル酸の出発物質として重要だ。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 2.91, y: 0.00, z: 0.00 },
+        { type: "C", x: -2.91, y: 0.00, z: 0.00 },
+        { type: "H", x: 1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 3.27, y: 1.03, z: 0.00 },
+        { type: "H", x: 3.27, y: -0.51, z: 0.89 },
+        { type: "H", x: 3.27, y: -0.51, z: -0.89 },
+        { type: "H", x: -3.27, y: -1.03, z: 0.00 },
+        { type: "H", x: -3.27, y: 0.51, z: 0.89 },
+        { type: "H", x: -3.27, y: 0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 6, to: 12, order: 1 },
+        { from: 6, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 7, to: 15, order: 1 },
+        { from: 7, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "C9H12",
+    formula: "C9H12",
+    name: "クメン (Cumene)",
+    geometry: "一置換芳香族炭化水素 (ベンゼン環＋イソプロピル基)",
+    signature: "C(C-1,C-1,C-1,H-1)|C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "ベンゼン環にイソプロピル基が結合した芳香族炭化水素だ。クメン法によってフェノールとアセトンを同時に工業生産するための極めて重要な中間原料として知られる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 2.91, y: 0.00, z: 0.00 },
+        { type: "C", x: 3.42, y: 1.26, z: 0.72 },
+        { type: "C", x: 3.42, y: -1.26, z: 0.72 },
+        { type: "H", x: 1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -2.48, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 3.27, y: 0.00, z: -1.03 },
+        { type: "H", x: 4.51, y: 1.26, z: 0.72 },
+        { type: "H", x: 3.06, y: 2.15, z: 0.21 },
+        { type: "H", x: 3.06, y: 1.26, z: 1.75 },
+        { type: "H", x: 4.51, y: -1.26, z: 0.72 },
+        { type: "H", x: 3.06, y: -2.15, z: 0.21 },
+        { type: "H", x: 3.06, y: -1.26, z: 1.75 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 6, to: 8, order: 1 },
+        { from: 1, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 5, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 7, to: 15, order: 1 },
+        { from: 7, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 },
+        { from: 8, to: 19, order: 1 },
+        { from: 8, to: 20, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C12H10",
+    formula: "C12H10",
+    name: "ビフェニル (Biphenyl)",
+    geometry: "二環連結芳香族構造 (ねじれ二面角配座)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "2つのベンゼン環が単結合で直接結ばれた芳香族炭化水素だ。オルト位の水素同士の立体反発を避けるため、2つの環が互いにねじれた立体配座をとる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.74, y: 0.00, z: 0.00 },
+        { type: "C", x: -1.44, y: 1.21, z: 0.00 },
+        { type: "C", x: -2.84, y: 1.21, z: 0.00 },
+        { type: "C", x: -3.54, y: 0.00, z: 0.00 },
+        { type: "C", x: -2.84, y: -1.21, z: 0.00 },
+        { type: "C", x: -1.44, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.74, y: 0.00, z: 0.00 },
+        { type: "C", x: 1.44, y: 0.86, z: 0.86 },
+        { type: "C", x: 2.84, y: 0.86, z: 0.86 },
+        { type: "C", x: 3.54, y: 0.00, z: 0.00 },
+        { type: "C", x: 2.84, y: -0.86, z: -0.86 },
+        { type: "C", x: 1.44, y: -0.86, z: -0.86 },
+        { type: "H", x: -0.90, y: 2.15, z: 0.00 },
+        { type: "H", x: -3.38, y: 2.15, z: 0.00 },
+        { type: "H", x: -4.62, y: 0.00, z: 0.00 },
+        { type: "H", x: -3.38, y: -2.15, z: 0.00 },
+        { type: "H", x: -0.90, y: -2.15, z: 0.00 },
+        { type: "H", x: 0.90, y: 1.52, z: 1.52 },
+        { type: "H", x: 3.38, y: 1.52, z: 1.52 },
+        { type: "H", x: 4.62, y: 0.00, z: 0.00 },
+        { type: "H", x: 3.38, y: -1.52, z: -1.52 },
+        { type: "H", x: 0.90, y: -1.52, z: -1.52 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 6, to: 7, order: 2 },
+        { from: 7, to: 8, order: 1 },
+        { from: 8, to: 9, order: 2 },
+        { from: 9, to: 10, order: 1 },
+        { from: 10, to: 11, order: 2 },
+        { from: 11, to: 6, order: 1 },
+        { from: 1, to: 12, order: 1 },
+        { from: 2, to: 13, order: 1 },
+        { from: 3, to: 14, order: 1 },
+        { from: 4, to: 15, order: 1 },
+        { from: 5, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 },
+        { from: 9, to: 19, order: 1 },
+        { from: 10, to: 20, order: 1 },
+        { from: 11, to: 21, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "C3H8O_1PROPANOL",
+    formula: "C3H8O",
+    name: "1-プロパノール (1-Propanol)",
+    geometry: "直鎖第一級アルコール (sp3ジグザグ構造)",
+    signature: "C(C-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,H-1)",
+    desc: "炭素数3の直鎖末端にヒドロキシ基が結合した第一級アルコールだ。水にも有機溶媒にもよく溶け、樹脂や塗料の溶剤、化学合成の中間体として広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.89, y: -0.45, z: 0.00 },
+        { type: "C", x: -0.63, y: 0.45, z: 0.00 },
+        { type: "C", x: 0.63, y: -0.45, z: 0.00 },
+        { type: "O", x: 1.80, y: 0.37, z: 0.00 },
+        { type: "H", x: -2.78, y: 0.18, z: 0.00 },
+        { type: "H", x: -1.89, y: -1.08, z: 0.89 },
+        { type: "H", x: -1.89, y: -1.08, z: -0.89 },
+        { type: "H", x: -0.63, y: 1.08, z: 0.89 },
+        { type: "H", x: -0.63, y: 1.08, z: -0.89 },
+        { type: "H", x: 0.63, y: -1.08, z: 0.89 },
+        { type: "H", x: 0.63, y: -1.08, z: -0.89 },
+        { type: "H", x: 2.58, y: -0.19, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C4H10O_TBUTANOL",
+    formula: "C4H10O",
+    name: "2-メチル-2-プロパノール (tert-Butanol)",
+    geometry: "分岐第三級アルコール (正四面体球状構造)",
+    signature: "C(C-1,C-1,C-1,O-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,H-1)",
+    desc: "中心炭素に3つのメチル基と1つのヒドロキシ基が結合した最も単純な第三級アルコールだ。球に近い高い対称性を持つため、ブタノール異性体の中で唯一常温付近で固体になる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "C", x: 1.45, y: -0.51, z: 0.00 },
+        { type: "C", x: -0.73, y: -0.51, z: 1.26 },
+        { type: "C", x: -0.73, y: -0.51, z: -1.26 },
+        { type: "O", x: 0.00, y: 1.43, z: 0.00 },
+        { type: "H", x: 1.45, y: -1.60, z: 0.00 },
+        { type: "H", x: 1.97, y: -0.15, z: 0.89 },
+        { type: "H", x: 1.97, y: -0.15, z: -0.89 },
+        { type: "H", x: -0.73, y: -1.60, z: 1.26 },
+        { type: "H", x: -1.75, y: -0.15, z: 1.26 },
+        { type: "H", x: -0.21, y: -0.15, z: 2.15 },
+        { type: "H", x: -0.73, y: -1.60, z: -1.26 },
+        { type: "H", x: -1.75, y: -0.15, z: -1.26 },
+        { type: "H", x: -0.21, y: -0.15, z: -2.15 },
+        { type: "H", x: 0.91, y: 1.75, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 },
+        { from: 4, to: 14, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C5H12O_1PENTANOL",
+    formula: "C5H12O",
+    name: "1-ペンタノール (1-Pentanol)",
+    geometry: "直鎖第一級アルコール (sp3ジグザグ構造)",
+    signature: "C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,H-1)",
+    desc: "炭素数5の直鎖アルコール（アミルアルコールの一種）だ。炭素鎖が長くなることで疎水性が増し、水にはわずかしか溶けなくなる。香料エステルの原料や溶剤に用いられる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -3.15, y: -0.45, z: 0.00 },
+        { type: "C", x: -1.89, y: 0.45, z: 0.00 },
+        { type: "C", x: -0.63, y: -0.45, z: 0.00 },
+        { type: "C", x: 0.63, y: 0.45, z: 0.00 },
+        { type: "C", x: 1.89, y: -0.45, z: 0.00 },
+        { type: "O", x: 3.06, y: 0.37, z: 0.00 },
+        { type: "H", x: -4.04, y: 0.18, z: 0.00 },
+        { type: "H", x: -3.15, y: -1.08, z: 0.89 },
+        { type: "H", x: -3.15, y: -1.08, z: -0.89 },
+        { type: "H", x: -1.89, y: 1.08, z: 0.89 },
+        { type: "H", x: -1.89, y: 1.08, z: -0.89 },
+        { type: "H", x: -0.63, y: -1.08, z: 0.89 },
+        { type: "H", x: -0.63, y: -1.08, z: -0.89 },
+        { type: "H", x: 0.63, y: 1.08, z: 0.89 },
+        { type: "H", x: 0.63, y: 1.08, z: -0.89 },
+        { type: "H", x: 1.89, y: -1.08, z: 0.89 },
+        { type: "H", x: 1.89, y: -1.08, z: -0.89 },
+        { type: "H", x: 3.84, y: -0.19, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 0, to: 7, order: 1 },
+        { from: 0, to: 8, order: 1 },
+        { from: 1, to: 9, order: 1 },
+        { from: 1, to: 10, order: 1 },
+        { from: 2, to: 11, order: 1 },
+        { from: 2, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 },
+        { from: 3, to: 14, order: 1 },
+        { from: 4, to: 15, order: 1 },
+        { from: 4, to: 16, order: 1 },
+        { from: 5, to: 17, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "C3H8O3_GLYCEROL",
+    formula: "C3H8O3",
+    name: "グリセリン (Glycerol)",
+    geometry: "三価アルコール (sp3ジグザグ骨格＋3つのOH基)",
+    signature: "C(C-1,C-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|H(O-1)|H(O-1)|O(C-1,H-1)|O(C-1,H-1)|O(C-1,H-1)",
+    desc: "3個の炭素原子それぞれにヒドロキシ基が結合した代表的な三価アルコールだ。強い水素結合による高い粘性と吸湿性を持ち、油脂の構成成分や保湿剤として広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.26, y: -0.45, z: 0.00 },
+        { type: "C", x: 0.00, y: 0.45, z: 0.00 },
+        { type: "C", x: 1.26, y: -0.45, z: 0.00 },
+        { type: "O", x: -2.43, y: 0.37, z: 0.00 },
+        { type: "O", x: 0.00, y: 1.28, z: 1.17 },
+        { type: "O", x: 2.43, y: 0.37, z: 0.00 },
+        { type: "H", x: -1.26, y: -1.08, z: 0.89 },
+        { type: "H", x: -1.26, y: -1.08, z: -0.89 },
+        { type: "H", x: 0.00, y: 1.08, z: -0.89 },
+        { type: "H", x: 1.26, y: -1.08, z: 0.89 },
+        { type: "H", x: 1.26, y: -1.08, z: -0.89 },
+        { type: "H", x: -3.21, y: -0.19, z: 0.00 },
+        { type: "H", x: 0.78, y: 1.84, z: 1.17 },
+        { type: "H", x: 3.21, y: -0.19, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 0, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 5, to: 13, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C3H4O_PROPARGYL",
+    formula: "C3H4O",
+    name: "プロパルギルアルコール (Propargyl Alcohol)",
+    geometry: "不飽和第一級アルコール (sp直線三重結合＋CH2OH)",
+    signature: "C(C-1,C-3)|C(C-1,H-1,H-1,O-1)|C(C-3,H-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,H-1)",
+    desc: "炭素間三重結合とヒドロキシ基をあわせ持つ最も単純なアルキニルアルコールだ。高い反応性を持ち、金属の腐食防止剤や有機合成の重要なビルディングブロックとして使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.06, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.86, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.60, y: 0.00, z: 0.00 },
+        { type: "O", x: 1.08, y: 1.35, z: 0.00 },
+        { type: "H", x: -3.12, y: 0.00, z: 0.00 },
+        { type: "H", x: 0.96, y: -0.51, z: 0.89 },
+        { type: "H", x: 0.96, y: -0.51, z: -0.89 },
+        { type: "H", x: 2.04, y: 1.35, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 3 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C8H10O_PHENETHYL",
+    formula: "C8H10O",
+    name: "フェネチルアルコール (Phenethyl Alcohol)",
+    geometry: "芳香族第一級アルコール (ベンゼン環＋2-ヒドロキシエチル基)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,H-1,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,H-1)",
+    desc: "ベンゼン環にエタノール骨格が結合した芳香族アルコールだ。バラの花の精油に含まれる代表的な芳香成分であり、穏やかで上品なフローラル香を持つため香料に広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.30, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -2.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -1.70, y: -1.21, z: 0.00 },
+        { type: "C", x: -0.30, y: -1.21, z: 0.00 },
+        { type: "C", x: 1.91, y: 0.00, z: 0.00 },
+        { type: "C", x: 2.42, y: 1.45, z: 0.00 },
+        { type: "O", x: 3.85, y: 1.45, z: 0.00 },
+        { type: "H", x: 0.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -2.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -3.48, y: 0.00, z: 0.00 },
+        { type: "H", x: -2.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 0.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 2.27, y: -0.51, z: 0.89 },
+        { type: "H", x: 2.27, y: -0.51, z: -0.89 },
+        { type: "H", x: 2.06, y: 1.96, z: 0.89 },
+        { type: "H", x: 2.06, y: 1.96, z: -0.89 },
+        { type: "H", x: 4.17, y: 2.36, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 1 },
+        { from: 1, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 5, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 6, to: 15, order: 1 },
+        { from: 7, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "C6H6O_PHENOL",
+    formula: "C6H6O",
+    name: "フェノール (Phenol)",
+    geometry: "一価フェノール (平面芳香環＋OH基)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,H-1)",
+    desc: "ベンゼン環にヒドロキシ基が直接結合した最も基本的なフェノール類だ。弱い酸性を示し、フェノール樹脂や医薬品、消毒薬の原料として工業的に極めて重要である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "O", x: 2.76, y: 0.00, z: 0.00 },
+        { type: "H", x: 1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -2.48, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 3.08, y: 0.90, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 6, to: 12, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C6H6O2_CATECHOL",
+    formula: "C6H6O2",
+    name: "カテコール (Catechol)",
+    geometry: "オルト位二価フェノール (平面芳香環＋隣接2OH基)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|C(C-1,C-2,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|H(O-1)|O(C-1,H-1)|O(C-1,H-1)",
+    desc: "ベンゼン環の隣り合う位置（オルト位）に2つのヒドロキシ基を持つ二価フェノールだ。強い還元性を持ち、バニリンなどの香料合成や生体内の神経伝達物質の骨格として知られる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "O", x: 2.76, y: 0.00, z: 0.00 },
+        { type: "O", x: 1.38, y: 2.39, z: 0.00 },
+        { type: "H", x: -1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -2.48, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 3.08, y: -0.90, z: 0.00 },
+        { type: "H", x: 2.30, y: 2.10, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 6, to: 12, order: 1 },
+        { from: 7, to: 13, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C6H6O3_PYROGALLOL",
+    formula: "C6H6O3",
+    name: "1,2,3-トリヒドロキシベンゼン (Pyrogallol)",
+    geometry: "三価フェノール (平面芳香環＋連続3OH基)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|C(C-1,C-2,O-1)|C(C-1,C-2,O-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|H(O-1)|H(O-1)|O(C-1,H-1)|O(C-1,H-1)|O(C-1,H-1)",
+    desc: "ベンゼン環に3つのヒドロキシ基が連続して並んだ三価フェノール（通称ピロガロール）だ。アルカリ性溶液中で酸素を極めてよく吸収する性質があり、ガス分析や写真の現像液に使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "O", x: 2.76, y: 0.00, z: 0.00 },
+        { type: "O", x: 1.38, y: 2.39, z: 0.00 },
+        { type: "O", x: -1.38, y: 2.39, z: 0.00 },
+        { type: "H", x: -2.48, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 3.08, y: -0.90, z: 0.00 },
+        { type: "H", x: 2.30, y: 2.10, z: 0.00 },
+        { type: "H", x: -0.46, y: 2.68, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 6, to: 12, order: 1 },
+        { from: 7, to: 13, order: 1 },
+        { from: 8, to: 14, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "C6H6O3_PHLOROGLUCINOL",
+    formula: "C6H6O3",
+    name: "1,3,5-トリヒドロキシベンゼン (Phloroglucinol)",
+    geometry: "対称三価フェノール (1,3,5-三置換芳香環)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|C(C-1,C-2,O-1)|C(C-1,C-2,O-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|H(O-1)|H(O-1)|O(C-1,H-1)|O(C-1,H-1)|O(C-1,H-1)",
+    desc: "ベンゼン環の1, 3, 5位に3つのヒドロキシ基が等間隔に並んだ三価フェノール（通称フロログルシノール）だ。高い対称性を持ち、医薬品や染料、試薬の合成原料として利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "O", x: 2.76, y: 0.00, z: 0.00 },
+        { type: "O", x: -1.38, y: 2.39, z: 0.00 },
+        { type: "O", x: -1.38, y: -2.39, z: 0.00 },
+        { type: "H", x: 1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -2.48, y: 0.00, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 3.08, y: 0.90, z: 0.00 },
+        { type: "H", x: -2.34, y: 2.10, z: 0.00 },
+        { type: "H", x: -0.74, y: -3.12, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 1, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 6, to: 12, order: 1 },
+        { from: 7, to: 13, order: 1 },
+        { from: 8, to: 14, order: 1 }
+      ]
+    }
+  },
+ {
+    id: "C10H8O_2NAPHTHOL",
+    formula: "C10H8O",
+    name: "2-ナフトール (2-Naphthol)",
+    geometry: "二環式芳香族フェノール (ナフタレン環＋2-OH基)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,H-1)",
+    desc: "ナフタレンの2位（β位）にヒドロキシ基が結合した縮合芳香族フェノールだ。アゾ染料や酸化防止剤、香料などの重要な合成中間体として広く用いられる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 2.81, y: 0.00, z: 0.00 },
+        { type: "C", x: 3.51, y: 1.21, z: 0.00 },
+        { type: "C", x: 2.81, y: 2.42, z: 0.00 },
+        { type: "C", x: 1.40, y: 2.42, z: 0.00 },
+        { type: "O", x: 4.87, y: 1.21, z: 0.00 },
+        { type: "H", x: -1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: -2.48, y: 0.00, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 3.35, y: -0.94, z: 0.00 },
+        { type: "H", x: 3.35, y: 3.36, z: 0.00 },
+        { type: "H", x: 0.86, y: 3.36, z: 0.00 },
+        { type: "H", x: -1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: 5.19, y: 2.11, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 2 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 2 },
+        { from: 2, to: 6, order: 1 },
+        { from: 6, to: 7, order: 2 },
+        { from: 7, to: 8, order: 1 },
+        { from: 8, to: 9, order: 2 },
+        { from: 9, to: 1, order: 1 },
+        { from: 7, to: 10, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 5, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 8, to: 15, order: 1 },
+        { from: 9, to: 16, order: 1 },
+        { from: 0, to: 17, order: 1 },
+        { from: 10, to: 18, order: 1 }
+      ]
+    }
+  },
+  {
+   id: "C7H8O_PCRESOL",
+    formula: "C7H8O",
+    name: "p-クレゾール (p-Cresol)",
+    geometry: "パラ位置換フェノール (ベンゼン環＋CH3基＋OH基)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,H-1)",
+    desc: "ベンゼン環のパラ位（対向位置）にメチル基とヒドロキシ基を持つクレゾール異性体だ。殺菌消毒剤や酸化防止剤、樹脂原料などに幅広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: 2.91, y: 0.00, z: 0.00 },
+        { type: "O", x: -2.76, y: 0.00, z: 0.00 },
+        { type: "H", x: 1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -1.24, y: 2.15, z: 0.00 },
+        { type: "H", x: -1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 1.24, y: -2.15, z: 0.00 },
+        { type: "H", x: 3.27, y: 1.03, z: 0.00 },
+        { type: "H", x: 3.27, y: -0.51, z: 0.89 },
+        { type: "H", x: 3.27, y: -0.51, z: -0.89 },
+        { type: "H", x: -3.08, y: 0.90, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 6, to: 12, order: 1 },
+        { from: 6, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 7, to: 15, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "C14H8O4_ALIZARIN",
+    formula: "C14H8O4",
+ name: "1,2-ジヒドロキシアントラキノン (Alizarin)",
+    geometry: "三環式キノンフェノール (アントラキノン骨格＋1,2-ジオール)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,O-2)|C(C-1,C-1,O-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|C(C-1,C-2,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|H(O-1)|O(C-1,H-1)|O(C-1,H-1)|O(C-2)|O(C-2)",
+    desc: "アントラキノンの1位と2位にヒドロキシ基を持つ代表的な赤色天然色素（アリザリン）だ。古くから茜染めの染料として用いられ、金属イオンと錯体を作って鮮やかな色調を示す。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -3.51, y: 1.21, z: 0.00 },
+        { type: "C", x: -2.81, y: 2.42, z: 0.00 },
+        { type: "C", x: -1.40, y: 2.42, z: 0.00 },
+        { type: "C", x: -0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: -1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: -2.81, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.70, y: 1.21, z: 0.00 },
+        { type: "C", x: 1.40, y: 0.00, z: 0.00 },
+        { type: "C", x: 2.81, y: 0.00, z: 0.00 },
+        { type: "C", x: 3.51, y: 1.21, z: 0.00 },
+        { type: "C", x: 2.81, y: 2.42, z: 0.00 },
+        { type: "C", x: 1.40, y: 2.42, z: 0.00 },
+        { type: "C", x: 0.70, y: -1.21, z: 0.00 },
+        { type: "C", x: -0.70, y: -1.21, z: 0.00 },
+        { type: "O", x: 1.26, y: -2.32, z: 0.00 },
+        { type: "O", x: -1.26, y: -2.32, z: 0.00 },
+        { type: "O", x: -4.87, y: 1.21, z: 0.00 },
+        { type: "O", x: -3.51, y: 3.63, z: 0.00 },
+      { type: "H", x: -0.86, y: 3.36, z: 0.00 },
+
+        { type: "H", x: 1.05, y: 3.36, z: 0.00 },
+
+
+        { type: "H", x: -3.35, y: -0.94, z: 0.00 },
+        { type: "H", x: 3.35, y: -0.94, z: 0.00 },
+        { type: "H", x: 4.59, y: 1.21, z: 0.00 },
+        { type: "H", x: 3.35, y: 3.36, z: 0.00 },
+        { type: "H", x: -5.19, y: 2.11, z: 0.00 },
+        { type: "H", x: -2.97, y: 4.42, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 6, to: 11, order: 2 },
+        { from: 11, to: 10, order: 1 },
+        { from: 10, to: 9, order: 2 },
+        { from: 9, to: 8, order: 1 },
+        { from: 8, to: 7, order: 2 },
+        { from: 7, to: 6, order: 1 },
+        { from: 7, to: 12, order: 1 },
+        { from: 12, to: 13, order: 1 },
+        { from: 13, to: 4, order: 1 },
+        { from: 12, to: 14, order: 2 },
+        { from: 13, to: 15, order: 2 },
+        { from: 0, to: 16, order: 1 },
+        { from: 1, to: 17, order: 1 },
+        { from: 2, to: 18, order: 1 },
+        { from: 11, to: 19, order: 1 },
+        { from: 5, to: 20, order: 1 },
+        { from: 8, to: 21, order: 1 },
+        { from: 9, to: 22, order: 1 },
+        { from: 10, to: 23, order: 1 },
+        { from: 16, to: 24, order: 1 },
+        { from: 17, to: 25, order: 1 }
+      ]
+    }
+  },
 
 
 
@@ -5374,14 +6564,37 @@ if (course === "FAMILY") {
       .map(x => x.mol);
   }
 
-  if (course === "SCALE") {
+if (course === "SCALE") {
     return [...items]
       .sort((a, b) => (a.feat.totalAtoms - b.feat.totalAtoms) || ((b.feat.hasRing ? 1 : 0) - (a.feat.hasRing ? 1 : 0)))
       .map(x => x.mol);
   }
 
-  const remaining = [...items].sort((a, b) => a.feat.totalAtoms - b.feat.totalAtoms);
-  const chain = [remaining.shift()];
+  if (course === "FOOD") {
+    const foodMatchers = [
+      { nameKey: "安息香酸", formula: "C7H6O2" },
+      { nameKey: "アスコルビン酸", formula: "C6H8O6" },
+      { nameKey: "フマル酸", formula: "C4H4O4" },
+      { nameKey: "クエン酸", formula: "C6H8O7" },
+      { nameKey: "バニリン", formula: "C8H8O3" },
+      { nameKey: "メントール", formula: "C10H20O" }
+    ];
+    const foodItems = items.filter(({ mol }) => {
+      if (!mol) return false;
+      const molName = String(mol.name || "");
+      const molFormula = String(mol.formula || "");
+      return foodMatchers.some(
+        m => molName.includes(m.nameKey) || (m.formula && molFormula === m.formula)
+      );
+    });
+    if (foodItems.length > 0) {
+      return foodItems
+        .sort((a, b) => a.feat.totalAtoms - b.feat.totalAtoms)
+        .map(x => x.mol);
+    }
+  }
+
+  const remaining = [...items].sort((a, b) => a.feat.totalAtoms - b.feat.totalAtoms);  const chain = [remaining.shift()];
   while (remaining.length > 0) {
     const curr = chain[chain.length - 1].feat;
     let bestIdx = 0;
@@ -5413,9 +6626,9 @@ const DRILL_COURSE_LABELS = {
   ISOMER: "3:ISOMER",
   BIO: "4:BIO",
   HETERO: "5:HETERO",
-  SCALE: "6:SCALE"
+  SCALE: "6:SCALE",
+  FOOD: "7:FOOD"
 };
-
 
 // ハイブリッド・プログレッシブ分子ドリル動的生成エンジン (Lv.1 - Lv.5 / 応用コース)
 function generateChemDrill(lv, viewW, viewH) {
@@ -5577,7 +6790,13 @@ const isomerSwaps = {
 
     if (faultMode === "ISOMER_REWIRE" && isomerSwaps[targetId]) {
       const wrongMol = MOLECULE_DB.find(m => m.id === isomerSwaps[targetId]);
+     if (!wrongMol) {
+        modeLabel = "新規結線構築";
+        symptomHint = `指定された実在分子 [${targetMol.name}] を組み立てよ。`;
+      } else {
+
       const typeBuckets = {};
+
       atoms.forEach(a => {
         if (!typeBuckets[a.type]) typeBuckets[a.type] = [];
         typeBuckets[a.type].push(a.id);
@@ -5589,8 +6808,9 @@ const isomerSwaps = {
         to: wrongIdxToAtomId[wb.to],
         order: wb.order
       }));
-      modeLabel = "異性体再配線診断";
+    modeLabel = "異性体再配線診断";
       symptomHint = `原子価は一致しているが別の構造異性体に誤結線されている。結合を組み替えて [${targetMol.name}] へ修正せよ。`;
+      }
     } else if (faultMode === "MULTI_BREAK" && answerBonds.length >= 10) {
       initialBonds = JSON.parse(JSON.stringify(answerBonds));
       let removed = 0;
@@ -6215,9 +7435,11 @@ function evaluateMoleculeState() {
       .join(",");
     return `${a.type}(${neighbors})`;
   });
-  const signature = atomDescriptors.sort().join("|");
+const signature = atomDescriptors.sort().join("|");
 
-const matchedMolecule = MOLECULE_DB.find(m => m.signature === signature);
+  const matchedMolecule = typeof resolveMoleculeBySignature === "function"
+    ? resolveMoleculeBySignature(signature, atoms, bonds)
+    : MOLECULE_DB.find(m => m.signature === signature);
   if (!matchedMolecule) {
     const unlistedMol = buildUnlistedMolecule(atoms, bonds, signature);
     return {
@@ -6659,6 +7881,74 @@ function updateLiveFormulaInspector() {
   bar.innerHTML = `<span>${formulaText} ${handStatus}</span><span>${groupText}</span>`;
 }
 
+function apply2DAtomRepulsion(logicalW, logicalH) {
+  const atoms = chemState.atoms;
+  if (!atoms || atoms.length < 2) return;
+
+  const activeId = chemState.dragState ? chemState.dragState.activeAtomId : null;
+  const strength = 0.16; // ふわっと避ける弱めの反発係数
+  const padding = 16;    // 外周リングと+1バッジ用の余白
+  let moved = false;
+
+  for (let i = 0; i < atoms.length; i++) {
+    const a = atoms[i];
+    const rA = (ELEMENTS[a.type] && ELEMENTS[a.type].radius2D) || 20;
+    for (let j = i + 1; j < atoms.length; j++) {
+      const b = atoms[j];
+      const rB = (ELEMENTS[b.type] && ELEMENTS[b.type].radius2D) || 20;
+      const minDist = rA + rB + padding;
+
+      let dx = b.x - a.x;
+      let dy = b.y - a.y;
+      let dist = Math.hypot(dx, dy);
+
+      if (dist < minDist) {
+        if (dist < 0.01) {
+          dx = 1;
+          dy = 0.2;
+          dist = Math.hypot(dx, dy);
+        }
+        const overlap = minDist - dist;
+        const push = overlap * strength;
+        const ux = dx / dist;
+        const uy = dy / dist;
+
+        const aFixed = (a.id === activeId);
+        const bFixed = (b.id === activeId);
+
+        if (aFixed && !bFixed) {
+          b.x += ux * push * 2;
+          b.y += uy * push * 2;
+        } else if (!aFixed && bFixed) {
+          a.x -= ux * push * 2;
+          a.y -= uy * push * 2;
+        } else if (!aFixed && !bFixed) {
+          a.x -= ux * push;
+          a.y -= uy * push;
+          b.x += ux * push;
+          b.y += uy * push;
+        }
+
+        const marginA = rA + 12;
+        const marginB = rB + 12;
+        a.x = Math.max(marginA, Math.min(logicalW - marginA, a.x));
+        a.y = Math.max(marginA, Math.min(logicalH - marginA, a.y));
+        b.x = Math.max(marginB, Math.min(logicalW - marginB, b.x));
+        b.y = Math.max(marginB, Math.min(logicalH - marginB, b.y));
+
+        if (overlap > 0.6) moved = true;
+      }
+    }
+  }
+
+  if (moved && !chemState._repulsionRaf) {
+    chemState._repulsionRaf = requestAnimationFrame(() => {
+      chemState._repulsionRaf = null;
+      render2DCanvas();
+    });
+  }
+}
+
 function render2DCanvas() {
   const canvas = document.getElementById("canvas-2d");  if (!canvas) return;
   const ctx = canvas.getContext("2d");
@@ -6672,6 +7962,7 @@ function render2DCanvas() {
   const logicalW = w / z;
   const logicalH = h / z;
 
+  apply2DAtomRepulsion(logicalW, logicalH);
   // 背景グリッド
   ctx.strokeStyle = "rgba(51, 65, 85, 0.35)";
   ctx.lineWidth = 1;
@@ -7906,6 +9197,13 @@ function setup2DInteractions() {
   const viewport = document.getElementById("canvas-2d-viewport");
   if (!canvas) return;
 
+  canvas.style.touchAction = "none";
+  if (viewport) viewport.style.touchAction = "pan-x pan-y";
+
+  const activePointers = new Map();
+  let lastPinchDist = null;
+  let pinchMoved = false;
+
   const panState = {
     active: false,
     startClientX: 0,
@@ -7915,12 +9213,30 @@ function setup2DInteractions() {
     hasPanned: false
   };
 
-const getLocalPos = (e) => {
+  const getLocalPos = (e) => {
     const rect = canvas.getBoundingClientRect();
     const z = chemState.zoom2D || 1.0;
     return { x: (e.clientX - rect.left) / z, y: (e.clientY - rect.top) / z };
   };
+
   canvas.addEventListener("pointerdown", (e) => {
+    canvas.setPointerCapture(e.pointerId);
+    activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    if (activePointers.size >= 2) {
+      pinchMoved = true;
+      panState.active = false;
+      panState.hasPanned = false;
+      chemState.dragState.activeAtomId = null;
+      chemState.dragState.hasMoved = false;
+      const pts = Array.from(activePointers.values());
+      lastPinchDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      return;
+    }
+
+    pinchMoved = false;
+    lastPinchDist = null;
+
     const pos = getLocalPos(e);
     const hitAtom = findAtomAt(pos.x, pos.y);
     if (hitAtom) {
@@ -7928,7 +9244,6 @@ const getLocalPos = (e) => {
       updateQuantumInspectorUI();
       render2DCanvas();
     }
-    canvas.setPointerCapture(e.pointerId);
 
     const isLockedAnswer = chemState.drill.active && chemState.drill.showingAnswer;
 
@@ -7947,7 +9262,7 @@ const getLocalPos = (e) => {
       }
     }
 
-if (!isLockedAnswer && hitAtom) {
+    if (!isLockedAnswer && hitAtom) {
       chemState.dragState = {
         activeAtomId: hitAtom.id,
         startX: pos.x,
@@ -7965,7 +9280,6 @@ if (!isLockedAnswer && hitAtom) {
       return;
     }
 
-    // 空白タッチ開始: ドラッグならパズル面スクロール、短タップなら原子配置
     panState.active = true;
     panState.startClientX = e.clientX;
     panState.startClientY = e.clientY;
@@ -7975,6 +9289,40 @@ if (!isLockedAnswer && hitAtom) {
   });
 
   canvas.addEventListener("pointermove", (e) => {
+    if (!activePointers.has(e.pointerId)) return;
+    const prev = activePointers.get(e.pointerId);
+    activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    if (activePointers.size >= 2) {
+      const pts = Array.from(activePointers.values());
+      const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      if (lastPinchDist && dist > 0) {
+        const current = Number(chemState.zoom2D) || 1.0;
+        const rawNext = current * (dist / lastPinchDist);
+        const next = Math.min(2.5, Math.max(0.4, Math.round(rawNext * 100) / 100));
+        if (next !== current) {
+          canvas.dataset.prevZoom = String(current);
+          if (viewport) {
+            const rect = viewport.getBoundingClientRect();
+            const midClientX = (pts[0].x + pts[1].x) / 2;
+            const midClientY = (pts[0].y + pts[1].y) / 2;
+            canvas.dataset.anchorOffsetX = String(Math.max(0, Math.min(viewport.clientWidth, midClientX - rect.left)));
+            canvas.dataset.anchorOffsetY = String(Math.max(0, Math.min(viewport.clientHeight, midClientY - rect.top)));
+          }
+          chemState.zoom2D = next;
+          if (typeof resizeAllCanvases === "function") {
+            resizeAllCanvases();
+          } else {
+            render2DCanvas();
+          }
+        }
+      }
+      lastPinchDist = dist;
+      return;
+    }
+
+    if (pinchMoved) return;
+
     const ds = chemState.dragState;
     if (ds.activeAtomId) {
       const pos = getLocalPos(e);
@@ -7988,19 +9336,33 @@ if (!isLockedAnswer && hitAtom) {
     }
 
     if (panState.active && viewport) {
-      const dx = e.clientX - panState.startClientX;
-      const dy = e.clientY - panState.startClientY;
-      if (!panState.hasPanned && Math.hypot(dx, dy) > CHEM_ENV.DRAG_THRESHOLD) {
+      const dx = e.clientX - prev.x;
+      void dx;
+      const totalDx = e.clientX - panState.startClientX;
+      const totalDy = e.clientY - panState.startClientY;
+      if (!panState.hasPanned && Math.hypot(totalDx, totalDy) > CHEM_ENV.DRAG_THRESHOLD) {
         panState.hasPanned = true;
       }
       if (panState.hasPanned) {
-        viewport.scrollLeft = panState.startScrollLeft - dx;
-        viewport.scrollTop = panState.startScrollTop - dy;
+        viewport.scrollLeft = panState.startScrollLeft - totalDx;
+        viewport.scrollTop = panState.startScrollTop - totalDy;
       }
     }
   });
 
   const endPointer = (e) => {
+    activePointers.delete(e.pointerId);
+    if (activePointers.size < 2) {
+      lastPinchDist = null;
+    }
+
+    if (pinchMoved) {
+      if (activePointers.size === 0) {
+        pinchMoved = false;
+      }
+      return;
+    }
+
     const ds = chemState.dragState;
     if (ds.activeAtomId) {
       const pos = getLocalPos(e);
@@ -8010,7 +9372,7 @@ if (!isLockedAnswer && hitAtom) {
         const targetAtom = findAtomAt(pos.x, pos.y);
         if (targetAtom && targetAtom.id !== srcAtom.id) {
           addOrCycleBond(srcAtom.id, targetAtom.id);
-       } else {
+        } else {
           saveSnapshot();
           const pad = CHEM_ENV.GRID_PITCH;
           const maxW = CHEM_ENV.GRID_PITCH * CHEM_ENV.WORKSPACE_COLS;
@@ -8026,7 +9388,7 @@ if (!isLockedAnswer && hitAtom) {
       return;
     }
 
- if (panState.active) {
+    if (panState.active) {
       const wasTap = !panState.hasPanned;
       panState.active = false;
       panState.hasPanned = false;
@@ -8043,6 +9405,10 @@ if (!isLockedAnswer && hitAtom) {
   canvas.addEventListener("pointerup", endPointer);
   canvas.addEventListener("pointercancel", endPointer);
 }
+
+
+
+
 
 
 function setup3DInteractions() {
@@ -8402,12 +9768,18 @@ if (drillModeBtn) {
     nextBtn.style.opacity = "1.0";
     nextBtn.textContent = "NEXT";
   }
-  if (ansBtn) {
+ if (ansBtn) {
     ansBtn.style.display = isDrill ? "inline-flex" : "none";
     ansBtn.disabled = !isDrill;
     ansBtn.style.opacity = "1.0";
     ansBtn.textContent = "ANS";
     ansBtn.classList.toggle("active", chemState.drill.showingAnswer && isDrill);
+  }
+  const foodCheckBtn = document.getElementById("btn-drill-food-check");
+  if (foodCheckBtn) {
+    foodCheckBtn.style.display = isDrill ? "inline-flex" : "none";
+    foodCheckBtn.disabled = !isDrill;
+    foodCheckBtn.style.opacity = "1.0";
   }
   elButtons.forEach(btn => {
     btn.style.opacity = isDrill ? "0.45" : "1.0";
@@ -8975,8 +10347,18 @@ const syncGalleryToggleActive = (isOpen) => {
       syncGalleryToggleActive(false);
     });
 
+  const sortBtn = document.createElement("button");
+    sortBtn.type = "button";
+    sortBtn.textContent = "並替: 登録順";
+    sortBtn.style.cssText = "background:#1e293b; border:1px solid #475569; color:#e2e8f0; padding:4px 10px; border-radius:4px; font-size:11px; font-weight:bold; cursor:pointer;";
+
+    const headerRight = document.createElement("div");
+    headerRight.style.cssText = "display:flex; align-items:center; gap:6px;";
+    headerRight.appendChild(sortBtn);
+    headerRight.appendChild(closeBtn);
+
     header.appendChild(title);
-    header.appendChild(closeBtn);
+    header.appendChild(headerRight);
     modal.appendChild(header);
 
     const grid = document.createElement("div");
@@ -9069,7 +10451,40 @@ const syncGalleryToggleActive = (isOpen) => {
         refreshSimulation();
       });
 
+   btn.dataset.origIdx = String(grid.children.length);
+      btn.dataset.formula = String(mol.formula || "");
+      btn.dataset.atoms = String((mol.model3D && Array.isArray(mol.model3D.atoms)) ? mol.model3D.atoms.length : 0);
+      const enMatch = String(mol.name || "").match(/\(([^)]+)\)\s*$/);
+      btn.dataset.alpha = (enMatch ? enMatch[1] : String(mol.name || "")).trim().toLowerCase();
       grid.appendChild(btn);
+    });
+
+    let sortModeIndex = 0;
+    const sortModes = [
+      {
+        label: "並替: 登録順",
+        compare: (a, b) => Number(a.dataset.origIdx) - Number(b.dataset.origIdx)
+      },
+      {
+        label: "並替: 英名順 (A-Z)",
+        compare: (a, b) => a.dataset.alpha.localeCompare(b.dataset.alpha, "en") || (Number(a.dataset.origIdx) - Number(b.dataset.origIdx))
+      },
+      {
+        label: "並替: 原子数順",
+        compare: (a, b) => (Number(a.dataset.atoms) - Number(b.dataset.atoms)) || (Number(a.dataset.origIdx) - Number(b.dataset.origIdx))
+      },
+      {
+        label: "並替: 分子式順",
+        compare: (a, b) => a.dataset.formula.localeCompare(b.dataset.formula, "en", { numeric: true }) || (Number(a.dataset.origIdx) - Number(b.dataset.origIdx))
+      }
+    ];
+
+    sortBtn.addEventListener("click", () => {
+      sortModeIndex = (sortModeIndex + 1) % sortModes.length;
+      const mode = sortModes[sortModeIndex];
+      sortBtn.textContent = mode.label;
+      const sortedButtons = Array.from(grid.children).sort(mode.compare);
+      sortedButtons.forEach(el => grid.appendChild(el));
     });
 
     modal.appendChild(grid);
@@ -9158,15 +10573,63 @@ function initWheelZoom2D() {
 // 【第8章：全自動テストスイート ＆ システム初期化 (Automated QA & Boot)】
 // 収録分子辞書の指紋一意性監査、初期サンプル配置、および起動シーケンス
 // ======================================================================
-function runDatabaseAudit() {
-  const sigSet = new Set();
-  MOLECULE_DB.forEach(mol => {
-    if (sigSet.has(mol.signature)) {
-      console.error(`[QA ERROR] 重複シグネチャ検出: ${mol.id}`);
-    }
-    sigSet.add(mol.signature);
+const TOPOLOGY_AUDIT_CONFIG = {
+  WL_DEPTH: 2,
+  USE_BOND_ORDER: false
+};
+
+function computeTopologyKey(atoms, bonds, config = TOPOLOGY_AUDIT_CONFIG) {
+  if (!Array.isArray(atoms) || atoms.length === 0) return "";
+  const idToIdx = new Map();
+  atoms.forEach((a, idx) => {
+    if (a && a.id !== undefined) idToIdx.set(a.id, idx);
   });
- console.log(`[CHEMSIM QA] 収録分子数: ${MOLECULE_DB.length}件 / 指紋一意性監査完了`);
+  const adj = atoms.map(() => []);
+  (Array.isArray(bonds) ? bonds : []).forEach(b => {
+    if (!b) return;
+    const u = typeof b.from === "number" ? b.from : idToIdx.get(b.from);
+    const v = typeof b.to === "number" ? b.to : idToIdx.get(b.to);
+    if (u === undefined || v === undefined || !adj[u] || !adj[v]) return;
+    const ordSuffix = config.USE_BOND_ORDER ? `-${b.order || 1}` : "";
+    adj[u].push({ to: v, ord: ordSuffix });
+    adj[v].push({ to: u, ord: ordSuffix });
+  });
+
+  let labels = atoms.map(a => String((a && a.type) || "?"));
+  const depth = Math.max(1, Number(config.WL_DEPTH) || 2);
+  for (let step = 0; step < depth; step++) {
+    labels = labels.map((lbl, idx) => {
+      const nbrs = adj[idx].map(edge => `${labels[edge.to]}${edge.ord}`).sort();
+      return `${lbl}(${nbrs.join(",")})`;
+    });
+  }
+  return labels.slice().sort().join("|");
+}
+
+function resolveMoleculeBySignature(boardSig, atoms, bonds) {
+  if (!boardSig || typeof MOLECULE_DB === "undefined" || !Array.isArray(MOLECULE_DB)) return null;
+  const candidates = MOLECULE_DB.filter(m => m && m.signature === boardSig);
+  if (candidates.length <= 1) return candidates[0] || null;
+  const boardTopo = computeTopologyKey(atoms, bonds);
+  const exact = candidates.find(m => m.model3D && computeTopologyKey(m.model3D.atoms, m.model3D.bonds) === boardTopo);
+  return exact || candidates[0];
+}
+
+function runDatabaseAudit() {
+  const fullKeyMap = new Map();
+  let isomerPairCount = 0;
+  MOLECULE_DB.forEach(mol => {
+    const topoKey = mol.model3D ? computeTopologyKey(mol.model3D.atoms, mol.model3D.bonds) : "";
+    const fullKey = `${mol.signature}::${topoKey}`;
+    if (fullKeyMap.has(fullKey)) {
+      console.error(`[QA ERROR] 完全重複分子検出: ${mol.id} (衝突先: ${fullKeyMap.get(fullKey)})`);
+    } else {
+      const hasSamePrimary = Array.from(fullKeyMap.keys()).some(k => k.startsWith(`${mol.signature}::`));
+      if (hasSamePrimary) isomerPairCount++;
+      fullKeyMap.set(fullKey, mol.id);
+    }
+  });
+  console.log(`[CHEMSIM QA] 収録分子数: ${MOLECULE_DB.length}件 (2段階トポロジー識別異性体: ${isomerPairCount}組) / 指紋一意性監査完了`);
 }
 
 function inspectSignatureMatch(targetId = null) {
@@ -9175,15 +10638,16 @@ function inspectSignatureMatch(targetId = null) {
   const boardSig = evalRes.signature || "";
   const dbMol = targetId
     ? MOLECULE_DB.find(m => m.id === targetId || m.formula === targetId)
-    : MOLECULE_DB.find(m => m.signature === boardSig);
+    : resolveMoleculeBySignature(boardSig, chemState.atoms, chemState.bonds);
   const dbSig = dbMol ? dbMol.signature : "";
-  const isMatch = Boolean(boardSig && dbSig && boardSig === dbSig);
+  const boardTopo = computeTopologyKey(chemState.atoms, chemState.bonds);
+  const dbTopo = (dbMol && dbMol.model3D) ? computeTopologyKey(dbMol.model3D.atoms, dbMol.model3D.bonds) : "";
+  const isMatch = Boolean(boardSig && dbSig && boardSig === dbSig && (!dbTopo || boardTopo === dbTopo));
   console.log("[SIG INSPECT] 一致:", isMatch, "| 対象:", dbMol ? `${dbMol.id} (${dbMol.name})` : "(未検出)");
   console.log("[SIG INSPECT] 盤面:", boardSig);
   console.log("[SIG INSPECT] DB  :", dbSig);
   return { isMatch, boardSig, dbSig, matched: dbMol || null };
 }
-
 function loadStarterMethane() {
   clearWorkspace(false);
   const cx = 800;
