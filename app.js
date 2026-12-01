@@ -1,8 +1,7 @@
 
 
-    /* parioetlaforet@Gmail.com  M.morimoto  ms.morimoto <ms.morimoto@suido.city.kyoto.lg.jp>	2026年11月30日 15:36
-To: parioetlaforet@gmail.com
- 11_18_2026  */
+
+    /* parioetlaforet@Gmail.com  M.morimoto   2026年12月1日 16:29  */
 // ======================================================================
 // 【第1章：基盤環境・幾何座標・システム設定 (Environment & Layout)】
 // 2D作業キャンバス寸法、グリッド吸着ピッチ、3Dビューア基本定数
@@ -68,6 +67,405 @@ const MOLECULE_DB = [
       ]
     }
   },
+{
+    id: "H2",
+    formula: "H2",
+    name: "水素 (Hydrogen)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "H(H-1)|H(H-1)",
+    desc: "宇宙で最も多く存在する最も軽い分子だ。2つの水素原子が単結合（約436 kJ/mol）で結ばれており、燃焼すると水のみを生成するため次世代のクリーンエネルギーとして注目されている。",
+    model3D: {
+      atoms: [
+        { type: "H", x: -0.37, y: 0.00, z: 0.00 },
+        { type: "H", x: 0.37, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "N2",
+    formula: "N2",
+    name: "窒素 (Nitrogen)",
+    geometry: "直線構造 (二原子分子 / 三重結合)",
+    signature: "N(N-3)|N(N-3)",
+    desc: "地球大気の約78%を占める気体だ。2つの窒素原子が極めて強固な三重結合（約945 kJ/mol）で結ばれているため化学的に非常に安定しており、常温ではほとんど反応しない。",
+    model3D: {
+      atoms: [
+        { type: "N", x: -0.55, y: 0.00, z: 0.00 },
+        { type: "N", x: 0.55, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "F2",
+    formula: "F2",
+    name: "フッ素 (Fluorine)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "F(F-1)|F(F-1)",
+    desc: "淡黄色の気体で、全元素の中で最大の電気陰性度を持つ。孤立電子対同士の反発によりF-F結合が弱く（約155 kJ/mol）切れやすいため、極めて高い反応性と酸化力を示す。",
+    model3D: {
+      atoms: [
+        { type: "F", x: -0.71, y: 0.00, z: 0.00 },
+        { type: "F", x: 0.71, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Cl2",
+    formula: "Cl2",
+    name: "塩素 (Chlorine)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "Cl(Cl-1)|Cl(Cl-1)",
+    desc: "黄緑色で刺激臭のある気体だ。強い酸化作用を持ち、水道水の殺菌消毒や漂白剤、塩化ビニル樹脂などの工業原料として幅広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "Cl", x: -0.99, y: 0.00, z: 0.00 },
+        { type: "Cl", x: 1.00, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Br2",
+    formula: "Br2",
+    name: "臭素 (Bromine)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "Br(Br-1)|Br(Br-1)",
+    desc: "非金属元素の中で唯一、常温・常圧で液体として存在する赤褐色の分子だ。揮発性が高く、難燃剤や医薬・農薬の中間体合成などに用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Br", x: -1.14, y: 0.00, z: 0.00 },
+        { type: "Br", x: 1.14, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "I2",
+    formula: "I2",
+    name: "ヨウ素 (Iodine)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "I(I-1)|I(I-1)",
+    desc: "常温では黒紫色の金属光沢を持つ固体で、加熱すると液体を経ずに紫色の気体へ昇華する。デンプンと反応して青紫色を示すヨウ素デンプン反応や、消毒薬・うがい薬として知られる。",
+    model3D: {
+      atoms: [
+        { type: "I", x: -1.33, y: 0.00, z: 0.00 },
+        { type: "I", x: 1.34, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+{
+    id: "ClF",
+    formula: "ClF",
+    name: "一フッ化塩素 (Chlorine Monofluoride)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "Cl(F-1)|F(Cl-1)",
+    desc: "塩素とフッ素が結びついた無色の気体だ。ハロゲン間化合物の中で最も軽く、フッ素の強い電気陰性度によって極性を持つ。強力なフッ素化剤・酸化剤として反応する。",
+    model3D: {
+      atoms: [
+        { type: "Cl", x: -0.81, y: 0.00, z: 0.00 },
+        { type: "F", x: 0.82, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "BrF",
+    formula: "BrF",
+    name: "一フッ化臭素 (Bromine Monofluoride)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "Br(F-1)|F(Br-1)",
+    desc: "臭素とフッ素からなる不安定な赤褐色の化合物だ。常温では不均化反応を起こして三フッ化臭素（BrF3）や臭素単体へ変化しやすいが、強いフッ素化能を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Br", x: -0.88, y: 0.00, z: 0.00 },
+        { type: "F", x: 0.88, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "IF",
+    formula: "IF",
+    name: "一フッ化ヨウ素 (Iodine Monofluoride)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "F(I-1)|I(F-1)",
+    desc: "ヨウ素とフッ素が結びついた極めて不安定なハロゲン間化合物だ。室温では速やかにヨウ素（I2）と五フッ化ヨウ素（IF5）へ分解するため、極低温下でのみ観測・利用される。",
+    model3D: {
+      atoms: [
+        { type: "I", x: -0.95, y: 0.00, z: 0.00 },
+        { type: "F", x: 0.96, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "BrCl",
+    formula: "BrCl",
+    name: "一塩化臭素 (Bromine Monochloride)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "Br(Cl-1)|Cl(Br-1)",
+    desc: "臭素と塩素からなる赤黄色の気体（低温では液体）だ。強い酸化力を持ち、工業用の殺菌剤や水処理剤、有機合成における臭素化試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Br", x: -1.07, y: 0.00, z: 0.00 },
+        { type: "Cl", x: 1.07, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ICl",
+    formula: "ICl",
+    name: "一塩化ヨウ素 (Iodine Monochloride)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "Cl(I-1)|I(Cl-1)",
+    desc: "常温付近で赤褐色の液体または固体として存在するハロゲン間化合物だ。電気陰性度の差によりヨウ素側が正に帯電しているため、有機合成のヨウ素化試薬や油脂のヨウ素価測定（ウィイス試薬）に使われる。",
+    model3D: {
+      atoms: [
+        { type: "I", x: -1.16, y: 0.00, z: 0.00 },
+        { type: "Cl", x: 1.16, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "IBr",
+    formula: "IBr",
+    name: "一臭化ヨウ素 (Iodine Monobromide)",
+    geometry: "直線構造 (二原子分子 / 単結合)",
+    signature: "Br(I-1)|I(Br-1)",
+    desc: "ヨウ素と臭素が結びついた暗灰色の結晶（固体）だ。ヨウ素価の測定や有機合成におけるヨウ素化試薬として利用され、水と反応すると分解する性質を持つ。",
+    model3D: {
+      atoms: [
+        { type: "I", x: -1.23, y: 0.00, z: 0.00 },
+        { type: "Br", x: 1.24, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+{
+    id: "HCN",
+    formula: "HCN",
+    name: "シアン化水素 (Hydrogen Cyanide)",
+    geometry: "直線構造 (結合角 180度)",
+    signature: "C(H-1,N-3)|H(C-1)|N(C-3)",
+    desc: "炭素と窒素が強固な三重結合で結ばれた直線分子だ。極めて強い毒性を持つ一方、原始地球でのアミノ酸や核酸塩基の生成（化学進化）において重要な出発物質になったと考えられている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.07, y: 0.00, z: 0.00 },
+        { type: "N", x: 1.15, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "COS",
+    formula: "COS",
+    name: "硫化カルボニル (Carbonyl Sulfide)",
+    geometry: "直線構造 (結合角 180度)",
+    signature: "C(O-2,S-2)|O(C-2)|S(C-2)",
+    desc: "二酸化炭素（CO2）の酸素1つを硫黄に置き換えた直線分子だ。大気中に最も多く存在する硫黄化合物であり、火山ガスや海洋から放出されて成層圏のエアロゾル形成に関与している。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "O", x: -1.16, y: 0.00, z: 0.00 },
+        { type: "S", x: 1.56, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "OF2",
+    formula: "OF2",
+    name: "二フッ化酸素 (Oxygen Difluoride)",
+    geometry: "折れ線構造 (結合角 103.3度)",
+    signature: "F(O-1)|F(O-1)|O(F-1,F-1)",
+    desc: "水（H2O）の水素をすべてフッ素に置き換えた折れ線分子だ。フッ素の方が酸素より電気陰性度が高いため酸素の酸化数が+2という珍しい状態になり、極めて強い酸化力を示す。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.00, y: 0.44, z: 0.00 },
+        { type: "F", x: -1.10, y: -0.43, z: 0.00 },
+        { type: "F", x: 1.10, y: -0.43, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Cl2O",
+    formula: "Cl2O",
+    name: "一酸化二塩素 (Dichlorine Monoxide)",
+    geometry: "折れ線構造 (結合角 110.9度)",
+    signature: "Cl(O-1)|Cl(O-1)|O(Cl-1,Cl-1)",
+    desc: "酸素の両側に塩素が結びついた黄褐色の気体だ。水に溶けると次亜塩素酸（HOCl）を生成する酸無水物であり、漂白剤や殺菌剤の原料として工業的に利用される。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.00, y: 0.48, z: 0.00 },
+        { type: "Cl", x: -1.40, y: -0.48, z: 0.00 },
+        { type: "Cl", x: 1.40, y: -0.48, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "HOCl",
+    formula: "HOCl",
+    name: "次亜塩素酸 (Hypochlorous Acid)",
+    geometry: "折れ線構造 (結合角 103度)",
+    signature: "Cl(O-1)|H(O-1)|O(Cl-1,H-1)",
+    desc: "水（H2O）の水素1つを塩素に置き換えた構造を持つ弱酸だ。強い酸化作用による殺菌・漂白効果を持ち、水道水の消毒や白血球が体内で病原体を攻撃する際にも生成される。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.00, y: 0.40, z: 0.00 },
+        { type: "H", x: -0.76, y: -0.20, z: 0.00 },
+        { type: "Cl", x: 1.32, y: -0.66, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SCl2",
+    formula: "SCl2",
+    name: "二塩化硫黄 (Sulfur Dichloride)",
+    geometry: "折れ線構造 (結合角 102.7度)",
+    signature: "Cl(S-1)|Cl(S-1)|S(Cl-1,Cl-1)",
+    desc: "硫化水素（H2S）の水素を塩素に置き換えた桜赤色の液体だ。ゴムの加硫（弾力性を高める処理）や有機硫黄化合物の合成試薬として広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "S", x: 0.00, y: 0.62, z: 0.00 },
+        { type: "Cl", x: -1.57, y: -0.63, z: 0.00 },
+        { type: "Cl", x: 1.57, y: -0.63, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "NOCl",
+    formula: "NOCl",
+    name: "塩化ニトロシル (Nitrosyl Chloride)",
+    geometry: "折れ線構造 (結合角 113.3度)",
+    signature: "Cl(N-1)|N(Cl-1,O-2)|O(N-2)",
+    desc: "濃塩酸と濃硝酸を混ぜた「王水」が金や白金を溶かす際に発生する黄色の気体だ。窒素と酸素の二重結合（N=O）に塩素が結びついた折れ線構造を持ち、強い酸化力を示す。",
+    model3D: {
+      atoms: [
+        { type: "N", x: 0.00, y: 0.35, z: 0.00 },
+        { type: "O", x: -0.95, y: -0.28, z: 0.00 },
+        { type: "Cl", x: 1.65, y: -0.73, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NOF",
+    formula: "NOF",
+    name: "フッ化ニトロシル (Nitrosyl Fluoride)",
+    geometry: "折れ線構造 (結合角 110度)",
+    signature: "F(N-1)|N(F-1,O-2)|O(N-2)",
+    desc: "窒素・酸素・フッ素からなる無色の気体だ。極めて反応性が高く、金属や非金属を激しくフッ素化・酸化する性質を持つため、ロケット推進剤の酸化剤として研究された歴史がある。",
+    model3D: {
+      atoms: [
+        { type: "N", x: 0.00, y: 0.35, z: 0.00 },
+        { type: "O", x: -0.93, y: -0.31, z: 0.00 },
+        { type: "F", x: 1.25, y: -0.51, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ClCN",
+    formula: "ClCN",
+    name: "塩化シアン (Cyanogen Chloride)",
+    geometry: "直線構造 (結合角 180度)",
+    signature: "C(Cl-1,N-3)|Cl(C-1)|N(C-3)",
+    desc: "シアン化水素（HCN）の水素を塩素に置き換えた直線分子だ。擬ハロゲン化合物の一種であり、農薬や樹脂原料となる塩化シアヌルの工業的な中間体として合成される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Cl", x: -1.63, y: 0.00, z: 0.00 },
+        { type: "N", x: 1.16, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "SF2",
+    formula: "SF2",
+    name: "二フッ化硫黄 (Sulfur Difluoride)",
+    geometry: "折れ線構造 (結合角 98度)",
+    signature: "F(S-1)|F(S-1)|S(F-1,F-1)",
+    desc: "硫黄に2つのフッ素が結びついた折れ線分子だ。非常に不安定で、常温では速やかに二量化・分解して二フッ化二硫黄（S2F2）や四フッ化硫黄（SF4）へ変化しやすい過渡的な分子として知られる。",
+    model3D: {
+      atoms: [
+        { type: "S", x: 0.00, y: 0.52, z: 0.00 },
+        { type: "F", x: -1.20, y: -0.52, z: 0.00 },
+        { type: "F", x: 1.20, y: -0.52, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+
+
+
+
+
 
   {
     id: "CH4",
@@ -92,6 +490,338 @@ const MOLECULE_DB = [
       ]
     }
   },
+ {
+    id: "CH2CL2",
+    formula: "CH2Cl2",
+    name: "ジクロロメタン (Dichloromethane)",
+    geometry: "歪んだ四面体構造 (極性ハロゲン化アルキル)",
+    signature: "C(Cl-1,Cl-1,H-1,H-1)|Cl(C-1)|Cl(C-1)|H(C-1)|H(C-1)",
+    desc: "医薬品精製や塗料剥離剤として重宝される低沸点溶媒だ。水より重く燃えにくい性質を持ち、かつてはコーヒー豆からカフェインだけを抽出するデカフェ処理にも利用されていた。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.15, z: 0.00 },
+        { type: "Cl", x: 1.45, y: -0.82, z: 0.00 },
+        { type: "Cl", x: -1.45, y: -0.82, z: 0.00 },
+        { type: "H", x: 0.00, y: 0.80, z: 0.89 },
+        { type: "H", x: 0.00, y: 0.80, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+
+
+{
+id: "CHCl3",
+    formula: "CHCl3",
+    name: "トリクロロメタン / クロロホルム (Chloroform)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "C(Cl-1,Cl-1,Cl-1,H-1)|Cl(C-1)|Cl(C-1)|Cl(C-1)|H(C-1)",
+    desc: "メタンの水素3つが塩素に置き換わった分子で、クロロホルムの名で広く知られる有機溶媒だ。3つの塩素原子が電子を引き寄せるため分子全体に極性が生じ、水より重く揮発しやすい性質を持つ。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "H", x: 0.63, y: 0.63, z: 0.63 },
+        { type: "Cl", x: -1.02, y: -1.02, z: 1.02 },
+        { type: "Cl", x: -1.02, y: 1.02, z: -1.02 },
+        { type: "Cl", x: 1.02, y: -1.02, z: -1.02 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CCl4",
+    formula: "CCl4",
+    name: "テトラクロロメタン / 四塩化炭素 (Carbon Tetrachloride)",
+    geometry: "正四面体構造 (結合角 109.5度)",
+    signature: "C(Cl-1,Cl-1,Cl-1,Cl-1)|Cl(C-1)|Cl(C-1)|Cl(C-1)|Cl(C-1)",
+    desc: "メタンの水素4つすべてが塩素に置き換わった分子だ。個々のC-Cl結合には強い極性があるものの、正四面体の完全な対称配置によって打ち消し合うため、メタンと同じく分子全体では無極性に戻る。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Cl", x: 1.02, y: 1.02, z: 1.02 },
+        { type: "Cl", x: -1.02, y: -1.02, z: 1.02 },
+        { type: "Cl", x: -1.02, y: 1.02, z: -1.02 },
+        { type: "Cl", x: 1.02, y: -1.02, z: -1.02 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CH3F",
+    formula: "CH3F",
+    name: "フルオロメタン (Fluoromethane)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "C(F-1,H-1,H-1,H-1)|F(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "メタンの水素1つがフッ素に置き換わった気体分子だ。強固なC-F結合を持ち、フッ素の高い電気陰性度によって分子全体に強い極性が生じる。半導体のエッチングガスなどに利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "F", x: 0.80, y: 0.80, z: 0.80 },
+        { type: "H", x: -0.63, y: -0.63, z: 0.63 },
+        { type: "H", x: -0.63, y: 0.63, z: -0.63 },
+        { type: "H", x: 0.63, y: -0.63, z: -0.63 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH2F2",
+    formula: "CH2F2",
+    name: "ジフルオロメタン (Difluoromethane)",
+    geometry: "歪んだ四面体構造 (C2v対称)",
+    signature: "C(F-1,F-1,H-1,H-1)|F(C-1)|F(C-1)|H(C-1)|H(C-1)",
+    desc: "メタンの水素2つがフッ素に置き換わった分子で、冷媒（HFC-32 / R-32）としてエアコンなどに広く使われている。オゾン層を破壊しない代替フロンとして実用化されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "F", x: 0.80, y: 0.80, z: 0.80 },
+        { type: "F", x: -0.80, y: -0.80, z: 0.80 },
+        { type: "H", x: -0.63, y: 0.63, z: -0.63 },
+        { type: "H", x: 0.63, y: -0.63, z: -0.63 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CHF3",
+    formula: "CHF3",
+    name: "トリフルオロメタン / フルオロホルム (Fluoroform)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "C(F-1,F-1,F-1,H-1)|F(C-1)|F(C-1)|F(C-1)|H(C-1)",
+    desc: "メタンの水素3つがフッ素に置き換わった分子だ。クロロホルムのフッ素版にあたり、非常に安定で不燃性だが、極めて高い温室効果係数を持つため排出管理が重視される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "H", x: 0.63, y: 0.63, z: 0.63 },
+        { type: "F", x: -0.80, y: -0.80, z: 0.80 },
+        { type: "F", x: -0.80, y: 0.80, z: -0.80 },
+        { type: "F", x: 0.80, y: -0.80, z: -0.80 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+ {
+    id: "CH3Br",
+    formula: "CH3Br",
+    name: "ブロモメタン / 臭化メチル (Bromomethane)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "Br(C-1)|C(Br-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "メタンの水素1つが臭素に置き換わったハロゲン化アルキルだ。C-Br結合はC-ClやC-Fより長く切れやすいため反応性が高く、有機合成の中間体などとして知られる。オゾン層破壊物質としてモントリオール議定書で規制対象となっている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Br", x: 1.12, y: 1.12, z: 1.12 },
+        { type: "H", x: -0.63, y: -0.63, z: 0.63 },
+        { type: "H", x: -0.63, y: 0.63, z: -0.63 },
+        { type: "H", x: 0.63, y: -0.63, z: -0.63 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CH2Br2",
+    formula: "CH2Br2",
+    name: "ジブロモメタン / 臭化メチレン (Dibromomethane)",
+    geometry: "歪んだ四面体構造 (C2v対称)",
+    signature: "Br(C-1)|Br(C-1)|C(Br-1,Br-1,H-1,H-1)|H(C-1)|H(C-1)",
+    desc: "メタンの水素2つが臭素に置き換わった無色の液体だ。重い臭素原子を2つ持つため密度が水の約2.5倍と非常に高く、有機合成の試薬や溶媒として利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Br", x: 1.12, y: 1.12, z: 1.12 },
+        { type: "Br", x: -1.12, y: -1.12, z: 1.12 },
+        { type: "H", x: -0.63, y: 0.63, z: -0.63 },
+        { type: "H", x: 0.63, y: -0.63, z: -0.63 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CHBr3",
+    formula: "CHBr3",
+    name: "トリブロモメタン / ブロモホルム (Bromoform)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "Br(C-1)|Br(C-1)|Br(C-1)|C(Br-1,Br-1,Br-1,H-1)|H(C-1)",
+    desc: "メタンの水素3つが臭素に置き換わった無色の液体だ。クロロホルムの臭素版にあたり、密度が約2.89 g/cm3と極めて高いため、鉱物の比重選別用の重液や有機合成の試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "H", x: 0.63, y: 0.63, z: 0.63 },
+        { type: "Br", x: -1.12, y: -1.12, z: 1.12 },
+        { type: "Br", x: -1.12, y: 1.12, z: -1.12 },
+        { type: "Br", x: 1.12, y: -1.12, z: -1.12 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CBr4",
+    formula: "CBr4",
+    name: "テトラブロモメタン / 四臭化炭素 (Carbon Tetrabromide)",
+    geometry: "正四面体構造 (結合角 109.5度)",
+    signature: "Br(C-1)|Br(C-1)|Br(C-1)|Br(C-1)|C(Br-1,Br-1,Br-1,Br-1)",
+    desc: "メタンの水素すべてが臭素に置き換わった分子だ。分子量が非常に大きいため常温では無色の結晶（固体）として存在し、正四面体の完全な対称性により分子全体としては無極性となる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Br", x: 1.12, y: 1.12, z: 1.12 },
+        { type: "Br", x: -1.12, y: -1.12, z: 1.12 },
+        { type: "Br", x: -1.12, y: 1.12, z: -1.12 },
+        { type: "Br", x: 1.12, y: -1.12, z: -1.12 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CH3I",
+    formula: "CH3I",
+    name: "ヨードメタン / ヨウ化メチル (Iodomethane)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "C(H-1,H-1,H-1,I-1)|H(C-1)|H(C-1)|H(C-1)|I(C-1)",
+    desc: "メタンの水素1つがヨウ素に置き換わった無色の液体だ。C-I結合はハロゲン化アルキルの中で最も長く切れやすいため、有機合成でメチル基を導入する（メチル化）試薬として重宝される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "I", x: 1.24, y: 1.24, z: 1.24 },
+        { type: "H", x: -0.63, y: -0.63, z: 0.63 },
+        { type: "H", x: -0.63, y: 0.63, z: -0.63 },
+        { type: "H", x: 0.63, y: -0.63, z: -0.63 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH2I2",
+    formula: "CH2I2",
+    name: "ジヨードメタン / ヨウ化メチレン (Diiodomethane)",
+    geometry: "歪んだ四面体構造 (C2v対称)",
+    signature: "C(H-1,H-1,I-1,I-1)|H(C-1)|H(C-1)|I(C-1)|I(C-1)",
+    desc: "メタンの水素2つがヨウ素に置き換わった液体だ。密度が約3.32 g/cm3と非常に高く屈折率も大きいため、宝石の鑑別や鉱物の比重選別用の重液として利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "I", x: 1.24, y: 1.24, z: 1.24 },
+        { type: "I", x: -1.24, y: -1.24, z: 1.24 },
+        { type: "H", x: -0.63, y: 0.63, z: -0.63 },
+        { type: "H", x: 0.63, y: -0.63, z: -0.63 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CHI3",
+    formula: "CHI3",
+    name: "トリヨードメタン / ヨードホルム (Iodoform)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "C(H-1,I-1,I-1,I-1)|H(C-1)|I(C-1)|I(C-1)|I(C-1)",
+    desc: "特有の臭気を持つ黄色い結晶（固体）だ。高校化学でも有名な「ヨードホルム反応」の生成物であり、かつては殺菌・消毒薬としても広く使われていた。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "H", x: 0.63, y: 0.63, z: 0.63 },
+        { type: "I", x: -1.24, y: -1.24, z: 1.24 },
+        { type: "I", x: -1.24, y: 1.24, z: -1.24 },
+        { type: "I", x: 1.24, y: -1.24, z: -1.24 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CI4",
+    formula: "CI4",
+    name: "テトラヨードメタン / 四ヨウ化炭素 (Carbon Tetraiodide)",
+    geometry: "正四面体構造 (結合角 109.5度)",
+    signature: "C(I-1,I-1,I-1,I-1)|I(C-1)|I(C-1)|I(C-1)|I(C-1)",
+    desc: "メタンの水素すべてが巨大なヨウ素原子に置き換わった暗赤色の結晶だ。正四面体の対称性を持つが、周囲のヨウ素同士が立体的に混み合っているため熱や光で分解しやすい性質を持つ。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "I", x: 1.24, y: 1.24, z: 1.24 },
+        { type: "I", x: -1.24, y: -1.24, z: 1.24 },
+        { type: "I", x: -1.24, y: 1.24, z: -1.24 },
+        { type: "I", x: 1.24, y: -1.24, z: -1.24 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+
+
+
+
+
+
+
+
   {
     id: "NH3",
     formula: "NH3",
@@ -113,6 +843,216 @@ const MOLECULE_DB = [
       ]
     }
   },
+{
+    id: "BF3",
+    formula: "BF3",
+    name: "三フッ化ホウ素 (Boron Trifluoride)",
+    geometry: "平面三角形構造 (結合角 120度)",
+    signature: "B(F-1,F-1,F-1)|F(B-1)|F(B-1)|F(B-1)",
+    desc: "ホウ素を中心に3つのフッ素が正三角形に並ぶ無色の気体だ。中心のホウ素はオクテット則に電子が2個足りないため、電子対を受け取りやすい強力なルイス酸として有機合成の触媒に広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "B", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "F", x: 0.00, y: 1.31, z: 0.00 },
+        { type: "F", x: -1.13, y: -0.66, z: 0.00 },
+        { type: "F", x: 1.13, y: -0.66, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "BCl3",
+    formula: "BCl3",
+    name: "三塩化ホウ素 (Boron Trichloride)",
+    geometry: "平面三角形構造 (結合角 120度)",
+    signature: "B(Cl-1,Cl-1,Cl-1)|Cl(B-1)|Cl(B-1)|Cl(B-1)",
+    desc: "ホウ素と塩素からなる平面三角形の分子だ。BF3と同様に強いルイス酸性を示し、半導体製造におけるアルミニウム配線のドライエッチングガスや有機合成試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "B", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Cl", x: 0.00, y: 1.74, z: 0.00 },
+        { type: "Cl", x: -1.51, y: -0.87, z: 0.00 },
+        { type: "Cl", x: 1.51, y: -0.87, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NF3",
+    formula: "NF3",
+    name: "三フッ化窒素 (Nitrogen Trifluoride)",
+    geometry: "三角錐構造 (結合角 102.2度)",
+    signature: "F(N-1)|F(N-1)|F(N-1)|N(F-1,F-1,F-1)",
+    desc: "アンモニアの水素をすべてフッ素に置き換えた三角錐分子だ。半導体や液晶パネル製造装置のクリーニングガスとして重要だが、極めて強い温室効果を持つため排出管理が厳格に行われている。",
+    model3D: {
+      atoms: [
+        { type: "N", x: 0.00, y: 0.45, z: 0.00 },
+        { type: "F", x: 0.00, y: -0.25, z: 1.18 },
+        { type: "F", x: -1.02, y: -0.25, z: -0.59 },
+        { type: "F", x: 1.02, y: -0.25, z: -0.59 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "PF3",
+    formula: "PF3",
+    name: "三フッ化リン (Phosphorus Trifluoride)",
+    geometry: "三角錐構造 (結合角 97.7度)",
+    signature: "F(P-1)|F(P-1)|F(P-1)|P(F-1,F-1,F-1)",
+    desc: "リンとフッ素からなる無色の気体だ。一酸化炭素（CO）に似た電子受容性を持つため、遷移金属錯体の配位子として金属カルボニルに匹敵する安定な錯体を形成する。",
+    model3D: {
+      atoms: [
+        { type: "P", x: 0.00, y: 0.55, z: 0.00 },
+        { type: "F", x: 0.00, y: -0.32, z: 1.30 },
+        { type: "F", x: -1.13, y: -0.32, z: -0.65 },
+        { type: "F", x: 1.13, y: -0.32, z: -0.65 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "PBr3",
+    formula: "PBr3",
+    name: "三臭化リン (Phosphorus Tribromide)",
+    geometry: "三角錐構造 (結合角 101度)",
+    signature: "Br(P-1)|Br(P-1)|Br(P-1)|P(Br-1,Br-1,Br-1)",
+    desc: "リンに3つの臭素が結びついた無色の液体だ。水と激しく反応して発煙する性質があり、有機合成においてアルコールの水酸基（-OH）を臭素（-Br）へ変換する臭素化試薬として定番の化合物だ。",
+    model3D: {
+      atoms: [
+        { type: "P", x: 0.00, y: 0.72, z: 0.00 },
+        { type: "Br", x: 0.00, y: -0.42, z: 1.90 },
+        { type: "Br", x: -1.65, y: -0.42, z: -0.95 },
+        { type: "Br", x: 1.65, y: -0.42, z: -0.95 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "COF2",
+    formula: "COF2",
+    name: "フッ化カルボニル (Carbonyl Fluoride)",
+    geometry: "平面三角形構造 (C2v対称)",
+    signature: "C(F-1,F-1,O-2)|F(C-1)|F(C-1)|O(C-2)",
+    desc: "ホルムアルデヒドの水素をすべてフッ素に置き換えた平面分子だ。フッ素系樹脂の高温分解などで生じることがあり、水と反応すると速やかに二酸化炭素とフッ化水素へ分解する。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "O", x: 0.00, y: 1.17, z: 0.00 },
+        { type: "F", x: -1.07, y: -0.77, z: 0.00 },
+        { type: "F", x: 1.07, y: -0.77, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "H2S2",
+    formula: "H2S2",
+    name: "二硫化水素 (Hydrogen Disulfide)",
+    geometry: "ねじれ鎖状構造 (二面角 約90度)",
+    signature: "H(S-1)|H(S-1)|S(H-1,S-1)|S(H-1,S-1)",
+    desc: "過酸化水素（H2O2）の酸素を硫黄に置き換えた黄色の液体だ。2つの硫黄が単結合でつながり、本を開いたような約90度のねじれ立体配置をとる。常温では硫化水素と硫黄へ徐々に分解しやすい。",
+    model3D: {
+      atoms: [
+        { type: "S", x: -1.03, y: 0.00, z: 0.00 },
+        { type: "S", x: 1.03, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.08, y: 1.35, z: 0.00 },
+        { type: "H", x: 1.08, y: 0.00, z: 1.35 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "S2Cl2",
+    formula: "S2Cl2",
+    name: "一塩化硫黄 (Disulfur Dichloride)",
+    geometry: "ねじれ鎖状構造 (二面角 約85度)",
+    signature: "Cl(S-1)|Cl(S-1)|S(Cl-1,S-1)|S(Cl-1,S-1)",
+    desc: "二硫化水素の水素を塩素に置き換えた黄赤色の液体だ。過酸化水素型のねじれ構造を持ち、ゴムの冷加硫や硫黄を含む有機化合物の合成試薬として工業的に利用される。",
+    model3D: {
+      atoms: [
+        { type: "S", x: -0.97, y: 0.00, z: 0.00 },
+        { type: "S", x: 0.97, y: 0.00, z: 0.00 },
+        { type: "Cl", x: -1.58, y: 1.98, z: 0.00 },
+        { type: "Cl", x: 1.58, y: 0.17, z: 1.97 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2N2",
+    formula: "C2N2",
+    name: "ジシアン (Cyanogen)",
+    geometry: "直線構造 (結合角 180度)",
+    signature: "C(C-1,N-3)|C(C-1,N-3)|N(C-3)|N(C-3)",
+    desc: "2つのシアノ基（-CN）が単結合で結びついた対称な直線分子だ。ハロゲン単体に似た反応性を示す「擬ハロゲン」の代表格であり、酸素と混ぜて燃やすと約4500度を超える極めて高温の炎を生じる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.69, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.69, y: 0.00, z: 0.00 },
+        { type: "N", x: -1.85, y: 0.00, z: 0.00 },
+        { type: "N", x: 1.85, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 3 },
+        { from: 1, to: 3, order: 3 }
+      ]
+    }
+  },
+
+
+{
+    id: "O2",
+    formula: "O2",
+    name: "酸素 (Oxygen)",
+    geometry: "直線構造 (二原子分子 / 二重結合)",
+    signature: "O(O-2)|O(O-2)",
+    desc: "2つの酸素原子が強固な二重結合（約498 kJ/mol）で結ばれた分子だ。地球大気の約21%を占めて好気性生物の呼吸を支える一方、分子軌道上に不対電子を持つため常磁性（磁石に引かれる性質）を示す。",
+    model3D: {
+      atoms: [
+        { type: "O", x: -0.60, y: 0.00, z: 0.00 },
+        { type: "O", x: 0.61, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+
+
   {
     id: "CO2",
     formula: "CO2",
@@ -570,29 +1510,7 @@ const MOLECULE_DB = [
       ]
     }
   },
-  {
-    id: "CHI3",
-    formula: "CHI3",
-    name: "ヨードホルム (Iodoform)",
-    geometry: "四面体構造 (C-I結合長 214pm)",
-    signature: "C(H-1,I-1,I-1,I-1)|H(C-1)|I(C-1)|I(C-1)|I(C-1)",
-    desc: "特異な薬品臭を持つ黄色結晶の有機ヨウ素化合物だ。エタノールやアセトンなどの特定構造を見分ける「ヨードホルム反応」の生成物として化学分析でも有名である。",
-    model3D: {
-      atoms: [
-        { type: "C", x: 0.00, y: 0.21, z: 0.00 },
-        { type: "H", x: 0.00, y: 1.30, z: 0.00 },
-        { type: "I", x: 2.02, y: -0.50, z: 0.00 },
-        { type: "I", x: -1.01, y: -0.50, z: 1.75 },
-        { type: "I", x: -1.01, y: -0.50, z: -1.75 }
-      ],
-    bonds: [
-        { from: 0, to: 1, order: 1 },
-        { from: 0, to: 2, order: 1 },
-        { from: 0, to: 3, order: 1 },
-        { from: 0, to: 4, order: 1 }
-      ]
-    }
-  },
+
   {
     id: "C7H6O",
     formula: "C7H6O",
@@ -3446,6 +4364,27 @@ const MOLECULE_DB = [
       ]
     }
   },
+{
+    id: "HI",
+    formula: "HI",
+    name: "ヨウ化水素 (Hydrogen Iodide)",
+    geometry: "直線構造 (二原子分子)",
+    signature: "H(I-1)|I(H-1)",
+    desc: "水素とヨウ素が単結合で結びついた無色の気体だ。ハロゲン化水素の中で最も結合が長く切れやすいため、水に溶かすと極めて強い酸（ヨウ化水素酸）となり、強い還元剤としても働く。",
+    model3D: {
+      atoms: [
+        { type: "H", x: -0.80, y: 0.00, z: 0.00 },
+        { type: "I", x: 0.81, y: 0.00, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+
+
+
+
   {
     id: "H2S",
     formula: "H2S",
@@ -3532,6 +4471,462 @@ const MOLECULE_DB = [
       ]
     }
   },
+
+{
+    id: "SiH4",
+    formula: "SiH4",
+    name: "シラン / モノシラン (Silane)",
+    geometry: "正四面体構造 (結合角 109.5度)",
+    signature: "H(Si-1)|H(Si-1)|H(Si-1)|H(Si-1)|Si(H-1,H-1,H-1,H-1)",
+    desc: "メタンの炭素をケイ素に置き換えた無色の気体だ。メタンと異なりSi-H結合が切れやすいため空気中で自然発火するほど反応性が高く、半導体や太陽電池のシリコン薄膜形成（CVD）に欠かせない原料となっている。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "H", x: 0.85, y: 0.85, z: 0.85 },
+        { type: "H", x: -0.85, y: -0.85, z: 0.85 },
+        { type: "H", x: -0.85, y: 0.85, z: -0.85 },
+        { type: "H", x: 0.85, y: -0.85, z: -0.85 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiF4",
+    formula: "SiF4",
+    name: "四フッ化ケイ素 (Silicon Tetrafluoride)",
+    geometry: "正四面体構造 (結合角 109.5度)",
+    signature: "F(Si-1)|F(Si-1)|F(Si-1)|F(Si-1)|Si(F-1,F-1,F-1,F-1)",
+    desc: "ケイ素と4つのフッ素が強固なSi-F結合で結ばれた無色の気体だ。フッ化水素酸がガラス（二酸化ケイ素）を溶かす際に生成することでも知られ、火山の噴気ガスにも含まれる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "F", x: 0.90, y: 0.90, z: 0.90 },
+        { type: "F", x: -0.90, y: -0.90, z: 0.90 },
+        { type: "F", x: -0.90, y: 0.90, z: -0.90 },
+        { type: "F", x: 0.90, y: -0.90, z: -0.90 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiCl4",
+    formula: "SiCl4",
+    name: "四塩化ケイ素 (Silicon Tetrachloride)",
+    geometry: "正四面体構造 (結合角 109.5度)",
+    signature: "Cl(Si-1)|Cl(Si-1)|Cl(Si-1)|Cl(Si-1)|Si(Cl-1,Cl-1,Cl-1,Cl-1)",
+    desc: "無色で揮発性の高い液体だ。四塩化炭素と違って水と激しく反応（加水分解）して塩化水素の白煙を生じる。高純度シリコンや光ファイバー用の石英ガラスを製造する重要な工業原料だ。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Cl", x: 1.17, y: 1.17, z: 1.17 },
+        { type: "Cl", x: -1.17, y: -1.17, z: 1.17 },
+        { type: "Cl", x: -1.17, y: 1.17, z: -1.17 },
+        { type: "Cl", x: 1.17, y: -1.17, z: -1.17 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiBr4",
+    formula: "SiBr4",
+    name: "四臭化ケイ素 (Silicon Tetrabromide)",
+    geometry: "正四面体構造 (結合角 109.5度)",
+    signature: "Br(Si-1)|Br(Si-1)|Br(Si-1)|Br(Si-1)|Si(Br-1,Br-1,Br-1,Br-1)",
+    desc: "ケイ素に4つの臭素が結合した無色の液体だ。SiCl4と同様に水と激しく反応する性質を持ち、半導体材料の気相成長プロセスなどで利用される。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Br", x: 1.24, y: 1.24, z: 1.24 },
+        { type: "Br", x: -1.24, y: -1.24, z: 1.24 },
+        { type: "Br", x: -1.24, y: 1.24, z: -1.24 },
+        { type: "Br", x: 1.24, y: -1.24, z: -1.24 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CCl2F2",
+    formula: "CCl2F2",
+    name: "ジクロロジフルオロメタン / フロン12 (CFC-12)",
+    geometry: "歪んだ四面体構造 (C2v対称)",
+    signature: "C(Cl-1,Cl-1,F-1,F-1)|Cl(C-1)|Cl(C-1)|F(C-1)|F(C-1)",
+    desc: "かつて冷蔵庫やエアコンの冷媒として世界中で使われた代表的な特定フロン（CFC-12）だ。極めて安定で毒性が低い一方、成層圏で紫外線により塩素ラジカルを放出してオゾン層を破壊するためモントリオール議定書で全廃された。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Cl", x: 1.02, y: 1.02, z: 1.02 },
+        { type: "Cl", x: -1.02, y: -1.02, z: 1.02 },
+        { type: "F", x: -0.80, y: 0.80, z: -0.80 },
+        { type: "F", x: 0.80, y: -0.80, z: -0.80 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CCl3F",
+    formula: "CCl3F",
+    name: "トリクロロフルオロメタン / フロン11 (CFC-11)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "C(Cl-1,Cl-1,Cl-1,F-1)|Cl(C-1)|Cl(C-1)|Cl(C-1)|F(C-1)",
+    desc: "沸点が約23.8度と常温付近にある特定フロン（CFC-11）だ。かつては断熱材の発泡剤や精密部品の洗浄剤として大量生産されたが、オゾン破壊係数の基準（1.0）となるほど影響が大きいため規制対象となった。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "F", x: 0.80, y: 0.80, z: 0.80 },
+        { type: "Cl", x: -1.02, y: -1.02, z: 1.02 },
+        { type: "Cl", x: -1.02, y: 1.02, z: -1.02 },
+        { type: "Cl", x: 1.02, y: -1.02, z: -1.02 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CHClF2",
+    formula: "CHClF2",
+    name: "クロロジフルオロメタン / フロン22 (HCFC-22)",
+    geometry: "歪んだ四面体構造 (Cs対称)",
+    signature: "C(Cl-1,F-1,F-1,H-1)|Cl(C-1)|F(C-1)|F(C-1)|H(C-1)",
+    desc: "水素を含むことで対流圏で分解されやすくした代替フロン（HCFC-22）だ。エアコンの冷媒やフッ素樹脂（テフロン）の原料であるテトラフルオロエチレンの合成中間体として広く利用されてきた。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "H", x: 0.63, y: 0.63, z: 0.63 },
+        { type: "Cl", x: -1.02, y: -1.02, z: 1.02 },
+        { type: "F", x: -0.80, y: 0.80, z: -0.80 },
+        { type: "F", x: 0.80, y: -0.80, z: -0.80 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CBrF3",
+    formula: "CBrF3",
+    name: "ブロモトリフルオロメタン / ハロン1301 (Halon 1301)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "Br(C-1)|C(Br-1,F-1,F-1,F-1)|F(C-1)|F(C-1)|F(C-1)",
+    desc: "燃焼の連鎖反応を化学的に断ち切る極めて高い消火能力を持つガス消火剤だ。電子機器を濡らさず消火できるため航空機やデータセンターで使われてきたが、臭素によるオゾン層破壊力が非常に強く新規生産は禁止されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Br", x: 1.12, y: 1.12, z: 1.12 },
+        { type: "F", x: -0.80, y: -0.80, z: 0.80 },
+        { type: "F", x: -0.80, y: 0.80, z: -0.80 },
+        { type: "F", x: 0.80, y: -0.80, z: -0.80 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CBrClF2",
+    formula: "CBrClF2",
+    name: "ブロモクロロジフルオロメタン / ハロン1211 (Halon 1211)",
+    geometry: "歪んだ四面体構造 (Cs対称)",
+    signature: "Br(C-1)|C(Br-1,Cl-1,F-1,F-1)|Cl(C-1)|F(C-1)|F(C-1)",
+    desc: "炭素に臭素・塩素・フッ素の3種類のハロゲンが同時に結びついた分子だ。液化ガスとして携帯用消火器などに使われたハロン消火剤の代表格であり、こちらもオゾン層保護のため厳しく規制されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Br", x: 1.12, y: 1.12, z: 1.12 },
+        { type: "Cl", x: -1.02, y: -1.02, z: 1.02 },
+        { type: "F", x: -0.80, y: 0.80, z: -0.80 },
+        { type: "F", x: 0.80, y: -0.80, z: -0.80 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+{
+    id: "SiH3Cl",
+    formula: "SiH3Cl",
+    name: "モノクロロシラン (Monochlorosilane)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "Cl(Si-1)|H(Si-1)|H(Si-1)|H(Si-1)|Si(Cl-1,H-1,H-1,H-1)",
+    desc: "シランの水素1つが塩素に置き換わった無色の気体だ。水と激しく反応して塩化水素を発生させる性質があり、半導体製造におけるシリコン薄膜の低温成膜材料として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Cl", x: 1.17, y: 1.17, z: 1.17 },
+        { type: "H", x: -0.85, y: -0.85, z: 0.85 },
+        { type: "H", x: -0.85, y: 0.85, z: -0.85 },
+        { type: "H", x: 0.85, y: -0.85, z: -0.85 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiH2Cl2",
+    formula: "SiH2Cl2",
+    name: "ジクロロシラン (Dichlorosilane)",
+    geometry: "歪んだ四面体構造 (C2v対称)",
+    signature: "Cl(Si-1)|Cl(Si-1)|H(Si-1)|H(Si-1)|Si(Cl-1,Cl-1,H-1,H-1)",
+    desc: "シランの水素2つが塩素に置き換わった可燃性の気体だ。アンモニアと反応させて窒化ケイ素（Si3N4）の絶縁膜を形成するなど、最先端の半導体プロセスで広く使われている。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "Cl", x: 1.17, y: 1.17, z: 1.17 },
+        { type: "Cl", x: -1.17, y: -1.17, z: 1.17 },
+        { type: "H", x: -0.85, y: 0.85, z: -0.85 },
+        { type: "H", x: 0.85, y: -0.85, z: -0.85 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiHCl3",
+    formula: "SiHCl3",
+    name: "トリクロロシラン (Trichlorosilane)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "Cl(Si-1)|Cl(Si-1)|Cl(Si-1)|H(Si-1)|Si(Cl-1,Cl-1,Cl-1,H-1)",
+    desc: "クロロホルムの炭素をケイ素に置き換えた無色の揮発性液体だ。金属シリコンと塩化水素から合成され、超高純度な多結晶シリコン（半導体ウェハの原料）を精製するシーメンス法の主原料となる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "H", x: 0.85, y: 0.85, z: 0.85 },
+        { type: "Cl", x: -1.17, y: -1.17, z: 1.17 },
+        { type: "Cl", x: -1.17, y: 1.17, z: -1.17 },
+        { type: "Cl", x: 1.17, y: -1.17, z: -1.17 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+{
+    id: "N2H4",
+    formula: "N2H4",
+    name: "ヒドラジン (Hydrazine)",
+    geometry: "ねじれ構造 (ゴーシュ型 / 二面角 約90度)",
+    signature: "H(N-1)|H(N-1)|H(N-1)|H(N-1)|N(H-1,H-1,N-1)|N(H-1,H-1,N-1)",
+    desc: "2つのアミノ基（-NH2）が単結合で結ばれた無色の液体だ。強い還元性を持ち、ボイラーの防食剤や有機合成の還元剤、人工衛星の姿勢制御用推進剤などに利用される。",
+    model3D: {
+      atoms: [
+        { type: "N", x: -0.72, y: 0.00, z: 0.00 },
+        { type: "N", x: 0.72, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.08, y: 0.94, z: 0.00 },
+        { type: "H", x: -1.08, y: -0.47, z: 0.81 },
+        { type: "H", x: 1.08, y: 0.00, z: -0.94 },
+        { type: "H", x: 1.08, y: -0.81, z: 0.47 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3CN",
+    formula: "CH3CN",
+    name: "アセトニトリル (Acetonitrile)",
+    geometry: "直線＋四面体構造 (C3v対称)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,N-3)|H(C-1)|H(C-1)|H(C-1)|N(C-3)",
+    desc: "メチル基とシアノ基（-CN）が結合した最もシンプルな有機ニトリルだ。高い極性を持ちながら水とも有機溶媒ともよく混ざるため、高速液体クロマトグラフィー（HPLC）などの分析溶媒として広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.73, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.73, y: 0.00, z: 0.00 },
+        { type: "N", x: 1.89, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.09, y: 1.03, z: 0.00 },
+        { type: "H", x: -1.09, y: -0.51, z: 0.89 },
+        { type: "H", x: -1.09, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 3 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3SH",
+    formula: "CH3SH",
+    name: "メタンチオール (Methanethiol)",
+    geometry: "四面体＋折れ線構造 (Cs対称)",
+    signature: "C(H-1,H-1,H-1,S-1)|H(C-1)|H(C-1)|H(C-1)|H(S-1)|S(C-1,H-1)",
+    desc: "メタノールの酸素を硫黄に置き換えた気体だ。腐ったキャベツのような強い特有臭を持ち、ガス漏れを検知するための付臭剤や、必須アミノ酸メチオニンの合成原料として利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.91, y: 0.00, z: 0.00 },
+        { type: "S", x: 0.91, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.27, y: 1.03, z: 0.00 },
+        { type: "H", x: -1.27, y: -0.51, z: 0.89 },
+        { type: "H", x: -1.27, y: -0.51, z: -0.89 },
+        { type: "H", x: 1.06, y: 1.33, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "HCONH2",
+    formula: "HCONH2",
+    name: "ホルムアミド (Formamide)",
+    geometry: "平面構造 (共鳴によるsp2様配置)",
+    signature: "C(H-1,N-1,O-2)|H(C-1)|H(N-1)|H(N-1)|N(C-1,H-1,H-1)|O(C-2)",
+    desc: "ギ酸から誘導される最も単純なアミド化合物だ。タンパク質を構成するペプチド結合の最小モデルであり、高い誘電率を持つためイオン性物質をよく溶かす溶媒として使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.60, y: 0.00, z: 0.00 },
+        { type: "O", x: -1.21, y: 1.06, z: 0.00 },
+        { type: "H", x: -1.15, y: -0.95, z: 0.00 },
+        { type: "N", x: 0.75, y: 0.00, z: 0.00 },
+        { type: "H", x: 1.25, y: 0.87, z: 0.00 },
+        { type: "H", x: 1.25, y: -0.87, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 }
+      ]
+    }
+  },
+{
+    id: "C2F4",
+    formula: "C2F4",
+    name: "テトラフルオロエチレン (Tetrafluoroethylene)",
+    geometry: "平面構造 (D2h対称 / 結合角 約120度)",
+    signature: "C(C-2,F-1,F-1)|C(C-2,F-1,F-1)|F(C-1)|F(C-1)|F(C-1)|F(C-1)",
+    desc: "エチレンの水素すべてがフッ素に置き換わった無色の気体だ。重合させることで耐熱性・非粘着性に優れたフッ素樹脂（ポリテトラフルオロエチレン / テフロン）の原料となる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.66, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.66, y: 0.00, z: 0.00 },
+        { type: "F", x: -1.32, y: 1.14, z: 0.00 },
+        { type: "F", x: -1.32, y: -1.14, z: 0.00 },
+        { type: "F", x: 1.32, y: 1.14, z: 0.00 },
+        { type: "F", x: 1.32, y: -1.14, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2Cl4",
+    formula: "C2Cl4",
+    name: "テトラクロロエチレン (Tetrachloroethylene)",
+    geometry: "平面構造 (D2h対称 / 結合角 約120度)",
+    signature: "C(C-2,Cl-1,Cl-1)|C(C-2,Cl-1,Cl-1)|Cl(C-1)|Cl(C-1)|Cl(C-1)|Cl(C-1)",
+    desc: "エチレンの水素すべてが塩素に置き換わった不燃性の無色液体だ。油汚れをよく溶かす性質があるため、ドライクリーニングの溶剤や金属部品の脱脂洗浄剤として広く利用されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.68, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.68, y: 0.00, z: 0.00 },
+        { type: "Cl", x: -1.54, y: 1.49, z: 0.00 },
+        { type: "Cl", x: -1.54, y: -1.49, z: 0.00 },
+        { type: "Cl", x: 1.54, y: 1.49, z: 0.00 },
+        { type: "Cl", x: 1.54, y: -1.49, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H3Cl",
+    formula: "C2H3Cl",
+    name: "塩化ビニル / クロロエチレン (Vinyl Chloride)",
+    geometry: "平面構造 (Cs対称 / 結合角 約120度)",
+    signature: "C(C-2,Cl-1,H-1)|C(C-2,H-1,H-1)|Cl(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "エチレンの水素1つが塩素に置き換わった無色の気体だ。重合させることで水道管や建材、電線被覆などに欠かせないポリ塩化ビニル（PVC / 塩ビ樹脂）を製造するための重要なモノマーとなる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.67, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.67, y: 0.00, z: 0.00 },
+        { type: "Cl", x: -1.54, y: 1.50, z: 0.00 },
+        { type: "H", x: -1.22, y: -0.94, z: 0.00 },
+        { type: "H", x: 1.22, y: 0.94, z: 0.00 },
+        { type: "H", x: 1.22, y: -0.94, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 }
+      ]
+    }
+  },
+
+
+
+
   {
     id: "PCL3",
     formula: "PCl3",
@@ -3710,6 +5105,200 @@ const MOLECULE_DB = [
       ]
     }
   },
+{
+    id: "CH3CHO",
+    formula: "C2H4O",
+    name: "アセトアルデヒド (Acetaldehyde)",
+    geometry: "四面体＋平面三角形構造 (Cs対称)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,O-2)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-2)",
+    desc: "エタノールが体内で酸化されて生じる代表的なアルデヒドだ。リンゴなどの果実にも含まれるが、二日酔いの原因物質としても知られる。酢酸やプラスチック原料の合成中間体として工業的にも重要だ。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.76, y: -0.20, z: 0.00 },
+        { type: "C", x: 0.74, y: -0.20, z: 0.00 },
+        { type: "O", x: 1.41, y: 0.82, z: 0.00 },
+        { type: "H", x: 1.24, y: -1.18, z: 0.00 },
+        { type: "H", x: -1.13, y: 0.83, z: 0.00 },
+        { type: "H", x: -1.13, y: -0.71, z: 0.89 },
+        { type: "H", x: -1.13, y: -0.71, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 1, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H4O_OXIRANE",
+    formula: "C2H4O",
+    name: "エチレンオキシド / オキシラン (Ethylene Oxide)",
+    geometry: "三員環構造 (環ひずみ内在 / C2v対称)",
+    signature: "C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,C-1)",
+    desc: "アセトアルデヒドの構造異性体で、炭素2つと酸素1つが三員環を作る最も小さな環状エーテルだ。大きな角度ひずみを持つため開環反応を起こしやすく、界面活性剤やエチレングリコールの原料、医療器具の滅菌ガスとして利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.73, y: -0.42, z: 0.00 },
+        { type: "C", x: 0.73, y: -0.42, z: 0.00 },
+        { type: "O", x: 0.00, y: 0.82, z: 0.00 },
+        { type: "H", x: -1.27, y: -0.62, z: 0.92 },
+        { type: "H", x: -1.27, y: -0.62, z: -0.92 },
+        { type: "H", x: 1.27, y: -0.62, z: 0.92 },
+        { type: "H", x: 1.27, y: -0.62, z: -0.92 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3CCH",
+    formula: "C3H4",
+    name: "プロピン / メチルアセチレン (Propyne)",
+    geometry: "直線＋四面体構造 (C3v対称)",
+    signature: "C(C-1,C-3)|C(C-1,H-1,H-1,H-1)|C(C-3,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "アセチレンの水素1つをメチル基に置き換えたアルキンだ。炭素間の三重結合と単結合が一直線に並ぶ骨格を持ち、溶接用の燃料ガスや有機合成のビルディングブロックとして用いられる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.33, y: 0.00, z: 0.00 },
+        { type: "C", x: 0.13, y: 0.00, z: 0.00 },
+        { type: "C", x: 1.33, y: 0.00, z: 0.00 },
+        { type: "H", x: 2.39, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.70, y: 1.03, z: 0.00 },
+        { type: "H", x: -1.70, y: -0.51, z: 0.89 },
+        { type: "H", x: -1.70, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 3 },
+        { from: 2, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH2CCH2",
+    formula: "C3H4",
+    name: "プロパジエン / アレン (Allene)",
+    geometry: "直交二重結合構造 (D2d対称)",
+    signature: "C(C-2,C-2)|C(C-2,H-1,H-1)|C(C-2,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "プロピンの構造異性体で、中央の炭素が両側と連続して二重結合（C=C=C）を作る珍しい分子だ。中央炭素のπ結合が互いに直交するため、両端のCH2面が90度ねじれた立体構造をとる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.00, y: 0.00, z: 0.00 },
+        { type: "C", x: -1.31, y: 0.00, z: 0.00 },
+        { type: "C", x: 1.31, y: 0.00, z: 0.00 },
+        { type: "H", x: -1.87, y: 0.93, z: 0.00 },
+        { type: "H", x: -1.87, y: -0.93, z: 0.00 },
+        { type: "H", x: 1.87, y: 0.00, z: 0.93 },
+        { type: "H", x: 1.87, y: 0.00, z: -0.93 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 2 },
+        { from: 1, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+{
+    id: "C3H3N",
+    formula: "C3H3N",
+    name: "アクリロニトリル (Acrylonitrile)",
+    geometry: "平面構造 (ビニル基＋シアノ基 / Cs対称)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,N-3)|C(C-2,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|N(C-3)",
+    desc: "炭素間の二重結合（C=C）とシアノ基（-C#N）が共役した平面分子だ。アクリル繊維やABS樹脂、耐油性に優れたニトリルゴム（NBR）を製造するための重要な工業モノマーとして大量生産されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.60, y: -0.45, z: 0.00 },
+        { type: "C", x: -0.40, y: 0.15, z: 0.00 },
+        { type: "C", x: 0.85, y: -0.55, z: 0.00 },
+        { type: "N", x: 1.86, y: -1.11, z: 0.00 },
+        { type: "H", x: -2.51, y: 0.13, z: 0.00 },
+        { type: "H", x: -1.67, y: -1.53, z: 0.00 },
+        { type: "H", x: -0.34, y: 1.23, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 3 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C3H4_CYCLOPROPENE",
+    formula: "C3H4",
+    name: "シクロプロペン (Cyclopropene)",
+    geometry: "不飽和三員環構造 (極大の環ひずみ内在 / C2v対称)",
+    signature: "C(C-1,C-1,H-1,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "プロピンやアレンの構造異性体で、三員環の中に二重結合を押し込んだ最小のシクロアルケンだ。極めて大きな角度ひずみを抱えるため常温では重合しやすいが、その高い反応性を活かした生体直交化学などで注目されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.65, y: -0.45, z: 0.00 },
+        { type: "C", x: 0.65, y: -0.45, z: 0.00 },
+        { type: "C", x: 0.00, y: 0.91, z: 0.00 },
+        { type: "H", x: -1.53, y: -1.07, z: 0.00 },
+        { type: "H", x: 1.53, y: -1.07, z: 0.00 },
+        { type: "H", x: 0.00, y: 1.48, z: 0.91 },
+        { type: "H", x: 0.00, y: 1.48, z: -0.91 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 0, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H4O_VINYL_ALCOHOL",
+    formula: "C2H4O",
+    name: "ビニルアルコール / エテノール (Vinyl Alcohol)",
+    geometry: "平面構造 (エノール型 / Cs対称)",
+    signature: "C(C-2,H-1,H-1)|C(C-2,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,H-1)",
+    desc: "アセトアルデヒドの互変異性体（エノール型）だ。二重結合の炭素にヒドロキシ基が直接ついた構造は不安定なため、通常の条件下では速やかにアセトアルデヒドへ変化する。星間空間でも存在が観測されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.18, y: -0.35, z: 0.00 },
+        { type: "C", x: 0.02, y: 0.25, z: 0.00 },
+        { type: "O", x: 1.18, y: -0.46, z: 0.00 },
+        { type: "H", x: -2.09, y: 0.23, z: 0.00 },
+        { type: "H", x: -1.25, y: -1.43, z: 0.00 },
+        { type: "H", x: 0.08, y: 1.33, z: 0.00 },
+        { type: "H", x: 1.92, y: 0.15, z: 0.00 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+
+
+
   {
     id: "H2O2",
     formula: "H2O2",
@@ -3776,30 +5365,7 @@ const MOLECULE_DB = [
       ]
     }
   },
-  {
-    id: "CH2CL2",
-    formula: "CH2Cl2",
-    name: "ジクロロメタン (Dichloromethane)",
-    geometry: "歪んだ四面体構造 (極性ハロゲン化アルキル)",
-    signature: "C(Cl-1,Cl-1,H-1,H-1)|Cl(C-1)|Cl(C-1)|H(C-1)|H(C-1)",
-    desc: "医薬品精製や塗料剥離剤として重宝される低沸点溶媒だ。水より重く燃えにくい性質を持ち、かつてはコーヒー豆からカフェインだけを抽出するデカフェ処理にも利用されていた。",
-    model3D: {
-      atoms: [
-        { type: "C", x: 0.00, y: 0.15, z: 0.00 },
-        { type: "Cl", x: 1.45, y: -0.82, z: 0.00 },
-        { type: "Cl", x: -1.45, y: -0.82, z: 0.00 },
-        { type: "H", x: 0.00, y: 0.80, z: 0.89 },
-        { type: "H", x: 0.00, y: 0.80, z: -0.89 }
-      ],
-      bonds: [
-        { from: 0, to: 1, order: 1 },
-        { from: 0, to: 2, order: 1 },
-        { from: 0, to: 3, order: 1 },
-        { from: 0, to: 4, order: 1 }
-      ]
-    }
-  },
-  {
+   {
     id: "C2H5F",
     formula: "C2H5F",
     name: "フルオロエタン (Fluoroethane)",
@@ -5578,11 +7144,8 @@ const MOLECULE_DB = [
         { type: "O", x: -1.26, y: -2.32, z: 0.00 },
         { type: "O", x: -4.87, y: 1.21, z: 0.00 },
         { type: "O", x: -3.51, y: 3.63, z: 0.00 },
-      { type: "H", x: -0.86, y: 3.36, z: 0.00 },
-
-        { type: "H", x: 1.05, y: 3.36, z: 0.00 },
-
-
+    { type: "H", x: -0.86, y: 3.36, z: 0.00 },
+        { type: "H", x: 0.86, y: 3.36, z: 0.00 },
         { type: "H", x: -3.35, y: -0.94, z: 0.00 },
         { type: "H", x: 3.35, y: -0.94, z: 0.00 },
         { type: "H", x: 4.59, y: 1.21, z: 0.00 },
@@ -6656,8 +8219,8 @@ function generateChemDrill(lv, viewW, viewH) {
       const els = Object.keys(feat.counts);
       const hasHetero = els.some(el => !["C", "H", "O", "N"].includes(el));
       const bondWeight = feat.double * 1.5 + feat.triple * 2.5;
-      const ringWeight = feat.hasRing ? 4.0 : 0;
-      const diversityWeight = Math.max(0, els.length - 2) * 1.5 + (hasHetero ? 6.0 : 0);
+ const ringWeight = feat.hasRing ? 4.0 : 0;
+      const diversityWeight = Math.max(0, els.length - 2) * 1.5 + (hasHetero ? 1.5 : 0);
       return feat.totalAtoms + bondWeight + ringWeight + diversityWeight;
     };
 
@@ -7440,14 +9003,15 @@ const signature = atomDescriptors.sort().join("|");
   const matchedMolecule = typeof resolveMoleculeBySignature === "function"
     ? resolveMoleculeBySignature(signature, atoms, bonds)
     : MOLECULE_DB.find(m => m.signature === signature);
-  if (!matchedMolecule) {
+if (!matchedMolecule) {
     const unlistedMol = buildUnlistedMolecule(atoms, bonds, signature);
+    const descText = unlistedMol.desc ? `\n${unlistedMol.desc}` : "";
     return {
       status: "STABLE_MATCH",
       isUnlisted: true,
       signature,
       molecule: unlistedMol,
-      message: `UNLISTED_STABLE: 既知アーカイブに該当なし。未知の安定分子 [${unlistedMol.formula}] を観測。`,
+      message: `UNLISTED_STABLE: 既知アーカイブに該当なし。未知の安定分子 [${unlistedMol.formula}] を観測。${descText}`,
       atomDiagnostics
     };
   }
@@ -7613,8 +9177,8 @@ const stability = analyzeBondStability(atoms, bonds);
     geometry: stability.hasThreeRing
       ? "動的VSEPR立体展開構造（三員環角度ひずみ内在）"
       : "動的VSEPR立体自動展開構造",
-    signature,
-    desc: dynamicDesc,
+   signature,
+    desc: `${dynamicDesc} ${stability.nextStepHint}`,
     model3D: {
       atoms: modelAtoms,
       bonds: modelBonds
@@ -7672,17 +9236,21 @@ function analyzeBondStability(atoms, bonds) {
     }
   }
 
-  let tier = "MODERATE";
+ let tier = "MODERATE";
   let tierLabel = "STANDARD（標準的共有結合）";
+  let nextStepHint = "別の原子や結合次数に組み替えると、どんな新しい構造が見えてくるだろうか？";
   if (weakest.bde > 0 && (weakest.bde <= 205 || (hasThreeRing && weakest.bde < 280))) {
     tier = "TRANSIENT";
     tierLabel = "TRANSIENT（極低温・過渡的超不安定種）";
+    nextStepHint = "この危うい結合を別の1価の原子に置き換えたら、どこまで持ちこたえられるだろう？";
   } else if (weakest.bde > 0 && (weakest.bde < 270 || hasThreeRing)) {
     tier = "FRAGILE";
     tierLabel = "LABILE（熱・光で開裂しやすい不安定種）";
+    nextStepHint = "隣の原子や結合を変えると、この弱点はどう変化するか試してみよう。";
   } else if (weakest.bde >= 340 && !hasThreeRing) {
     tier = "RIGID";
     tierLabel = "RIGID（高耐久・難分解性安定構造）";
+    nextStepHint = "かなりしっかりした骨格だ。ここに別の官能基や枝分かれを足したらどうなるだろう？";
   }
 
   return {
@@ -7692,7 +9260,8 @@ function analyzeBondStability(atoms, bonds) {
     strongestBde: strongest.bde,
     hasThreeRing,
     tier,
-    tierLabel
+    tierLabel,
+    nextStepHint
   };
 }
 
@@ -7973,6 +9542,43 @@ function render2DCanvas() {
 for (let y = 0; y <= logicalH; y += pitch) {
     ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(logicalW, y); ctx.stroke();
   }
+
+// 背景格子と同じ色・薄さで周期表（1〜7周期・18族、ランタノイド/アクチノイド追加）を描画
+  const ptTable = [
+    { z: 1, sym: "H(1)", col: 1, row: 1 }, { z: 2, sym: "He", col: 18, row: 1 },
+    { z: 3, sym: "Li", col: 1, row: 2 }, { z: 4, sym: "Be", col: 2, row: 2 },
+    { z: 5, sym: "B", col: 13, row: 2 }, { z: 6, sym: "C", col: 14, row: 2 }, { z: 7, sym: "N", col: 15, row: 2 }, { z: 8, sym: "O", col: 16, row: 2 }, { z: 9, sym: "F", col: 17, row: 2 }, { z: 10, sym: "Ne", col: 18, row: 2 },
+    { z: 11, sym: "Na", col: 1, row: 3 }, { z: 12, sym: "Mg", col: 2, row: 3 },
+    { z: 13, sym: "Al", col: 13, row: 3 }, { z: 14, sym: "Si", col: 14, row: 3 }, { z: 15, sym: "P", col: 15, row: 3 }, { z: 16, sym: "S", col: 16, row: 3 }, { z: 17, sym: "Cl", col: 17, row: 3 }, { z: 18, sym: "Ar", col: 18, row: 3 },
+    { z: 19, sym: "K", col: 1, row: 4 }, { z: 20, sym: "Ca", col: 2, row: 4 }, { z: 21, sym: "Sc", col: 3, row: 4 }, { z: 22, sym: "Ti", col: 4, row: 4 }, { z: 23, sym: "V", col: 5, row: 4 }, { z: 24, sym: "Cr", col: 6, row: 4 }, { z: 25, sym: "Mn", col: 7, row: 4 }, { z: 26, sym: "Fe", col: 8, row: 4 }, { z: 27, sym: "Co", col: 9, row: 4 }, { z: 28, sym: "Ni", col: 10, row: 4 }, { z: 29, sym: "Cu", col: 11, row: 4 }, { z: 30, sym: "Zn", col: 12, row: 4 }, { z: 31, sym: "Ga", col: 13, row: 4 }, { z: 32, sym: "Ge", col: 14, row: 4 }, { z: 33, sym: "As", col: 15, row: 4 }, { z: 34, sym: "Se", col: 16, row: 4 }, { z: 35, sym: "Br", col: 17, row: 4 }, { z: 36, sym: "Kr", col: 18, row: 4 },
+    { z: 37, sym: "Rb", col: 1, row: 5 }, { z: 38, sym: "Sr", col: 2, row: 5 }, { z: 39, sym: "Y", col: 3, row: 5 }, { z: 40, sym: "Zr", col: 4, row: 5 }, { z: 41, sym: "Nb", col: 5, row: 5 }, { z: 42, sym: "Mo", col: 6, row: 5 }, { z: 43, sym: "Tc", col: 7, row: 5 }, { z: 44, sym: "Ru", col: 8, row: 5 }, { z: 45, sym: "Rh", col: 9, row: 5 }, { z: 46, sym: "Pd", col: 10, row: 5 }, { z: 47, sym: "Ag", col: 11, row: 5 }, { z: 48, sym: "Cd", col: 12, row: 5 }, { z: 49, sym: "In", col: 13, row: 5 }, { z: 50, sym: "Sn", col: 14, row: 5 }, { z: 51, sym: "Sb", col: 15, row: 5 }, { z: 52, sym: "Te", col: 16, row: 5 }, { z: 53, sym: "I", col: 17, row: 5 }, { z: 54, sym: "Xe", col: 18, row: 5 },
+    { z: 55, sym: "Cs", col: 1, row: 6 }, { z: 56, sym: "Ba", col: 2, row: 6 }, { z: 72, sym: "Hf", col: 4, row: 6 }, { z: 73, sym: "Ta", col: 5, row: 6 }, { z: 74, sym: "W", col: 6, row: 6 }, { z: 75, sym: "Re", col: 7, row: 6 }, { z: 76, sym: "Os", col: 8, row: 6 }, { z: 77, sym: "Ir", col: 9, row: 6 }, { z: 78, sym: "Pt", col: 10, row: 6 }, { z: 79, sym: "Au", col: 11, row: 6 }, { z: 80, sym: "Hg", col: 12, row: 6 }, { z: 81, sym: "Tl", col: 13, row: 6 }, { z: 82, sym: "Pb", col: 14, row: 6 }, { z: 83, sym: "Bi", col: 15, row: 6 }, { z: 84, sym: "Po", col: 16, row: 6 }, { z: 85, sym: "At", col: 17, row: 6 }, { z: 86, sym: "Rn", col: 18, row: 6 },
+  { z: 87, sym: "Fr", col: 1, row: 7 }, { z: 88, sym: "Ra", col: 2, row: 7 }, { z: 104, sym: "Rf", col: 4, row: 7 }, { z: 105, sym: "Db", col: 5, row: 7 }, { z: 106, sym: "Sg", col: 6, row: 7 }, { z: 107, sym: "Bh", col: 7, row: 7 }, { z: 108, sym: "Hs", col: 8, row: 7 }, { z: 109, sym: "Mt", col: 9, row: 7 }, { z: 110, sym: "Ds", col: 10, row: 7 }, { z: 111, sym: "Rg", col: 11, row: 7 }, { z: 112, sym: "Cn", col: 12, row: 7 }, { z: 113, sym: "Nh", col: 13, row: 7 }, { z: 114, sym: "Fl", col: 14, row: 7 }, { z: 115, sym: "Mc", col: 15, row: 7 }, { z: 116, sym: "Lv", col: 16, row: 7 }, { z: 117, sym: "Ts", col: 17, row: 7 }, { z: 118, sym: "Og", col: 18, row: 7 },
+    { z: 57, sym: "La", col: 3, row: 9 }, { z: 58, sym: "Ce", col: 4, row: 9 }, { z: 59, sym: "Pr", col: 5, row: 9 }, { z: 60, sym: "Nd", col: 6, row: 9 }, { z: 61, sym: "Pm", col: 7, row: 9 }, { z: 62, sym: "Sm", col: 8, row: 9 }, { z: 63, sym: "Eu", col: 9, row: 9 }, { z: 64, sym: "Gd", col: 10, row: 9 }, { z: 65, sym: "Tb", col: 11, row: 9 }, { z: 66, sym: "Dy", col: 12, row: 9 }, { z: 67, sym: "Ho", col: 13, row: 9 }, { z: 68, sym: "Er", col: 14, row: 9 }, { z: 69, sym: "Tm", col: 15, row: 9 }, { z: 70, sym: "Yb", col: 16, row: 9 }, { z: 71, sym: "Lu", col: 17, row: 9 },
+    { z: 89, sym: "Ac", col: 3, row: 10 }, { z: 90, sym: "Th", col: 4, row: 10 }, { z: 91, sym: "Pa", col: 5, row: 10 }, { z: 92, sym: "U", col: 6, row: 10 }, { z: 93, sym: "Np", col: 7, row: 10 }, { z: 94, sym: "Pu", col: 8, row: 10 }, { z: 95, sym: "Am", col: 9, row: 10 }, { z: 96, sym: "Cm", col: 10, row: 10 }, { z: 97, sym: "Bk", col: 11, row: 10 }, { z: 98, sym: "Cf", col: 12, row: 10 }, { z: 99, sym: "Es", col: 13, row: 10 }, { z: 100, sym: "Fm", col: 14, row: 10 }, { z: 101, sym: "Md", col: 15, row: 10 }, { z: 102, sym: "No", col: 16, row: 10 }, { z: 103, sym: "Lr", col: 17, row: 10 }
+  ];
+  const ptOriginX = pitch * 2;
+  const ptOriginY = pitch * 2;
+ ctx.save();
+  ctx.strokeStyle = "rgba(100, 116, 139, 0.22)";
+  ctx.fillStyle = "rgba(148, 163, 184, 0.28)";
+  ctx.lineWidth = 1;
+
+  ctx.font = `${Math.max(9, Math.round(pitch * 0.36))}px monospace`;
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ptTable.forEach(item => {
+    const cx = ptOriginX + (item.col - 1) * pitch;
+    const cy = ptOriginY + (item.row - 1) * pitch;
+    if (cx <= logicalW && cy <= logicalH) {
+      ctx.strokeRect(cx, cy, pitch, pitch);
+      ctx.fillText(item.sym, cx + pitch * 0.5, cy + pitch * 0.5);
+    }
+  });
+  ctx.restore();
+
+
+
 
 // 初回起動時の遊び方ガイド（同じ位置に1ステップずつ順番に差し替え表示）
   if (chemState.showStarterGuide) {
@@ -10720,6 +12326,22 @@ const devLogs = [
       "【次回実装予定】"
     ]
   },
+
+ {
+    tag: "分子追加、UI",
+    date: "2026-11-30",
+    title: "理科年表を参考に分子を追加",
+    details: [
+      "2D面ピンチで拡大縮小しないBUGを修正",
+      "炭化水素類追加",
+      "アルコール・フェノール類追加",
+      "アリザリンのHが一つ間違った向きについているのを修正するのに手間取った",
+      "",
+      "",
+      "【次回実装予定】エーテル類追加"
+    ]
+  },
+
 
 {
     tag: "UI/UX",
