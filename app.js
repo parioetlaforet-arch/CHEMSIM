@@ -1,7 +1,6 @@
 
 
-
-    /* parioetlaforet@Gmail.com  M.morimoto   2026年12月1日 16:29  */
+    /* parioetlaforet@gmail.com  M.morimoto   12_02_2026  */
 // ======================================================================
 // 【第1章：基盤環境・幾何座標・システム設定 (Environment & Layout)】
 // 2D作業キャンバス寸法、グリッド吸着ピッチ、3Dビューア基本定数
@@ -41,8 +40,12 @@ const ELEMENTS = {
  Cl: { symbol: "Cl", name: "塩素", valence: 1, color: "#10b981", strokeColor: "#6ee7b7", textColor: "#0f172a", radius2D: 21, radius3D: 0.46 },
   Br: { symbol: "Br", name: "臭素", valence: 1, color: "#991b1b", strokeColor: "#fca5a5", textColor: "#f8fafc", radius2D: 23, radius3D: 0.52 },
   I: { symbol: "I", name: "ヨウ素", valence: 1, color: "#6b21a8", strokeColor: "#d8b4fe", textColor: "#f8fafc", radius2D: 25, radius3D: 0.56 },
-  Si: { symbol: "Si", name: "ケイ素", valence: 4, color: "#d97706", strokeColor: "#fcd34d", textColor: "#f8fafc", radius2D: 24, radius3D: 0.54 },
-  B: { symbol: "B", name: "ホウ素", valence: 3, color: "#f472b6", strokeColor: "#fbcfe8", textColor: "#0f172a", radius2D: 20, radius3D: 0.43 }
+ Si: { symbol: "Si", name: "ケイ素", valence: 4, color: "#d97706", strokeColor: "#fcd34d", textColor: "#f8fafc", radius2D: 24, radius3D: 0.54 },
+  B: { symbol: "B", name: "ホウ素", valence: 3, color: "#f472b6", strokeColor: "#fbcfe8", textColor: "#0f172a", radius2D: 20, radius3D: 0.43 },
+  Na: { symbol: "Na", name: "ナトリウム", valence: 1, color: "#a855f7", strokeColor: "#e9d5ff", textColor: "#f8fafc", radius2D: 25, radius3D: 0.56 },
+  Mg: { symbol: "Mg", name: "マグネシウム", valence: 2, color: "#84cc16", strokeColor: "#d9f99d", textColor: "#0f172a", radius2D: 24, radius3D: 0.54 },
+  Al: { symbol: "Al", name: "アルミニウム", valence: 3, color: "#94a3b8", strokeColor: "#e2e8f0", textColor: "#0f172a", radius2D: 23, radius3D: 0.52 },
+  Ca: { symbol: "Ca", name: "カルシウム", valence: 2, color: "#06b6d4", strokeColor: "#a5f3fc", textColor: "#0f172a", radius2D: 26, radius3D: 0.58 }
 };
 
 
@@ -7185,10 +7188,1919 @@ id: "CHCl3",
       ]
     }
   },
+{
+id: "C17H21NO4_COCAINE",
+    formula: "C17H21NO4",
+    name: "コカイン (Cocaine)",
+    geometry: "二環性トロパン骨格 (8-アザビシクロ[3.2.1]オクタン＋ベンゾイルエステル＋メチルエステル)",
+    signature: "C(C-1,C-1,C-1,H-1)|C(C-1,C-1,C-2)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,N-1)|C(C-1,C-1,H-1,N-1)|C(C-1,C-1,H-1,O-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,O-1,O-2)|C(C-1,O-1,O-2)|C(H-1,H-1,H-1,N-1)|C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|N(C-1,C-1,C-1)|O(C-1,C-1)|O(C-1,C-1)|O(C-2)|O(C-2)",
+   desc: "8-メチル-8-アザビシクロ[3.2.1]オクタン（トロパン）骨格を基盤とし、ベンゾイルオキシ基とメトキシカルボニル基を持つアルカロイド構造の分子。",
+    model3D: {
+      atoms: [
+        { type: "O", x: -0.692, y: -0.155, z: 0.407 },
+        { type: "O", x: 2.150, y: 2.760, z: 0.322 },
+        { type: "O", x: 0.398, y: 1.795, z: -0.834 },
+        { type: "O", x: -1.455, y: -2.310, z: 0.141 },
+        { type: "N", x: 3.200, y: -0.346, z: -0.810 },
+        { type: "C", x: 3.091, y: 0.124, z: 0.587 },
+        { type: "C", x: 2.579, y: -1.681, z: -0.757 },
+        { type: "C", x: 1.616, y: 0.533, z: 0.825 },
+        { type: "C", x: 3.475, y: -1.104, z: 1.422 },
+        { type: "C", x: 3.126, y: -2.302, z: 0.533 },
+        { type: "C", x: 1.056, y: -1.450, z: -0.688 },
+        { type: "C", x: 0.642, y: -0.628, z: 0.543 },
+        { type: "C", x: 4.578, y: -0.377, z: -1.294 },
+        { type: "C", x: 1.295, y: 1.749, z: -0.003 },
+        { type: "C", x: -1.646, y: -1.106, z: 0.210 },
+        { type: "C", x: 1.957, y: 3.983, z: -0.395 },
+        { type: "C", x: -2.989, y: -0.486, z: 0.082 },
+        { type: "C", x: -3.940, y: -1.108, z: -0.701 },
+        { type: "C", x: -3.246, y: 0.693, z: 0.752 },
+        { type: "C", x: -5.201, y: -0.526, z: -0.821 },
+        { type: "C", x: -4.507, y: 1.276, z: 0.633 },
+        { type: "C", x: -5.485, y: 0.666, z: -0.154 },
+        { type: "H", x: 3.763, y: 0.964, z: 0.797 },
+        { type: "H", x: 2.809, y: -2.292, z: -1.638 },
+        { type: "H", x: 1.471, y: 0.839, z: 1.871 },
+        { type: "H", x: 2.952, y: -1.144, z: 2.384 },
+        { type: "H", x: 4.551, y: -1.108, z: 1.634 },
+        { type: "H", x: 4.035, y: -2.880, z: 0.329 },
+        { type: "H", x: 2.411, y: -2.975, z: 1.017 },
+        { type: "H", x: 0.713, y: -0.953, z: -1.605 },
+        { type: "H", x: 0.592, y: -2.440, z: -0.693 },
+        { type: "H", x: 0.662, y: -1.286, z: 1.423 },
+        { type: "H", x: 4.603, y: -0.739, z: -2.328 },
+        { type: "H", x: 5.244, y: -1.010, z: -0.699 },
+        { type: "H", x: 4.994, y: 0.636, z: -1.306 },
+        { type: "H", x: 0.956, y: 4.382, z: -0.201 },
+        { type: "H", x: 2.107, y: 3.821, z: -1.467 },
+        { type: "H", x: 2.697, y: 4.705, z: -0.042 },
+        { type: "H", x: -3.729, y: -2.034, z: -1.228 },
+        { type: "H", x: -2.506, y: 1.181, z: 1.380 },
+        { type: "H", x: -5.963, y: -0.999, z: -1.434 },
+        { type: "H", x: -4.730, y: 2.202, z: 1.154 },
+        { type: "H", x: -6.468, y: 1.120, z: -0.246 }
+      ],
+      bonds: [
+        { from: 0, to: 11, order: 1 },
+        { from: 0, to: 14, order: 1 },
+        { from: 1, to: 13, order: 1 },
+        { from: 1, to: 15, order: 1 },
+        { from: 2, to: 13, order: 2 },
+        { from: 3, to: 14, order: 2 },
+        { from: 4, to: 5, order: 1 },
+        { from: 4, to: 6, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 5, to: 7, order: 1 },
+        { from: 5, to: 8, order: 1 },
+        { from: 5, to: 22, order: 1 },
+        { from: 6, to: 9, order: 1 },
+        { from: 6, to: 10, order: 1 },
+        { from: 6, to: 23, order: 1 },
+        { from: 7, to: 11, order: 1 },
+        { from: 7, to: 13, order: 1 },
+        { from: 7, to: 24, order: 1 },
+        { from: 8, to: 9, order: 1 },
+        { from: 8, to: 25, order: 1 },
+        { from: 8, to: 26, order: 1 },
+        { from: 9, to: 27, order: 1 },
+        { from: 9, to: 28, order: 1 },
+        { from: 10, to: 11, order: 1 },
+        { from: 10, to: 29, order: 1 },
+        { from: 10, to: 30, order: 1 },
+        { from: 11, to: 31, order: 1 },
+        { from: 12, to: 32, order: 1 },
+        { from: 12, to: 33, order: 1 },
+        { from: 12, to: 34, order: 1 },
+        { from: 14, to: 16, order: 1 },
+        { from: 15, to: 35, order: 1 },
+        { from: 15, to: 36, order: 1 },
+        { from: 15, to: 37, order: 1 },
+        { from: 16, to: 17, order: 2 },
+        { from: 16, to: 18, order: 1 },
+        { from: 17, to: 19, order: 1 },
+        { from: 17, to: 38, order: 1 },
+        { from: 18, to: 20, order: 2 },
+        { from: 18, to: 39, order: 1 },
+        { from: 19, to: 21, order: 2 },
+        { from: 19, to: 40, order: 1 },
+        { from: 20, to: 21, order: 1 },
+        { from: 20, to: 41, order: 1 },
+        { from: 21, to: 42, order: 1 }
+      ]
+    }
+  },
 
+{
+    id: "C21H30O2_THC",
+    formula: "C21H30O2",
+    name: "Δ9-テトラヒドロカンナビノール (Δ9-THC)",
+    geometry: "三環性カンナビノイド骨格 (フェノール環＋ピラン環＋シクロヘキセン環＋ペンチル基)",
+   signature: "C(C-1,C-1,C-1,H-1)|C(C-1,C-1,C-1,H-1)|C(C-1,C-1,C-1,O-1)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|C(C-1,C-2,O-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(C-1,C-1)|O(C-1,H-1)",
+   desc: "芳香環（ヒドロキシ基・ペンチル基置換）とピラン環、シクロヘキセン環が縮合した三環性構造を持つ分子。",
+    model3D: {
+      atoms: [
+        { type: "O", x: -0.579, y: -1.992, z: 0.499 },
+        { type: "O", x: -0.395, y: 2.696, z: -0.829 },
+        { type: "C", x: -2.763, y: -0.928, z: 0.168 },
+        { type: "C", x: -2.121, y: 0.316, z: -0.494 },
+        { type: "C", x: -1.890, y: -2.183, z: -0.074 },
+        { type: "C", x: -4.226, y: -1.036, z: -0.283 },
+        { type: "C", x: -0.663, y: 0.392, z: -0.081 },
+        { type: "C", x: -5.024, y: 0.184, z: 0.193 },
+        { type: "C", x: -2.965, y: 1.543, z: -0.220 },
+        { type: "C", x: -4.273, y: 1.488, z: 0.093 },
+        { type: "C", x: 0.001, y: -0.757, z: 0.376 },
+        { type: "C", x: -2.478, y: -3.492, z: 0.475 },
+        { type: "C", x: -1.631, y: -2.389, z: -1.577 },
+        { type: "C", x: 0.089, y: 1.571, z: -0.228 },
+        { type: "C", x: 1.350, y: -0.704, z: 0.750 },
+        { type: "C", x: -5.079, y: 2.726, z: 0.364 },
+        { type: "C", x: 2.065, y: 0.484, z: 0.635 },
+        { type: "C", x: 1.437, y: 1.619, z: 0.136 },
+        { type: "C", x: 3.504, y: 0.533, z: 1.023 },
+        { type: "C", x: 4.482, y: 0.183, z: -0.113 },
+        { type: "C", x: 5.945, y: 0.180, z: 0.343 },
+        { type: "C", x: 6.882, y: -0.197, z: -0.806 },
+        { type: "C", x: 8.332, y: -0.239, z: -0.350 },
+        { type: "H", x: -2.768, y: -0.769, z: 1.260 },
+        { type: "H", x: -2.124, y: 0.208, z: -1.587 },
+        { type: "H", x: -4.703, y: -1.936, z: 0.117 },
+        { type: "H", x: -4.283, y: -1.102, z: -1.377 },
+        { type: "H", x: -5.310, y: 0.034, z: 1.242 },
+        { type: "H", x: -5.952, y: 0.242, z: -0.388 },
+        { type: "H", x: -2.538, y: 2.534, z: -0.299 },
+        { type: "H", x: -2.707, y: -3.386, z: 1.541 },
+        { type: "H", x: -3.391, y: -3.790, z: -0.050 },
+        { type: "H", x: -1.753, y: -4.310, z: 0.396 },
+        { type: "H", x: -1.045, y: -3.304, z: -1.734 },
+        { type: "H", x: -2.563, y: -2.501, z: -2.139 },
+        { type: "H", x: -1.036, y: -1.599, z: -2.046 },
+        { type: "H", x: 1.842, y: -1.602, z: 1.117 },
+        { type: "H", x: -5.502, y: 2.689, z: 1.373 },
+        { type: "H", x: -5.901, y: 2.808, z: -0.355 },
+        { type: "H", x: -4.478, y: 3.638, z: 0.288 },
+        { type: "H", x: 2.008, y: 2.537, z: 0.011 },
+        { type: "H", x: 3.744, y: 1.532, z: 1.412 },
+        { type: "H", x: 3.671, y: -0.149, z: 1.867 },
+        { type: "H", x: 4.356, y: 0.900, z: -0.935 },
+        { type: "H", x: 4.228, y: -0.805, z: -0.518 },
+        { type: "H", x: 0.287, y: 3.388, z: -0.843 },
+        { type: "H", x: 6.211, y: 1.171, z: 0.729 },
+        { type: "H", x: 6.068, y: -0.533, z: 1.167 },
+        { type: "H", x: 6.780, y: 0.529, z: -1.621 },
+        { type: "H", x: 6.604, y: -1.178, z: -1.207 },
+        { type: "H", x: 8.472, y: -0.981, z: 0.443 },
+        { type: "H", x: 8.984, y: -0.509, z: -1.187 },
+        { type: "H", x: 8.652, y: 0.736, z: 0.030 }
+      ],
+      bonds: [
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 10, order: 1 },
+        { from: 1, to: 13, order: 1 },
+        { from: 1, to: 45, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 2, to: 23, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 8, order: 1 },
+        { from: 3, to: 24, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 5, to: 7, order: 1 },
+        { from: 5, to: 25, order: 1 },
+        { from: 5, to: 26, order: 1 },
+        { from: 6, to: 10, order: 1 },
+        { from: 6, to: 13, order: 2 },
+        { from: 7, to: 9, order: 1 },
+        { from: 7, to: 27, order: 1 },
+        { from: 7, to: 28, order: 1 },
+        { from: 8, to: 9, order: 2 },
+        { from: 8, to: 29, order: 1 },
+        { from: 9, to: 15, order: 1 },
+        { from: 10, to: 14, order: 2 },
+        { from: 11, to: 30, order: 1 },
+        { from: 11, to: 31, order: 1 },
+        { from: 11, to: 32, order: 1 },
+        { from: 12, to: 33, order: 1 },
+        { from: 12, to: 34, order: 1 },
+        { from: 12, to: 35, order: 1 },
+        { from: 13, to: 17, order: 1 },
+        { from: 14, to: 16, order: 1 },
+        { from: 14, to: 36, order: 1 },
+        { from: 15, to: 37, order: 1 },
+        { from: 15, to: 38, order: 1 },
+        { from: 15, to: 39, order: 1 },
+        { from: 16, to: 17, order: 2 },
+        { from: 16, to: 18, order: 1 },
+        { from: 17, to: 40, order: 1 },
+        { from: 18, to: 19, order: 1 },
+        { from: 18, to: 41, order: 1 },
+        { from: 18, to: 42, order: 1 },
+        { from: 19, to: 20, order: 1 },
+        { from: 19, to: 43, order: 1 },
+        { from: 19, to: 44, order: 1 },
+        { from: 20, to: 21, order: 1 },
+        { from: 20, to: 46, order: 1 },
+        { from: 20, to: 47, order: 1 },
+        { from: 21, to: 22, order: 1 },
+        { from: 21, to: 48, order: 1 },
+        { from: 21, to: 49, order: 1 },
+        { from: 22, to: 50, order: 1 },
+        { from: 22, to: 51, order: 1 },
+        { from: 22, to: 52, order: 1 }
+      ]
+    }
+  },
 
+{
+    id: "NaCl",
+    formula: "NaCl",
+    name: "塩化ナトリウム (Sodium Chloride)",
+    geometry: "直線構造 (2原子イオン対 / 結合長 2.36 Å)",
+    signature: "Cl(Na-1)|Na(Cl-1)",
+    desc: "食塩の主成分である代表的なイオン結晶だ。海水中に豊富に存在し、生体の浸透圧維持や神経伝達に不可欠であるほか、ソーダ工業の基礎原料として広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -1.18, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 1.18, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NaF",
+    formula: "NaF",
+    name: "フッ化ナトリウム (Sodium Fluoride)",
+    geometry: "直線構造 (2原子イオン対 / 結合長 1.93 Å)",
+    signature: "F(Na-1)|Na(F-1)",
+    desc: "ナトリウムとフッ素からなる無色のイオン化合物だ。歯のエナメル質を強化する作用があるため歯磨き粉に配合されるほか、工業的なフッ素化剤としても利用される。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -0.965, y: 0.0, z: 0.0 },
+        { type: "F", x: 0.965, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NaBr",
+    formula: "NaBr",
+    name: "臭化ナトリウム (Sodium Bromide)",
+    geometry: "直線構造 (2原子イオン対 / 結合長 2.50 Å)",
+    signature: "Br(Na-1)|Na(Br-1)",
+    desc: "塩化ナトリウムに似た白色の結晶性粉末だ。水によく溶け、写真乳剤の原料や有機合成における臭素源、油田掘削用の高密度塩水などに用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -1.25, y: 0.0, z: 0.0 },
+        { type: "Br", x: 1.25, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NaI",
+    formula: "NaI",
+    name: "ヨウ化ナトリウム (Sodium Iodide)",
+    geometry: "直線構造 (2原子イオン対 / 結合長 2.71 Å)",
+    signature: "I(Na-1)|Na(I-1)",
+    desc: "吸湿性の高い白色のイオン結晶だ。タリウムを微量添加した結晶は放射線検出用のシンチレーターとして使われ、有機化学ではフィンケルシュタイン反応の試薬として知られる。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -1.355, y: 0.0, z: 0.0 },
+        { type: "I", x: 1.355, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NaH",
+    formula: "NaH",
+    name: "水素化ナトリウム (Sodium Hydride)",
+    geometry: "直線構造 (2原子イオン対 / 結合長 1.89 Å)",
+    signature: "H(Na-1)|Na(H-1)",
+    desc: "ナトリウムと水素からなる塩型水素化物だ。水と激しく反応して水素ガスを発生するため、有機合成では強力な脱プロトン化試薬（強塩基）として扱われる。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -0.945, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.945, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+{
+    id: "NaOH",
+    formula: "NaOH",
+    name: "水酸化ナトリウム (Sodium Hydroxide)",
+    geometry: "直線構造 (気相モノマー / Na-O 1.95 Å, O-H 0.96 Å)",
+    signature: "H(O-1)|Na(O-1)|O(H-1,Na-1)",
+    desc: "苛性ソーダとも呼ばれる代表的な強塩基だ。空気中の水分や二酸化炭素を吸収しやすい潮解性を持ち、石鹸の製造や化学工業の中和剤・試薬として不可欠な物質である。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -1.95, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.96, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Na2O",
+    formula: "Na2O",
+    name: "酸化ナトリウム (Sodium Oxide)",
+    geometry: "直線構造 (対称型 / Na-O 1.95 Å)",
+    signature: "Na(O-1)|Na(O-1)|O(Na-1,Na-1)",
+    desc: "ナトリウムの塩基性酸化物だ。水と激しく反応して水酸化ナトリウムを生成する性質を持ち、ソーダ石灰ガラスやセラミックスの融剤として重要な役割を果たす。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -1.95, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Na", x: 1.95, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Na2O2",
+    formula: "Na2O2",
+    name: "過酸化ナトリウム (Sodium Peroxide)",
+    geometry: "トランス折れ曲がり構造 (O-O 1.49 Å, Na-O 2.00 Å)",
+    signature: "Na(O-1)|Na(O-1)|O(Na-1,O-1)|O(Na-1,O-1)",
+    desc: "酸素-酸素単結合（ペルオキシ基）を持つ淡黄色の強力な酸化剤だ。二酸化炭素を吸収して酸素を放出する性質があるため、潜水艦や宇宙船の空気再生剤としても利用される。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -1.26, y: 1.93, z: 0.0 },
+        { type: "O", x: -0.745, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.745, y: 0.0, z: 0.0 },
+        { type: "Na", x: 1.26, y: -1.93, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Na2S",
+    formula: "Na2S",
+    name: "硫化ナトリウム (Sodium Sulfide)",
+    geometry: "折れ線構造 (結合角 約115度 / Na-S 2.45 Å)",
+    signature: "Na(S-1)|Na(S-1)|S(Na-1,Na-1)",
+    desc: "水に溶けて強いアルカリ性を示す硫化物だ。製紙業のクラフトパルプ製造工程や、皮革の脱毛処理、重金属イオンの沈殿除去剤など工業分野で幅広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -2.07, y: -0.67, z: 0.0 },
+        { type: "S", x: 0.0, y: 0.65, z: 0.0 },
+        { type: "Na", x: 2.07, y: -0.67, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NaHS",
+    formula: "NaHS",
+    name: "硫化水素ナトリウム (Sodium Hydrosulfide)",
+    geometry: "折れ線構造 (結合角 約90度 / Na-S 2.45 Å, S-H 1.34 Å)",
+    signature: "H(S-1)|Na(S-1)|S(H-1,Na-1)",
+    desc: "硫化水素の水素1つをナトリウムで置換した酸性塩だ。有機合成におけるチオール合成試薬や、鉱石の浮遊選鉱剤、廃水中の重金属処理剤として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -2.38, y: -0.08, z: 0.0 },
+        { type: "S", x: 0.0, y: 0.50, z: 0.0 },
+        { type: "H", x: 0.32, y: -0.80, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "NaHCO3",
+    formula: "NaHCO3",
+    name: "炭酸水素ナトリウム (Sodium Bicarbonate)",
+    geometry: "平面三角形炭酸骨格 (Na-O-C(=O)-OH)",
+    signature: "C(O-1,O-1,O-2)|H(O-1)|Na(O-1)|O(C-1,H-1)|O(C-1,Na-1)|O(C-2)",
+    desc: "重曹として広く知られる白色の粉末だ。加熱や酸との反応で二酸化炭素を発生するため、ベーキングパウダーや胃腸薬、掃除用の弱アルカリ洗浄剤として身近に使われる。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -2.90, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.18, y: -0.68, z: 0.0 },
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.22, z: 0.0 },
+        { type: "O", x: 1.18, y: -0.68, z: 0.0 },
+        { type: "H", x: 1.95, y: -0.10, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 2, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Na2CO3",
+    formula: "Na2CO3",
+    name: "炭酸ナトリウム (Sodium Carbonate)",
+    geometry: "平面三角形炭酸骨格 (Na-O-C(=O)-O-Na)",
+    signature: "C(O-1,O-1,O-2)|Na(O-1)|Na(O-1)|O(C-1,Na-1)|O(C-1,Na-1)|O(C-2)",
+    desc: "ソーダ灰とも呼ばれる代表的な工業用アルカリだ。水に溶けて強い塩基性を示し、板ガラスの製造原料や洗剤、水軟化剤として世界中で大量に生産されている。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -2.90, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.18, y: -0.68, z: 0.0 },
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.22, z: 0.0 },
+        { type: "O", x: 1.18, y: -0.68, z: 0.0 },
+        { type: "Na", x: 2.90, y: -0.50, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 2, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NaClO",
+    formula: "NaClO",
+    name: "次亜塩素酸ナトリウム (Sodium Hypochlorite)",
+    geometry: "折れ線構造 (Na-O-Cl / 結合角 約105度)",
+    signature: "Cl(O-1)|Na(O-1)|O(Cl-1,Na-1)",
+    desc: "塩素系漂白剤や水道水の殺菌剤として利用される酸化剤だ。強力な酸化作用により色素の分解や殺菌を行うが、酸性の洗剤と混ぜると塩素ガスが発生するため注意が必要である。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -1.60, y: -0.60, z: 0.0 },
+        { type: "O", x: 0.0, y: 0.50, z: 0.0 },
+        { type: "Cl", x: 1.40, y: -0.45, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NaCN",
+    formula: "NaCN",
+    name: "シアン化ナトリウム (Sodium Cyanide)",
+    geometry: "直線構造 (Na-C≡N / 三重結合)",
+    signature: "C(N-3,Na-1)|N(C-3)|Na(C-1)",
+    desc: "青酸ソーダとも呼ばれる白色の結晶だ。金や銀と安定な錯イオンを形成するため鉱業の精錬に用いられるほか、有機合成におけるニトリル化試薬としても知られる。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -2.20, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "N", x: 1.16, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "NaNH2",
+    formula: "NaNH2",
+    name: "ナトリウムアミド (Sodium Amide)",
+    geometry: "平面・三角錐型アミド構造 (Na-NH2)",
+    signature: "H(N-1)|H(N-1)|N(H-1,H-1,Na-1)|Na(N-1)",
+    desc: "アンモニアの水素1つをナトリウムで置換した極めて強い塩基だ。有機化学では末端アルキンの脱プロトン化や、インジゴ染料の工業合成などに利用される。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -2.15, y: 0.0, z: 0.0 },
+        { type: "N", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.55, y: 0.85, z: 0.0 },
+        { type: "H", x: 0.55, y: -0.85, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CH3ONa",
+    formula: "CH3ONa",
+    name: "ナトリウムメトキシド (Sodium Methoxide)",
+    geometry: "四面体メチル基＋アルコキシド構造 (CH3-O-Na)",
+    signature: "C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|Na(O-1)|O(C-1,Na-1)",
+    desc: "メタノールのヒドロキシ基の水素をナトリウムで置換した強塩基だ。有機合成における脱プロトン化やウィリアムソンエーテル合成、バイオディーゼル製造の触媒として広く用いられる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.42, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Na", x: 1.95, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.78, y: 1.03, z: 0.0 },
+        { type: "H", x: -1.78, y: -0.51, z: 0.89 },
+        { type: "H", x: -1.78, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H5ONa",
+    formula: "C2H5ONa",
+    name: "ナトリウムエトキシド (Sodium Ethoxide)",
+    geometry: "ジグザグ鎖状アルコキシド構造 (CH3-CH2-O-Na)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Na(O-1)|O(C-1,Na-1)",
+    desc: "エタノールと金属ナトリウムの反応で得られる代表的なアルコキシド強塩基だ。クライゼン縮合やマロン酸エステル合成など、有機化学の炭素-炭素結合形成反応の定番試薬である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.65, y: -0.50, z: 0.0 },
+        { type: "C", x: -1.32, y: 0.25, z: 0.0 },
+        { type: "O", x: 0.0, y: -0.25, z: 0.0 },
+        { type: "Na", x: 1.90, y: 0.15, z: 0.0 },
+        { type: "H", x: -3.48, y: 0.20, z: 0.0 },
+        { type: "H", x: -2.72, y: -1.13, z: 0.89 },
+        { type: "H", x: -2.72, y: -1.13, z: -0.89 },
+        { type: "H", x: -1.25, y: 0.88, z: 0.89 },
+        { type: "H", x: -1.25, y: 0.88, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "HCOONa",
+    formula: "HCOONa",
+    name: "ギ酸ナトリウム (Sodium Formate)",
+    geometry: "平面三角形カルボキシラート構造 (H-C(=O)-O-Na)",
+    signature: "C(H-1,O-1,O-2)|H(C-1)|Na(O-1)|O(C-1,Na-1)|O(C-2)",
+    desc: "最も単純なカルボン酸塩であるギ酸のナトリウム塩だ。皮革のなめし工程や染色助剤、さらに滑走路などで金属を腐食させにくい環境に優しい融雪剤としても利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.30, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.30, y: 1.22, z: 0.0 },
+        { type: "O", x: 0.88, y: -0.68, z: 0.0 },
+        { type: "Na", x: 2.65, y: -0.25, z: 0.0 },
+        { type: "H", x: -1.25, y: -0.55, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3COONa",
+    formula: "CH3COONa",
+    name: "酢酸ナトリウム (Sodium Acetate)",
+    geometry: "四面体メチル基＋平面カルボキシラート構造 (CH3-C(=O)-O-Na)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,O-1,O-2)|H(C-1)|H(C-1)|H(C-1)|Na(O-1)|O(C-1,Na-1)|O(C-2)",
+    desc: "酢酸と水酸化ナトリウムの中和で得られる白色結晶だ。過冷却状態から結晶化する際に大きな潜熱を放出するため、繰り返し使えるエコカイロ（ホットパック）の主成分として有名である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.80, y: 0.0, z: 0.0 },
+        { type: "C", x: -0.30, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.30, y: 1.08, z: 0.0 },
+        { type: "O", x: 0.35, y: -1.15, z: 0.0 },
+        { type: "Na", x: 2.25, y: -1.15, z: 0.0 },
+        { type: "H", x: -2.16, y: 1.03, z: 0.0 },
+        { type: "H", x: -2.16, y: -0.51, z: 0.89 },
+        { type: "H", x: -2.16, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 1, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 0, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C6H5ONa",
+    formula: "C6H5ONa",
+    name: "ナトリウムフェノキシド (Sodium Phenoxide)",
+    geometry: "平面芳香環＋フェノキシド構造 (C6H5-O-Na)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Na(O-1)|O(C-1,Na-1)",
+    desc: "フェノールと水酸化ナトリウムの中和で生じる塩だ。二酸化炭素と高温高圧で反応させるコルベ・シュミット反応の原料となり、アスピリンの前駆体であるサリチル酸の工業合成に使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.70, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.21, z: 0.0 },
+        { type: "C", x: -1.40, y: 1.21, z: 0.0 },
+        { type: "C", x: -2.10, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.40, y: -1.21, z: 0.0 },
+        { type: "C", x: 0.0, y: -1.21, z: 0.0 },
+        { type: "O", x: 2.06, y: 0.0, z: 0.0 },
+        { type: "Na", x: 4.01, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.54, y: 2.15, z: 0.0 },
+        { type: "H", x: -1.94, y: 2.15, z: 0.0 },
+        { type: "H", x: -3.19, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.94, y: -2.15, z: 0.0 },
+        { type: "H", x: 0.54, y: -2.15, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 5, to: 12, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C6H5COONa",
+    formula: "C6H5COONa",
+    name: "安息香酸ナトリウム (Sodium Benzoate)",
+    geometry: "平面芳香環＋カルボキシラート構造 (C6H5-C(=O)-O-Na)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,O-1,O-2)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Na(O-1)|O(C-1,Na-1)|O(C-2)",
+    desc: "安息香酸のナトリウム塩で、水溶性に優れた白色粉末だ。酸性条件下で強い静菌作用を示すため、清涼飲料水や調味料などの食品保存料として世界中で広く利用されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.40, y: 0.0, z: 0.0 },
+        { type: "C", x: -0.30, y: 1.21, z: 0.0 },
+        { type: "C", x: -1.70, y: 1.21, z: 0.0 },
+        { type: "C", x: -2.40, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.70, y: -1.21, z: 0.0 },
+        { type: "C", x: -0.30, y: -1.21, z: 0.0 },
+        { type: "C", x: 1.88, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.50, y: 1.08, z: 0.0 },
+        { type: "O", x: 2.55, y: -1.15, z: 0.0 },
+        { type: "Na", x: 4.45, y: -1.15, z: 0.0 },
+        { type: "H", x: 0.24, y: 2.15, z: 0.0 },
+        { type: "H", x: -2.24, y: 2.15, z: 0.0 },
+        { type: "H", x: -3.49, y: 0.0, z: 0.0 },
+        { type: "H", x: -2.24, y: -2.15, z: 0.0 },
+        { type: "H", x: 0.24, y: -2.15, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 6, to: 7, order: 2 },
+        { from: 6, to: 8, order: 1 },
+        { from: 8, to: 9, order: 1 },
+        { from: 1, to: 10, order: 1 },
+        { from: 2, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 },
+        { from: 4, to: 13, order: 1 },
+        { from: 5, to: 14, order: 1 }
+      ]
+    }
+  },
 
-
+{
+    id: "MgCl2",
+    formula: "MgCl2",
+    name: "塩化マグネシウム (Magnesium Chloride)",
+    geometry: "直線構造 (結合角 180度 / Mg-Cl 2.18 Å)",
+    signature: "Cl(Mg-1)|Cl(Mg-1)|Mg(Cl-1,Cl-1)",
+    desc: "海水中に多く含まれ、豆腐を固める「にがり」の主成分として知られる塩だ。金属マグネシウムの電解精錬の原料や、道路の凍結防止剤・防塵剤としても広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: -2.18, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 2.18, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "MgF2",
+    formula: "MgF2",
+    name: "フッ化マグネシウム (Magnesium Fluoride)",
+    geometry: "直線構造 (結合角 180度 / Mg-F 1.77 Å)",
+    signature: "F(Mg-1)|F(Mg-1)|Mg(F-1,F-1)",
+    desc: "屈折率が低く紫外線から赤外線まで幅広い波長の光を透過する白色結晶だ。カメラレンズや光学機器の反射防止コーティング材（ARコート）として欠かせない材料である。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "F", x: -1.77, y: 0.0, z: 0.0 },
+        { type: "F", x: 1.77, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "MgBr2",
+    formula: "MgBr2",
+    name: "臭化マグネシウム (Magnesium Bromide)",
+    geometry: "直線構造 (結合角 180度 / Mg-Br 2.34 Å)",
+    signature: "Br(Mg-1)|Br(Mg-1)|Mg(Br-1,Br-1)",
+    desc: "吸湿性の高い白色のイオン結晶だ。有機化学では温和なルイス酸触媒として利用されるほか、グリニャール試薬の調製過程や平衡反応（シュレンク平衡）にも深く関わる。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: -2.34, y: 0.0, z: 0.0 },
+        { type: "Br", x: 2.34, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "MgI2",
+    formula: "MgI2",
+    name: "ヨウ化マグネシウム (Magnesium Iodide)",
+    geometry: "直線構造 (結合角 180度 / Mg-I 2.52 Å)",
+    signature: "I(Mg-1)|I(Mg-1)|Mg(I-1,I-1)",
+    desc: "マグネシウムとヨウ素からなる白色の結晶性粉末だ。水やアルコールによく溶け、有機合成におけるルイス酸試薬や、特定の環化・開環反応の促進剤として用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "I", x: -2.52, y: 0.0, z: 0.0 },
+        { type: "I", x: 2.52, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "MgH2",
+    formula: "MgH2",
+    name: "水素化マグネシウム (Magnesium Hydride)",
+    geometry: "直線構造 (結合角 180度 / Mg-H 1.72 Å)",
+    signature: "H(Mg-1)|H(Mg-1)|Mg(H-1,H-1)",
+    desc: "重量あたりの水素貯蔵密度が非常に高い金属水素化物だ。加熱によって可逆的に水素を放出・吸収できるため、次世代の水素エネルギー貯蔵材料として研究が進められている。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.72, y: 0.0, z: 0.0 },
+        { type: "H", x: 1.72, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "MgO",
+    formula: "MgO",
+    name: "酸化マグネシウム (Magnesium Oxide)",
+    geometry: "直線構造 (2原子 / Mg=O 1.75 Å)",
+    signature: "Mg(O-2)|O(Mg-2)",
+    desc: "苦土とも呼ばれる高融点の白色酸化物だ。極めて高い耐熱性を持つため製鉄炉の耐火レンガに使われるほか、穏やかな塩基性を活かして胃薬（制酸剤）や緩下剤にも広く用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: -0.875, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.875, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "Mg(OH)2",
+    formula: "Mg(OH)2",
+    name: "水酸化マグネシウム (Magnesium Hydroxide)",
+    geometry: "直線構造 (気相モノマー / H-O-Mg-O-H)",
+    signature: "H(O-1)|H(O-1)|Mg(O-1,O-1)|O(H-1,Mg-1)|O(H-1,Mg-1)",
+    desc: "水に難溶性の白色粉末で、懸濁液は「マグネシア乳」と呼ばれる。加熱すると吸熱分解して水蒸気を放出するため、ハロゲンを含まない安全なプラスチック用難燃剤として重宝される。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.80, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.80, y: 0.0, z: 0.0 },
+        { type: "H", x: -2.76, y: 0.0, z: 0.0 },
+        { type: "H", x: 2.76, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "MgS",
+    formula: "MgS",
+    name: "硫化マグネシウム (Magnesium Sulfide)",
+    geometry: "直線構造 (2原子 / Mg=S 2.14 Å)",
+    signature: "Mg(S-2)|S(Mg-2)",
+    desc: "マグネシウムと硫黄からなる無機化合物だ。バンドギャップの広い半導体としての性質を持ち、青緑色LEDや蛍光体材料の研究対象となるほか、製鋼工程の脱硫反応でも生成する。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: -1.07, y: 0.0, z: 0.0 },
+        { type: "S", x: 1.07, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "MgO2",
+    formula: "MgO2",
+    name: "過酸化マグネシウム (Magnesium Peroxide)",
+    geometry: "平面3員環構造 (Mg-O-O ペルオキシ環)",
+    signature: "Mg(O-1,O-1)|O(Mg-1,O-1)|O(Mg-1,O-1)",
+    desc: "水と反応してゆっくりと酸素を放出する無臭の白色粉末だ。持続的な酸素供給源として、土壌や地下水のバイオレメディエーション（微生物による浄化）や養殖池の酸素補給に使われる。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 1.25, z: 0.0 },
+        { type: "O", x: -0.745, y: -0.50, z: 0.0 },
+        { type: "O", x: 0.745, y: -0.50, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "MgCO3",
+    formula: "MgCO3",
+    name: "炭酸マグネシウム (Magnesium Carbonate)",
+    geometry: "平面4員環炭酸塩構造 (Mg-O-C(=O)-O-)",
+    signature: "C(O-1,O-1,O-2)|Mg(O-1,O-1)|O(C-1,Mg-1)|O(C-1,Mg-1)|O(C-2)",
+    desc: "天然には菱苦土鉱（マグネサイト）として産出する白色粉末だ。吸湿性と摩擦調整作用に優れるため、体操競技やボルダリング、ウェイトリフティングの滑り止めチョークとして定番である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.30, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.52, z: 0.0 },
+        { type: "O", x: -1.12, y: -0.45, z: 0.0 },
+        { type: "O", x: 1.12, y: -0.45, z: 0.0 },
+        { type: "Mg", x: 0.0, y: -1.95, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Mg(CN)2",
+    formula: "Mg(CN)2",
+    name: "シアン化マグネシウム (Magnesium Cyanide)",
+    geometry: "直線構造 (N≡C-Mg-C≡N / 三重結合)",
+    signature: "C(Mg-1,N-3)|C(Mg-1,N-3)|Mg(C-1,C-1)|N(C-3)|N(C-3)",
+    desc: "マグネシウムに2つのシアノ基が結合した直線型分子だ。水や酸と反応してシアン化水素を生じる強い毒性を持つため厳重な管理が必要だが、無機錯体化学の基準構造として知られる。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "N", x: -3.21, y: 0.0, z: 0.0 },
+        { type: "C", x: 2.05, y: 0.0, z: 0.0 },
+        { type: "N", x: 3.21, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 3 },
+        { from: 0, to: 3, order: 1 },
+        { from: 3, to: 4, order: 3 }
+      ]
+    }
+  },
+{
+    id: "CH3MgBr",
+    formula: "CH3MgBr",
+    name: "臭化メチルマグネシウム (Methylmagnesium Bromide)",
+    geometry: "四面体メチル基＋直線Mg-Br構造 (CH3-Mg-Br)",
+    signature: "Br(Mg-1)|C(H-1,H-1,H-1,Mg-1)|H(C-1)|H(C-1)|H(C-1)|Mg(Br-1,C-1)",
+    desc: "最も代表的なグリニャール試薬だ。炭素-マグネシウム結合の強い分極によりメチル基が求核剤として働き、カルボニル化合物と反応して新しい炭素-炭素結合を形成する。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.10, y: 0.0, z: 0.0 },
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: 2.34, y: 0.0, z: 0.0 },
+        { type: "H", x: -2.46, y: 1.03, z: 0.0 },
+        { type: "H", x: -2.46, y: -0.51, z: 0.89 },
+        { type: "H", x: -2.46, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3MgCl",
+    formula: "CH3MgCl",
+    name: "塩化メチルマグネシウム (Methylmagnesium Chloride)",
+    geometry: "四面体メチル基＋直線Mg-Cl構造 (CH3-Mg-Cl)",
+    signature: "C(H-1,H-1,H-1,Mg-1)|Cl(Mg-1)|H(C-1)|H(C-1)|H(C-1)|Mg(C-1,Cl-1)",
+    desc: "塩素を含むメチル系グリニャール試薬だ。臭化メチルマグネシウムと同様に強力な求核剤・強塩基として機能し、工業的な医薬品や香料の合成で広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.10, y: 0.0, z: 0.0 },
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 2.18, y: 0.0, z: 0.0 },
+        { type: "H", x: -2.46, y: 1.03, z: 0.0 },
+        { type: "H", x: -2.46, y: -0.51, z: 0.89 },
+        { type: "H", x: -2.46, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H5MgBr",
+    formula: "C2H5MgBr",
+    name: "臭化エチルマグネシウム (Ethylmagnesium Bromide)",
+    geometry: "ジグザグエチル鎖＋直線Mg-Br構造 (CH3-CH2-Mg-Br)",
+    signature: "Br(Mg-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,Mg-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Mg(Br-1,C-1)",
+    desc: "ブロモエタンと金属マグネシウムから容易に調製できる定番のグリニャール試薬だ。有機合成の実験室において、エチル基の導入や強塩基としての脱プロトン化に頻用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -3.20, y: -0.55, z: 0.0 },
+        { type: "C", x: -1.85, y: 0.15, z: 0.0 },
+        { type: "Mg", x: 0.15, y: 0.0, z: 0.0 },
+        { type: "Br", x: 2.49, y: -0.15, z: 0.0 },
+        { type: "H", x: -4.02, y: 0.16, z: 0.0 },
+        { type: "H", x: -3.28, y: -1.18, z: 0.89 },
+        { type: "H", x: -3.28, y: -1.18, z: -0.89 },
+        { type: "H", x: -1.78, y: 0.78, z: 0.89 },
+        { type: "H", x: -1.78, y: 0.78, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C6H5MgBr",
+    formula: "C6H5MgBr",
+    name: "臭化フェニルマグネシウム (Phenylmagnesium Bromide)",
+    geometry: "平面芳香環＋直線Mg-Br構造 (C6H5-Mg-Br)",
+    signature: "Br(Mg-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,Mg-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Mg(Br-1,C-1)",
+    desc: "ブロモベンゼンとマグネシウムから得られる芳香族グリニャール試薬だ。ベンゼン環（フェニル基）を直接アルデヒドやケトンへ付加でき、トリフェニルメタノールなどの合成に用いられる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.40, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.10, y: 1.21, z: 0.0 },
+        { type: "C", x: -2.50, y: 1.21, z: 0.0 },
+        { type: "C", x: -3.20, y: 0.0, z: 0.0 },
+        { type: "C", x: -2.50, y: -1.21, z: 0.0 },
+        { type: "C", x: -1.10, y: -1.21, z: 0.0 },
+        { type: "Mg", x: 1.70, y: 0.0, z: 0.0 },
+        { type: "Br", x: 4.04, y: 0.0, z: 0.0 },
+        { type: "H", x: -0.56, y: 2.15, z: 0.0 },
+        { type: "H", x: -3.04, y: 2.15, z: 0.0 },
+        { type: "H", x: -4.29, y: 0.0, z: 0.0 },
+        { type: "H", x: -3.04, y: -2.15, z: 0.0 },
+        { type: "H", x: -0.56, y: -2.15, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 5, to: 12, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Mg(CH3)2",
+    formula: "Mg(CH3)2",
+    name: "ジメチルマグネシウム (Dimethylmagnesium)",
+    geometry: "直線C-Mg-C骨格＋両端四面体メチル基 (CH3-Mg-CH3)",
+    signature: "C(H-1,H-1,H-1,Mg-1)|C(H-1,H-1,H-1,Mg-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Mg(C-1,C-1)",
+    desc: "マグネシウムに2つのメチル基が結合した対称な有機金属化合物だ。グリニャール試薬の溶液中でシュレンク平衡によって生成し、ハロゲンを含まない強力なメチル化剤として機能する。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -2.10, y: 0.0, z: 0.0 },
+        { type: "C", x: 2.10, y: 0.0, z: 0.0 },
+        { type: "H", x: -2.46, y: 1.03, z: 0.0 },
+        { type: "H", x: -2.46, y: -0.51, z: 0.89 },
+        { type: "H", x: -2.46, y: -0.51, z: -0.89 },
+        { type: "H", x: 2.46, y: -1.03, z: 0.0 },
+        { type: "H", x: 2.46, y: 0.51, z: 0.89 },
+        { type: "H", x: 2.46, y: 0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Mg(OCH3)2",
+    formula: "Mg(OCH3)2",
+    name: "マグネシウムメトキシド (Magnesium Methoxide)",
+    geometry: "対称アルコキシド構造 (CH3-O-Mg-O-CH3)",
+    signature: "C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Mg(O-1,O-1)|O(C-1,Mg-1)|O(C-1,Mg-1)",
+    desc: "金属マグネシウムとメタノールの反応で得られる金属アルコキシドだ。有機合成の縮合触媒として使われるほか、古い酸性紙の劣化を防ぐ脱酸処理剤としても文化財保存に利用される。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.85, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.85, y: 0.0, z: 0.0 },
+        { type: "C", x: -3.27, y: 0.0, z: 0.0 },
+        { type: "C", x: 3.27, y: 0.0, z: 0.0 },
+        { type: "H", x: -3.63, y: 1.03, z: 0.0 },
+        { type: "H", x: -3.63, y: -0.51, z: 0.89 },
+        { type: "H", x: -3.63, y: -0.51, z: -0.89 },
+        { type: "H", x: 3.63, y: -1.03, z: 0.0 },
+        { type: "H", x: 3.63, y: 0.51, z: 0.89 },
+        { type: "H", x: 3.63, y: 0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CaCl2",
+    formula: "CaCl2",
+    name: "塩化カルシウム (Calcium Chloride)",
+    geometry: "直線構造 (結合角 180度 / Ca-Cl 2.51 Å)",
+    signature: "Ca(Cl-1,Cl-1)|Cl(Ca-1)|Cl(Ca-1)",
+    desc: "極めて高い吸湿性・潮解性を持つ白色の塩だ。押入れ用の除湿剤や実験室の乾燥剤、さらに水に溶ける際の発熱と凝固点降下を活かした道路の融雪剤として広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: -2.51, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 2.51, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaF2",
+    formula: "CaF2",
+    name: "フッ化カルシウム (Calcium Fluoride)",
+    geometry: "直線構造 (結合角 180度 / Ca-F 2.10 Å)",
+    signature: "Ca(F-1,F-1)|F(Ca-1)|F(Ca-1)",
+    desc: "天然には蛍石（フローライト）として産出する鉱物だ。異常部分分散という優れた光学特性を持つため、高級カメラレンズや天体望遠鏡の色収差を補正するレンズ材料として重宝される。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "F", x: -2.10, y: 0.0, z: 0.0 },
+        { type: "F", x: 2.10, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaBr2",
+    formula: "CaBr2",
+    name: "臭化カルシウム (Calcium Bromide)",
+    geometry: "直線構造 (結合角 180度 / Ca-Br 2.67 Å)",
+    signature: "Br(Ca-1)|Br(Ca-1)|Ca(Br-1,Br-1)",
+    desc: "水によく溶けて高密度の水溶液を作る吸湿性の白色粉末だ。主に石油・天然ガス採掘時の坑井制御用ブライン（高比重塩水）や、難燃剤・写真材料の原料として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: -2.67, y: 0.0, z: 0.0 },
+        { type: "Br", x: 2.67, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaI2",
+    formula: "CaI2",
+    name: "ヨウ化カルシウム (Calcium Iodide)",
+    geometry: "直線構造 (結合角 180度 / Ca-I 2.88 Å)",
+    signature: "Ca(I-1,I-1)|I(Ca-1)|I(Ca-1)",
+    desc: "空気中の水分や二酸化炭素を吸収しやすい無色のイオン結晶だ。写真工業の増感剤や特殊なシンチレーター結晶の母体材料、無機合成のヨウ素源として用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "I", x: -2.88, y: 0.0, z: 0.0 },
+        { type: "I", x: 2.88, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaH2",
+    formula: "CaH2",
+    name: "水素化カルシウム (Calcium Hydride)",
+    geometry: "直線構造 (結合角 180度 / Ca-H 2.05 Å)",
+    signature: "Ca(H-1,H-1)|H(Ca-1)|H(Ca-1)",
+    desc: "水と反応して水素ガスを発生する灰白色の金属水素化物だ。有機化学の実験室において、アミンや炭化水素などの溶媒から微量の水分を除去する強力な乾燥剤として定番である。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "H", x: 2.05, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CaO",
+    formula: "CaO",
+    name: "酸化カルシウム (Calcium Oxide)",
+    geometry: "直線構造 (2原子 / Ca=O 1.82 Å)",
+    signature: "Ca(O-2)|O(Ca-2)",
+    desc: "生石灰とも呼ばれる白色の塩基性酸化物だ。水と反応すると強い発熱を伴って水酸化カルシウムになる性質を活かし、海苔の乾燥剤や駅弁の発熱ユニット、製鉄の脱リン剤として広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: -0.91, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.91, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "Ca(OH)2",
+    formula: "Ca(OH)2",
+    name: "水酸化カルシウム (Calcium Hydroxide)",
+    geometry: "直線構造 (気相モノマー / H-O-Ca-O-H)",
+    signature: "Ca(O-1,O-1)|H(O-1)|H(O-1)|O(Ca-1,H-1)|O(Ca-1,H-1)",
+    desc: "消石灰として知られる白色粉末で、水溶液は二酸化炭素を検出する「石灰水」となる。酸性土壌の中和剤や漆喰の原料、こんにゃくの凝固剤など幅広い用途を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -2.10, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.10, y: 0.0, z: 0.0 },
+        { type: "H", x: -3.06, y: 0.0, z: 0.0 },
+        { type: "H", x: 3.06, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaS",
+    formula: "CaS",
+    name: "硫化カルシウム (Calcium Sulfide)",
+    geometry: "直線構造 (2原子 / Ca=S 2.32 Å)",
+    signature: "Ca(S-2)|S(Ca-2)",
+    desc: "カルシウムと硫黄からなる淡黄色の無機化合物だ。微量の重金属を添加すると強い蓄光性（リン光）を示すため、古くから夜光塗料や蛍光体の母体材料として研究されてきた。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: -1.16, y: 0.0, z: 0.0 },
+        { type: "S", x: 1.16, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "CaO2",
+    formula: "CaO2",
+    name: "過酸化カルシウム (Calcium Peroxide)",
+    geometry: "平面3員環構造 (Ca-O-O ペルオキシ環)",
+    signature: "Ca(O-1,O-1)|O(Ca-1,O-1)|O(Ca-1,O-1)",
+    desc: "水と接触すると穏やかに酸素を発生し続ける白色粉末だ。水田の稲の種もみコーティング（酸素供給）や、養殖池の水質改善、土壌浄化用の酸素発生剤として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 1.50, z: 0.0 },
+        { type: "O", x: -0.745, y: -0.50, z: 0.0 },
+        { type: "O", x: 0.745, y: -0.50, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaCO3",
+    formula: "CaCO3",
+    name: "炭酸カルシウム (Calcium Carbonate)",
+    geometry: "平面4員環炭酸塩構造 (Ca-O-C(=O)-O-)",
+    signature: "C(O-1,O-1,O-2)|Ca(O-1,O-1)|O(C-1,Ca-1)|O(C-1,Ca-1)|O(C-2)",
+    desc: "石灰石、大理石、貝殻、卵の殻などの主成分として自然界に極めて豊富に存在する。セメントやガラスの原料、紙の填料、チョークなど産業と生活のあらゆる場面を支えている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.35, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.57, z: 0.0 },
+        { type: "O", x: -1.12, y: -0.40, z: 0.0 },
+        { type: "O", x: 1.12, y: -0.40, z: 0.0 },
+        { type: "Ca", x: 0.0, y: -2.25, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaC2",
+    formula: "CaC2",
+    name: "炭化カルシウム (Calcium Carbide)",
+    geometry: "平面3員環構造 (Ca と C≡C の環状結合)",
+    signature: "C(C-3,Ca-1)|C(C-3,Ca-1)|Ca(C-1,C-1)",
+    desc: "カーバイドの名で知られる工業原料だ。水と反応して可燃性のアセチレンガスを発生するため、かつては鉱山や夜店のカーバイドランプに使われ、現在も製鉄の脱硫剤や化学合成に用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 1.65, z: 0.0 },
+        { type: "C", x: -0.60, y: -0.55, z: 0.0 },
+        { type: "C", x: 0.60, y: -0.55, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 2, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "Ca(CN)2",
+    formula: "Ca(CN)2",
+    name: "シアン化カルシウム (Calcium Cyanide)",
+    geometry: "直線構造 (N≡C-Ca-C≡N / 三重結合)",
+    signature: "C(Ca-1,N-3)|C(Ca-1,N-3)|Ca(C-1,C-1)|N(C-3)|N(C-3)",
+    desc: "黒色シアン化物とも呼ばれる無機塩だ。金鉱石から金を浸出・回収するシアン化法（青化法）において、シアン化ナトリウムの代替試薬として鉱業分野で利用される。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -2.35, y: 0.0, z: 0.0 },
+        { type: "N", x: -3.51, y: 0.0, z: 0.0 },
+        { type: "C", x: 2.35, y: 0.0, z: 0.0 },
+        { type: "N", x: 3.51, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 3 },
+        { from: 0, to: 3, order: 1 },
+        { from: 3, to: 4, order: 3 }
+      ]
+    }
+  },
+{
+    id: "Ca(HCOO)2",
+    formula: "Ca(HCOO)2",
+    name: "ギ酸カルシウム (Calcium Formate)",
+    geometry: "対称カルボキシラート構造 (H-C(=O)-O-Ca-O-C(=O)-H)",
+    signature: "C(H-1,O-1,O-2)|C(H-1,O-1,O-2)|Ca(O-1,O-1)|H(C-1)|H(C-1)|O(C-1,Ca-1)|O(C-1,Ca-1)|O(C-2)|O(C-2)",
+    desc: "ギ酸のカルシウム塩で、白色の結晶性粉末だ。セメントの硬化を促進するコンクリート混和剤として建設分野で広く使われるほか、家畜用飼料の保存料や酸性化剤としても利用される。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -2.10, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.10, y: 0.0, z: 0.0 },
+        { type: "C", x: -3.28, y: 0.68, z: 0.0 },
+        { type: "C", x: 3.28, y: -0.68, z: 0.0 },
+        { type: "O", x: -3.28, y: 1.90, z: 0.0 },
+        { type: "O", x: 3.28, y: -1.90, z: 0.0 },
+        { type: "H", x: -4.23, y: 0.13, z: 0.0 },
+        { type: "H", x: 4.23, y: -0.13, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 2 },
+        { from: 4, to: 6, order: 2 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ca(CH3COO)2",
+    formula: "Ca(CH3COO)2",
+    name: "酢酸カルシウム (Calcium Acetate)",
+    geometry: "対称アセタート構造 (CH3-C(=O)-O-Ca-O-C(=O)-CH3)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,O-1,O-2)|C(C-1,O-1,O-2)|Ca(O-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Ca-1)|O(C-1,Ca-1)|O(C-2)|O(C-2)",
+    desc: "酢酸のカルシウム塩だ。食品の安定剤やカルシウム強化剤として使われるほか、医療分野では腎不全患者の血中リン濃度を下げるリン吸着薬としても利用されている。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -2.10, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.10, y: 0.0, z: 0.0 },
+        { type: "C", x: -3.28, y: 0.68, z: 0.0 },
+        { type: "C", x: 3.28, y: -0.68, z: 0.0 },
+        { type: "O", x: -3.28, y: 1.90, z: 0.0 },
+        { type: "O", x: 3.28, y: -1.90, z: 0.0 },
+        { type: "C", x: -4.58, y: -0.07, z: 0.0 },
+        { type: "C", x: 4.58, y: 0.07, z: 0.0 },
+        { type: "H", x: -5.42, y: 0.63, z: 0.0 },
+        { type: "H", x: -4.64, y: -0.70, z: 0.89 },
+        { type: "H", x: -4.64, y: -0.70, z: -0.89 },
+        { type: "H", x: 5.42, y: -0.63, z: 0.0 },
+        { type: "H", x: 4.64, y: 0.70, z: 0.89 },
+        { type: "H", x: 4.64, y: 0.70, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 2 },
+        { from: 4, to: 6, order: 2 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 7, to: 9, order: 1 },
+        { from: 7, to: 10, order: 1 },
+        { from: 7, to: 11, order: 1 },
+        { from: 8, to: 12, order: 1 },
+        { from: 8, to: 13, order: 1 },
+        { from: 8, to: 14, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ca(OCH3)2",
+    formula: "Ca(OCH3)2",
+    name: "カルシウムメトキシド (Calcium Methoxide)",
+    geometry: "対称アルコキシド構造 (CH3-O-Ca-O-CH3)",
+    signature: "C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|Ca(O-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Ca-1)|O(C-1,Ca-1)",
+    desc: "金属カルシウムとメタノールの反応で得られる白色の金属アルコキシドだ。植物油からバイオディーゼル燃料を製造する際の固体塩基触媒として、再利用性の高さから注目されている。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -2.10, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.10, y: 0.0, z: 0.0 },
+        { type: "C", x: -3.52, y: 0.0, z: 0.0 },
+        { type: "C", x: 3.52, y: 0.0, z: 0.0 },
+        { type: "H", x: -3.88, y: 1.03, z: 0.0 },
+        { type: "H", x: -3.88, y: -0.51, z: 0.89 },
+        { type: "H", x: -3.88, y: -0.51, z: -0.89 },
+        { type: "H", x: 3.88, y: -1.03, z: 0.0 },
+        { type: "H", x: 3.88, y: 0.51, z: 0.89 },
+        { type: "H", x: 3.88, y: 0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 }
+      ]
+    }
+  },
+{
+    id: "AlCl3",
+    formula: "AlCl3",
+    name: "塩化アルミニウム (Aluminum Chloride)",
+    geometry: "平面三角形構造 (結合角 120度 / Al-Cl 2.06 Å)",
+    signature: "Al(Cl-1,Cl-1,Cl-1)|Cl(Al-1)|Cl(Al-1)|Cl(Al-1)",
+    desc: "アルミニウムと塩素からなる代表的なルイス酸だ。有機化学におけるフリーデル・クラフツ反応（芳香環のアルキル化・アシル化）の定番触媒として、石油化学や医薬品合成で広く用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 0.0, y: 2.06, z: 0.0 },
+        { type: "Cl", x: -1.78, y: -1.03, z: 0.0 },
+        { type: "Cl", x: 1.78, y: -1.03, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AlF3",
+    formula: "AlF3",
+    name: "フッ化アルミニウム (Aluminum Fluoride)",
+    geometry: "平面三角形構造 (結合角 120度 / Al-F 1.63 Å)",
+    signature: "Al(F-1,F-1,F-1)|F(Al-1)|F(Al-1)|F(Al-1)",
+    desc: "高い熱的安定性を持つ白色の無機化合物だ。アルミニウムを工業生産するホール・エルー法において、氷晶石の融点を下げて電解効率を高める重要な添加剤として不可欠である。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "F", x: 0.0, y: 1.63, z: 0.0 },
+        { type: "F", x: -1.41, y: -0.82, z: 0.0 },
+        { type: "F", x: 1.41, y: -0.82, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AlBr3",
+    formula: "AlBr3",
+    name: "臭化アルミニウム (Aluminum Bromide)",
+    geometry: "平面三角形構造 (結合角 120度 / Al-Br 2.22 Å)",
+    signature: "Al(Br-1,Br-1,Br-1)|Br(Al-1)|Br(Al-1)|Br(Al-1)",
+    desc: "塩化アルミニウムよりもさらに強いルイス酸性を示す試薬だ。有機溶媒への溶解性が高いため、低温でのフリーデル・クラフツ反応や炭化水素の異性化触媒として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: 0.0, y: 2.22, z: 0.0 },
+        { type: "Br", x: -1.92, y: -1.11, z: 0.0 },
+        { type: "Br", x: 1.92, y: -1.11, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AlI3",
+    formula: "AlI3",
+    name: "ヨウ化アルミニウム (Aluminum Iodide)",
+    geometry: "平面三角形構造 (結合角 120度 / Al-I 2.45 Å)",
+    signature: "Al(I-1,I-1,I-1)|I(Al-1)|I(Al-1)|I(Al-1)",
+    desc: "金属アルミニウムとヨウ素の直接反応で得られる強いルイス酸だ。有機合成では特定のエーテル結合やエステル結合を選択的に開裂させる脱保護試薬として使われる。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "I", x: 0.0, y: 2.45, z: 0.0 },
+        { type: "I", x: -2.12, y: -1.23, z: 0.0 },
+        { type: "I", x: 2.12, y: -1.23, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AlH3",
+    formula: "AlH3",
+    name: "水素化アルミニウム (Aluminum Hydride)",
+    geometry: "平面三角形構造 (結合角 120度 / Al-H 1.58 Å)",
+    signature: "Al(H-1,H-1,H-1)|H(Al-1)|H(Al-1)|H(Al-1)",
+    desc: "アランとも呼ばれるアルミニウムの水素化物だ。高い水素含有率と強力な還元作用を持ち、有機合成における選択的還元剤や、ロケット推進剤・水素貯蔵材料として研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.0, y: 1.58, z: 0.0 },
+        { type: "H", x: -1.37, y: -0.79, z: 0.0 },
+        { type: "H", x: 1.37, y: -0.79, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+{
+    id: "Al2O3",
+    formula: "Al2O3",
+    name: "酸化アルミニウム (Aluminum Oxide)",
+    geometry: "対称直線架橋構造 (O=Al-O-Al=O / Al-O 1.68 Å)",
+    signature: "Al(O-1,O-2)|Al(O-1,O-2)|O(Al-1,Al-1)|O(Al-2)|O(Al-2)",
+    desc: "アルミナとも呼ばれる高硬度・高融点の白色酸化物だ。天然の単結晶はコランダムと呼ばれ、微量の不純物を含むとルビーやサファイアになるほか、研磨剤やセラミックス原料として広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Al", x: -1.68, y: 0.0, z: 0.0 },
+        { type: "Al", x: 1.68, y: 0.0, z: 0.0 },
+        { type: "O", x: -3.28, y: 0.0, z: 0.0 },
+        { type: "O", x: 3.28, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 2 },
+        { from: 2, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "Al(OH)3",
+    formula: "Al(OH)3",
+    name: "水酸化アルミニウム (Aluminum Hydroxide)",
+    geometry: "平面三角形水酸化物構造 (Al(-O-H)3 / 結合角 120度)",
+    signature: "Al(O-1,O-1,O-1)|H(O-1)|H(O-1)|H(O-1)|O(Al-1,H-1)|O(Al-1,H-1)|O(Al-1,H-1)",
+    desc: "酸にも強塩基にも溶ける代表的な両性水酸化物だ。胃酸を中和する制酸剤として医薬品に配合されるほか、加熱で水を放出する性質を活かしてプラスチックの難燃剤にも利用される。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.72, z: 0.0 },
+        { type: "O", x: -1.49, y: -0.86, z: 0.0 },
+        { type: "O", x: 1.49, y: -0.86, z: 0.0 },
+        { type: "H", x: 0.83, y: 2.20, z: 0.0 },
+        { type: "H", x: -2.32, y: -0.38, z: 0.0 },
+        { type: "H", x: 1.49, y: -1.82, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Al2S3",
+    formula: "Al2S3",
+    name: "硫化アルミニウム (Aluminum Sulfide)",
+    geometry: "対称直線架橋構造 (S=Al-S-Al=S / Al-S 2.15 Å)",
+    signature: "Al(S-1,S-2)|Al(S-1,S-2)|S(Al-1,Al-1)|S(Al-2)|S(Al-2)",
+    desc: "アルミニウムと硫黄の高温反応で得られる灰白色の固体だ。水分に対して非常に敏感で、空気中の湿気や水と速やかに加水分解して水酸化アルミニウムと硫化水素を生成する。",
+    model3D: {
+      atoms: [
+        { type: "S", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Al", x: -2.15, y: 0.0, z: 0.0 },
+        { type: "Al", x: 2.15, y: 0.0, z: 0.0 },
+        { type: "S", x: -4.15, y: 0.0, z: 0.0 },
+        { type: "S", x: 4.15, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 2 },
+        { from: 2, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "AlN",
+    formula: "AlN",
+    name: "窒化アルミニウム (Aluminum Nitride)",
+    geometry: "直線構造 (2原子 / Al≡N 1.79 Å)",
+    signature: "Al(N-3)|N(Al-3)",
+    desc: "電気絶縁体でありながら金属に匹敵する極めて高い熱伝導率を持つセラミックス材料だ。その特殊な物性から、パワー半導体や高出力LEDの放熱基板・ヒートシンク材料として重宝される。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: -0.895, y: 0.0, z: 0.0 },
+        { type: "N", x: 0.895, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "AlP",
+    formula: "AlP",
+    name: "リン化アルミニウム (Aluminum Phosphide)",
+    geometry: "直線構造 (2原子 / Al≡P 2.10 Å)",
+    signature: "Al(P-3)|P(Al-3)",
+    desc: "III-V族のワイドギャップ半導体材料として知られる無機化合物だ。他のIII-V族半導体と混晶を作ることで発光ダイオード（LED）などの光電子デバイス材料に応用される。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: -1.05, y: 0.0, z: 0.0 },
+        { type: "P", x: 1.05, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 3 }
+      ]
+    }
+  },
+{
+    id: "Al(CH3)3",
+    formula: "Al(CH3)3",
+    name: "トリメチルアルミニウム (Trimethylaluminum)",
+    geometry: "平面三角形Al-C3骨格＋四面体メチル基 (Al(-CH3)3)",
+    signature: "Al(C-1,C-1,C-1)|C(Al-1,H-1,H-1,H-1)|C(Al-1,H-1,H-1,H-1)|C(Al-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "最も基本的な有機アルミニウム化合物だ。空気や水と激しく反応する自然発火性を持つが、半導体製造における原子層堆積（ALD）法で高品質なアルミナ薄膜を形成するための重要な前駆体として使われる。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.96, z: 0.0 },
+        { type: "C", x: -1.70, y: -0.98, z: 0.0 },
+        { type: "C", x: 1.70, y: -0.98, z: 0.0 },
+        { type: "H", x: 1.03, y: 2.32, z: 0.0 },
+        { type: "H", x: -0.51, y: 2.32, z: 0.89 },
+        { type: "H", x: -0.51, y: 2.32, z: -0.89 },
+        { type: "H", x: -2.52, y: -0.27, z: 0.0 },
+        { type: "H", x: -1.75, y: -1.61, z: 0.89 },
+        { type: "H", x: -1.75, y: -1.61, z: -0.89 },
+        { type: "H", x: 2.52, y: -0.27, z: 0.0 },
+        { type: "H", x: 1.75, y: -1.61, z: 0.89 },
+        { type: "H", x: 1.75, y: -1.61, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Al(C2H5)3",
+    formula: "Al(C2H5)3",
+    name: "トリエチルアルミニウム (Triethylaluminum)",
+    geometry: "平面三角形Al-C3骨格＋エチル鎖 (Al(-CH2-CH3)3)",
+    signature: "Al(C-1,C-1,C-1)|C(Al-1,C-1,H-1,H-1)|C(Al-1,C-1,H-1,H-1)|C(Al-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "ポリエチレンやポリプロピレンを工業生産するチーグラー・ナッタ触媒の助触媒として不可欠な有機金属化合物だ。現代のプラスチック産業を支える基礎試薬の一つである。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.96, z: 0.0 },
+        { type: "C", x: 1.32, y: 2.72, z: 0.0 },
+        { type: "C", x: -1.70, y: -0.98, z: 0.0 },
+        { type: "C", x: -3.02, y: -0.22, z: 0.0 },
+        { type: "C", x: 1.70, y: -0.98, z: 0.0 },
+        { type: "C", x: 1.70, y: -2.50, z: 0.0 },
+        { type: "H", x: -0.54, y: 2.27, z: 0.89 },
+        { type: "H", x: -0.54, y: 2.27, z: -0.89 },
+        { type: "H", x: 1.32, y: 3.81, z: 0.0 },
+        { type: "H", x: 1.86, y: 2.41, z: 0.89 },
+        { type: "H", x: 1.86, y: 2.41, z: -0.89 },
+        { type: "H", x: -1.70, y: -1.61, z: 0.89 },
+        { type: "H", x: -1.70, y: -1.61, z: -0.89 },
+        { type: "H", x: -3.96, y: -0.76, z: 0.0 },
+        { type: "H", x: -3.02, y: 0.41, z: 0.89 },
+        { type: "H", x: -3.02, y: 0.41, z: -0.89 },
+        { type: "H", x: 2.24, y: -0.67, z: 0.89 },
+        { type: "H", x: 2.24, y: -0.67, z: -0.89 },
+        { type: "H", x: 2.64, y: -3.04, z: 0.0 },
+        { type: "H", x: 1.16, y: -2.81, z: 0.89 },
+        { type: "H", x: 1.16, y: -2.81, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 5, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 2, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 },
+        { from: 4, to: 14, order: 1 },
+        { from: 4, to: 15, order: 1 },
+        { from: 4, to: 16, order: 1 },
+        { from: 5, to: 17, order: 1 },
+        { from: 5, to: 18, order: 1 },
+        { from: 6, to: 19, order: 1 },
+        { from: 6, to: 20, order: 1 },
+        { from: 6, to: 21, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Al(CH3)2Cl",
+    formula: "Al(CH3)2Cl",
+    name: "塩化ジメチルアルミニウム (Dimethylaluminum Chloride)",
+    geometry: "平面三角形構造 (Al(CH3)2Cl)",
+    signature: "Al(C-1,C-1,Cl-1)|C(Al-1,H-1,H-1,H-1)|C(Al-1,H-1,H-1,H-1)|Cl(Al-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "トリメチルアルミニウムのメチル基1つを塩素に置き換えた有機金属試薬だ。適度なルイス酸性と求核性を併せ持ち、有機合成におけるエン反応やディールス・アルダー反応の触媒として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 0.0, y: 2.06, z: 0.0 },
+        { type: "C", x: -1.70, y: -0.98, z: 0.0 },
+        { type: "C", x: 1.70, y: -0.98, z: 0.0 },
+        { type: "H", x: -2.52, y: -0.27, z: 0.0 },
+        { type: "H", x: -1.75, y: -1.61, z: 0.89 },
+        { type: "H", x: -1.75, y: -1.61, z: -0.89 },
+        { type: "H", x: 2.52, y: -0.27, z: 0.0 },
+        { type: "H", x: 1.75, y: -1.61, z: 0.89 },
+        { type: "H", x: 1.75, y: -1.61, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 3, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Al(OCH3)3",
+    formula: "Al(OCH3)3",
+    name: "アルミニウムメトキシド (Aluminum Methoxide)",
+    geometry: "平面三角形アルコキシド構造 (Al(-O-CH3)3)",
+    signature: "Al(O-1,O-1,O-1)|C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(Al-1,C-1)|O(Al-1,C-1)|O(Al-1,C-1)",
+    desc: "アルミニウムに3つのメトキシ基が結合した金属アルコキシドだ。加水分解と重縮合を制御するゾル・ゲル法において、高純度なアルミナ薄膜や多孔質セラミックスの出発原料として用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.72, z: 0.0 },
+        { type: "C", x: 1.23, y: 2.43, z: 0.0 },
+        { type: "O", x: -1.49, y: -0.86, z: 0.0 },
+        { type: "C", x: -2.72, y: -0.15, z: 0.0 },
+        { type: "O", x: 1.49, y: -0.86, z: 0.0 },
+        { type: "C", x: 1.49, y: -2.28, z: 0.0 },
+        { type: "H", x: 1.23, y: 3.52, z: 0.0 },
+        { type: "H", x: 1.77, y: 2.12, z: 0.89 },
+        { type: "H", x: 1.77, y: 2.12, z: -0.89 },
+        { type: "H", x: -3.66, y: -0.69, z: 0.0 },
+        { type: "H", x: -2.72, y: 0.48, z: 0.89 },
+        { type: "H", x: -2.72, y: 0.48, z: -0.89 },
+        { type: "H", x: 2.43, y: -2.82, z: 0.0 },
+        { type: "H", x: 0.95, y: -2.59, z: 0.89 },
+        { type: "H", x: 0.95, y: -2.59, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 5, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 6, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 6, to: 15, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Al(OC2H5)3",
+    formula: "Al(OC2H5)3",
+    name: "アルミニウムエトキシド (Aluminum Ethoxide)",
+    geometry: "平面三角形アルコキシド構造 (Al(-O-CH2-CH3)3)",
+    signature: "Al(O-1,O-1,O-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(Al-1,C-1)|O(Al-1,C-1)|O(Al-1,C-1)",
+    desc: "アルミニウムのエトキシド塩だ。アルデヒド2分子からエステルを合成するティシチェンコ反応や、ケトンを選択的にアルコールへ還元する反応の触媒として有機化学で広く知られる。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.72, z: 0.0 },
+        { type: "C", x: 1.23, y: 2.43, z: 0.0 },
+        { type: "C", x: 1.23, y: 3.95, z: 0.0 },
+        { type: "O", x: -1.49, y: -0.86, z: 0.0 },
+        { type: "C", x: -2.72, y: -0.15, z: 0.0 },
+        { type: "C", x: -4.04, y: -0.91, z: 0.0 },
+        { type: "O", x: 1.49, y: -0.86, z: 0.0 },
+        { type: "C", x: 1.49, y: -2.28, z: 0.0 },
+        { type: "C", x: 2.81, y: -3.04, z: 0.0 },
+        { type: "H", x: 1.77, y: 2.12, z: 0.89 },
+        { type: "H", x: 1.77, y: 2.12, z: -0.89 },
+        { type: "H", x: 2.17, y: 4.49, z: 0.0 },
+        { type: "H", x: 0.69, y: 4.26, z: 0.89 },
+        { type: "H", x: 0.69, y: 4.26, z: -0.89 },
+        { type: "H", x: -2.72, y: 0.48, z: 0.89 },
+        { type: "H", x: -2.72, y: 0.48, z: -0.89 },
+        { type: "H", x: -4.98, y: -0.37, z: 0.0 },
+        { type: "H", x: -4.04, y: -1.54, z: 0.89 },
+        { type: "H", x: -4.04, y: -1.54, z: -0.89 },
+        { type: "H", x: 0.95, y: -2.59, z: 0.89 },
+        { type: "H", x: 0.95, y: -2.59, z: -0.89 },
+        { type: "H", x: 2.81, y: -4.13, z: 0.0 },
+        { type: "H", x: 3.35, y: -2.73, z: 0.89 },
+        { type: "H", x: 3.35, y: -2.73, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 6, order: 1 },
+        { from: 0, to: 7, order: 1 },
+        { from: 7, to: 8, order: 1 },
+        { from: 8, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 2, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 },
+        { from: 3, to: 14, order: 1 },
+        { from: 5, to: 15, order: 1 },
+        { from: 5, to: 16, order: 1 },
+        { from: 6, to: 17, order: 1 },
+        { from: 6, to: 18, order: 1 },
+        { from: 6, to: 19, order: 1 },
+        { from: 8, to: 20, order: 1 },
+        { from: 8, to: 21, order: 1 },
+        { from: 9, to: 22, order: 1 },
+        { from: 9, to: 23, order: 1 },
+        { from: 9, to: 24, order: 1 }
+      ]
+    }
+  },
 
 
 
@@ -7444,9 +9356,85 @@ const QUANTUM_ELEMENT_SPECS = {
     mullikenEN: "4.29 eV",
     ionizationEnergy: 800.6,
     electronAffinity: 26.7,
-    nmrIsotope: "11B (Spin 3/2, 80.1%)",
+   nmrIsotope: "11B (Spin 3/2, 80.1%)",
     cloudColor: "#f472b6",
     coreColor: "#db2777"
+  },
+  Na: {
+    z: 11,
+    enName: "SODIUM",
+    atomicMass: "22.990 u",
+    shells: "K:2, L:8, M:1",
+    shellCount: 3,
+    baseConfig: "[Ne] 3s1",
+    valenceElectrons: 1,
+    targetOctet: 8,
+    covalentRadius: 166,
+    vdwRadius: 227,
+    paulingEN: 0.93,
+    mullikenEN: "2.85 eV",
+    ionizationEnergy: 495.8,
+    electronAffinity: 52.8,
+    nmrIsotope: "23Na (Spin 3/2, 100%)",
+    cloudColor: "#c084fc",
+    coreColor: "#9333ea"
+  },
+  Mg: {
+    z: 12,
+    enName: "MAGNESIUM",
+    atomicMass: "24.305 u",
+    shells: "K:2, L:8, M:2",
+    shellCount: 3,
+    baseConfig: "[Ne] 3s2",
+    valenceElectrons: 2,
+    targetOctet: 8,
+    covalentRadius: 141,
+    vdwRadius: 173,
+    paulingEN: 1.31,
+    mullikenEN: "3.75 eV",
+    ionizationEnergy: 737.7,
+    electronAffinity: -40.0,
+    nmrIsotope: "25Mg (Spin 5/2, 10.0%)",
+    cloudColor: "#a3e635",
+    coreColor: "#65a30d"
+  },
+  Al: {
+    z: 13,
+    enName: "ALUMINUM",
+    atomicMass: "26.982 u",
+    shells: "K:2, L:8, M:3",
+    shellCount: 3,
+    baseConfig: "[Ne] 3s2 3p1",
+    valenceElectrons: 3,
+    targetOctet: 6,
+    covalentRadius: 121,
+    vdwRadius: 184,
+    paulingEN: 1.61,
+    mullikenEN: "3.23 eV",
+    ionizationEnergy: 577.5,
+    electronAffinity: 41.8,
+    nmrIsotope: "27Al (Spin 5/2, 100%)",
+    cloudColor: "#cbd5e1",
+    coreColor: "#64748b"
+  },
+  Ca: {
+    z: 20,
+    enName: "CALCIUM",
+    atomicMass: "40.078 u",
+    shells: "K:2, L:8, M:8, N:2",
+    shellCount: 4,
+    baseConfig: "[Ar] 4s2",
+    valenceElectrons: 2,
+    targetOctet: 8,
+    covalentRadius: 176,
+    vdwRadius: 231,
+    paulingEN: 1.00,
+    mullikenEN: "2.20 eV",
+    ionizationEnergy: 589.8,
+    electronAffinity: 2.4,
+    nmrIsotope: "43Ca (Spin 7/2, 0.135%)",
+    cloudColor: "#22d3ee",
+    coreColor: "#0891b2"
   }
 };
 
@@ -7512,9 +9500,23 @@ const BOND_ENTHALPY_TABLE = {
   "F-Si:1": 565,
   "B-H:1": 389,
   "B-C:1": 372,
-  "B-O:1": 536,
-"B-F:1": 613,
-  "B-Cl:1": 456
+"B-O:1": 536,
+  "B-F:1": 613,
+  "B-Cl:1": 456,
+  "Cl-Na:1": 412,
+  "F-Na:1": 479,
+  "H-Na:1": 186,
+  "Na-O:1": 256,
+  "Br-Mg:1": 318,
+  "Cl-Mg:1": 318,
+  "Mg-O:1": 363,
+  "Mg-O:2": 363,
+  "Al-Cl:1": 421,
+  "Al-F:1": 664,
+  "Al-O:1": 512,
+  "Ca-Cl:1": 398,
+  "Ca-O:1": 402,
+  "Ca-O:2": 402
 };
 
 // 段階アンロック式・官能基ブロック定義（結合線視認性確保のため 2 GRID_PITCH = 64px 基準で配置）
@@ -9000,10 +11002,12 @@ function evaluateMoleculeState() {
   });
 const signature = atomDescriptors.sort().join("|");
 
-  const matchedMolecule = typeof resolveMoleculeBySignature === "function"
+ const matchedMolecule = typeof resolveMoleculeBySignature === "function"
     ? resolveMoleculeBySignature(signature, atoms, bonds)
     : MOLECULE_DB.find(m => m.signature === signature);
 if (!matchedMolecule) {
+    console.log("[CHMISIM] actual signature:", signature);
+
     const unlistedMol = buildUnlistedMolecule(atoms, bonds, signature);
     const descText = unlistedMol.desc ? `\n${unlistedMol.desc}` : "";
     return {
@@ -9312,12 +11316,12 @@ function updateLiveFormulaInspector() {
     adj.get(a2.id).push({ atom: a1, order });
   });
 
-  // 残余結合手（未接続の原子価）の計算
-  const defaultValence = { H: 1, Cl: 1, Br: 1, F: 1, I: 1, O: 2, S: 2, N: 3, P: 3, B: 3, C: 4, Si: 4 };
+// 残余結合手（未接続の原子価）の計算
+  const defaultValence = { H: 1, Cl: 1, Br: 1, F: 1, I: 1, O: 2, S: 2, N: 3, P: 3, B: 3, C: 4, Si: 4, Na: 1, Mg: 2, Al: 3, Ca: 2 };
   let openHands = 0;
   atoms.forEach(a => {
     const used = (adj.get(a.id) || []).reduce((sum, e) => sum + e.order, 0);
-    const maxV = (typeof ELEMENT_DATA !== "undefined" && ELEMENT_DATA[a.type] && ELEMENT_DATA[a.type].valence) || defaultValence[a.type] || 4;
+    const maxV = (typeof ELEMENTS !== "undefined" && ELEMENTS[a.type] && ELEMENTS[a.type].valence) || defaultValence[a.type] || 4;
     openHands += Math.abs(maxV - used);
   });
 
@@ -9407,7 +11411,18 @@ function updateLiveFormulaInspector() {
   if (hasEther) detectedGroups.push("エーテル結合(-O-)");
   if (countCH3 > 0) detectedGroups.push(`メチル基(-CH3)${countCH3 > 1 ? "x" + countCH3 : ""}`);
 
-  const hillFormula = formatHillFormula(counts);
+ const hillFormula = formatHillFormula(counts);
+  let displayFormula = hillFormula;
+  if (openHands === 0 && typeof MOLECULE_DB !== "undefined") {
+    const sig = atoms
+      .map(a => `${a.type}(${(adj.get(a.id) || []).map(l => `${l.atom.type}-${l.order}`).sort().join(",")})`)
+      .sort()
+      .join("|");
+    const matched = MOLECULE_DB.find(m => m.signature === sig);
+    if (matched && matched.formula) {
+      displayFormula = matched.formula;
+    }
+  }
 
   // 示性式の自動組み立て（特定の官能基が切り出せる場合）
   let rationalFormula = "";
@@ -9435,9 +11450,9 @@ function updateLiveFormulaInspector() {
     }
   }
 
-  const formulaText = rationalFormula
-    ? `分子式: <b>${hillFormula}</b> <span style="color: #4ade80;">→ 示性式: <b>${rationalFormula}</b></span>`
-    : `分子式: <b>${hillFormula}</b>`;
+const formulaText = rationalFormula
+    ? `分子式: <b>${displayFormula}</b> <span style="color: #4ade80;">→ 示性式: <b>${rationalFormula}</b></span>`
+    : `分子式: <b>${displayFormula}</b>`;
 
   const handStatus = openHands === 0
     ? `<span style="color: #4ade80;">[原子価: 過不足なし]</span>`
@@ -12326,6 +14341,22 @@ const devLogs = [
       "【次回実装予定】"
     ]
   },
+
+  {
+    tag: "CHEMISIM",
+    date: "02/12/2026",
+    title: "完成",
+    details: [
+      "最後の分子THCを追加。3DデータはPubChemから引っ張ってきたので完璧。",
+      "ほかの3Dデータも修正しろよ",
+      "4金属拡張（Na・Mg・Ca・Al の計68分子追加、総計263分子",
+      "",
+      "",
+      "",
+      "【次回実装予定】"
+    ]
+  },
+
 
  {
     tag: "分子追加、UI",
