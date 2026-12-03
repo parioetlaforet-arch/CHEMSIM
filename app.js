@@ -1,6 +1,7 @@
 
 
-    /* parioetlaforet@gmail.com  M.morimoto   12_02_2026  */
+
+    /* parioetlaforet@Gmail.com  M.morimoto   03_02_2026  */
 // ======================================================================
 // 【第1章：基盤環境・幾何座標・システム設定 (Environment & Layout)】
 // 2D作業キャンバス寸法、グリッド吸着ピッチ、3Dビューア基本定数
@@ -44,10 +45,18 @@ const ELEMENTS = {
   B: { symbol: "B", name: "ホウ素", valence: 3, color: "#f472b6", strokeColor: "#fbcfe8", textColor: "#0f172a", radius2D: 20, radius3D: 0.43 },
   Na: { symbol: "Na", name: "ナトリウム", valence: 1, color: "#a855f7", strokeColor: "#e9d5ff", textColor: "#f8fafc", radius2D: 25, radius3D: 0.56 },
   Mg: { symbol: "Mg", name: "マグネシウム", valence: 2, color: "#84cc16", strokeColor: "#d9f99d", textColor: "#0f172a", radius2D: 24, radius3D: 0.54 },
-  Al: { symbol: "Al", name: "アルミニウム", valence: 3, color: "#94a3b8", strokeColor: "#e2e8f0", textColor: "#0f172a", radius2D: 23, radius3D: 0.52 },
-  Ca: { symbol: "Ca", name: "カルシウム", valence: 2, color: "#06b6d4", strokeColor: "#a5f3fc", textColor: "#0f172a", radius2D: 26, radius3D: 0.58 }
+ Al: { symbol: "Al", name: "アルミニウム", valence: 3, color: "#94a3b8", strokeColor: "#e2e8f0", textColor: "#0f172a", radius2D: 23, radius3D: 0.52 },
+  Ca: { symbol: "Ca", name: "カルシウム", valence: 2, color: "#06b6d4", strokeColor: "#a5f3fc", textColor: "#0f172a", radius2D: 26, radius3D: 0.58 },
+  Li: { symbol: "Li", name: "リチウム", valence: 1, color: "#c084fc", strokeColor: "#f3e8ff", textColor: "#0f172a", radius2D: 22, radius3D: 0.48 },
+  K: { symbol: "K", name: "カリウム", valence: 1, color: "#7c3aed", strokeColor: "#ddd6fe", textColor: "#f8fafc", radius2D: 27, radius3D: 0.60 },
+ Zn: { symbol: "Zn", name: "亜鉛", valence: 2, color: "#6366f1", strokeColor: "#c7d2fe", textColor: "#f8fafc", radius2D: 23, radius3D: 0.52 },
+  Ag: { symbol: "Ag", name: "銀", valence: 1, color: "#cbd5e1", strokeColor: "#f8fafc", textColor: "#0f172a", radius2D: 25, radius3D: 0.56 },
+  Ti: { symbol: "Ti", name: "チタン", valence: 4, color: "#64748b", strokeColor: "#cbd5e1", textColor: "#f8fafc", radius2D: 24, radius3D: 0.55 },
+  Ni: { symbol: "Ni", name: "ニッケル", valence: 2, color: "#10b981", strokeColor: "#a7f3d0", textColor: "#0f172a", radius2D: 23, radius3D: 0.51 },
+Cu: { symbol: "Cu", name: "銅", valence: 2, color: "#f97316", strokeColor: "#fed7aa", textColor: "#0f172a", radius2D: 23, radius3D: 0.52 },
+  Fe: { symbol: "Fe", name: "鉄", valence: 3, color: "#b45309", strokeColor: "#fde68a", textColor: "#f8fafc", radius2D: 23, radius3D: 0.52 },
+  Au: { symbol: "Au", name: "金", valence: 1, color: "#eab308", strokeColor: "#fef08a", textColor: "#0f172a", radius2D: 25, radius3D: 0.57 }
 };
-
 
 const MOLECULE_DB = [
 
@@ -9101,6 +9110,2856 @@ id: "C17H21NO4_COCAINE",
       ]
     }
   },
+{
+    id: "LiH",
+    formula: "LiH",
+    name: "水素化リチウム (Lithium Hydride)",
+    geometry: "直線構造 (2原子 / Li-H 1.60 Å)",
+    signature: "H(Li-1)|Li(H-1)",
+    desc: "最も軽い金属水素化物だ。水と激しく反応して大量の水素ガスを発生させる性質を持ち、携帯用の水素発生剤や有機合成の還元剤、さらには原子炉の中性子遮蔽材としても利用される。",
+    model3D: {
+      atoms: [
+        { type: "Li", x: -0.80, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.80, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "LiF",
+    formula: "LiF",
+    name: "フッ化リチウム (Lithium Fluoride)",
+    geometry: "直線構造 (2原子 / Li-F 1.56 Å)",
+    signature: "F(Li-1)|Li(F-1)",
+    desc: "紫外線から赤外線まで極めて広い波長域の光を透過する無色のイオン結晶だ。その優れた光学特性から真空紫外線用のレンズやプリズム、さらに放射線量を測定する熱ルミネッセンス線量計（TLD）の素子に使われる。",
+    model3D: {
+      atoms: [
+        { type: "Li", x: -0.78, y: 0.0, z: 0.0 },
+        { type: "F", x: 0.78, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "LiCl",
+    formula: "LiCl",
+    name: "塩化リチウム (Lithium Chloride)",
+    geometry: "直線構造 (2原子 / Li-Cl 2.02 Å)",
+    signature: "Cl(Li-1)|Li(Cl-1)",
+    desc: "極めて強い吸湿性（潮解性）を持つ白色の塩だ。空気中の水分を効率よく吸収するため業務用デシカント除湿機のローターに用いられるほか、金属リチウムを溶融塩電解で製造する際の原料にもなる。",
+    model3D: {
+      atoms: [
+        { type: "Li", x: -1.01, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 1.01, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "LiBr",
+    formula: "LiBr",
+    name: "臭化リチウム (Lithium Bromide)",
+    geometry: "直線構造 (2原子 / Li-Br 2.17 Å)",
+    signature: "Br(Li-1)|Li(Br-1)",
+    desc: "塩化リチウムと同様に非常に強い吸湿性を持つハロゲン化リチウムだ。水蒸気を吸収する性質を活かして、フロンを使わない大型ビルの吸収式冷凍機・空調システムの吸収液として広く利用されている。",
+    model3D: {
+      atoms: [
+        { type: "Li", x: -1.085, y: 0.0, z: 0.0 },
+        { type: "Br", x: 1.085, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "LiI",
+    formula: "LiI",
+    name: "ヨウ化リチウム (Lithium Iodide)",
+    geometry: "直線構造 (2原子 / Li-I 2.39 Å)",
+    signature: "I(Li-1)|Li(I-1)",
+    desc: "高いイオン伝導性を持つハロゲン化リチウムだ。長寿命・高信頼性が求められる心臓ペースメーカー用の固体電解質電池に採用されてきた歴史があり、高温電池や有機合成の試薬としても活躍する。",
+    model3D: {
+      atoms: [
+        { type: "Li", x: -1.195, y: 0.0, z: 0.0 },
+        { type: "I", x: 1.195, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+{
+    id: "Li2O",
+    formula: "Li2O",
+    name: "酸化リチウム (Lithium Oxide)",
+    geometry: "直線構造 (Li-O-Li / Li-O 1.60 Å)",
+    signature: "Li(O-1)|Li(O-1)|O(Li-1,Li-1)",
+    desc: "金属リチウムを酸素中で燃焼させると生成する白色の塩基性酸化物だ。低膨張ガラスやセラミックスの融剤として用いられるほか、核融合炉でトリチウムを増殖するブランケット材料の候補としても研究されている。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Li", x: -1.60, y: 0.0, z: 0.0 },
+        { type: "Li", x: 1.60, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "LiOH",
+    formula: "LiOH",
+    name: "水酸化リチウム (Lithium Hydroxide)",
+    geometry: "直線構造 (Li-O-H / Li-O 1.58 Å)",
+    signature: "H(O-1)|Li(O-1)|O(H-1,Li-1)",
+    desc: "軽量でありながら単位質量あたりの二酸化炭素吸収能力が極めて高い強塩基だ。宇宙船や潜水艦の生命維持装置におけるCO2除去剤として活躍し、リチウムイオン電池正極材の原料としても重要である。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Li", x: -1.58, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.96, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Li2S",
+    formula: "Li2S",
+    name: "硫化リチウム (Lithium Sulfide)",
+    geometry: "直線構造 (Li-S-Li / Li-S 2.05 Å)",
+    signature: "Li(S-1)|Li(S-1)|S(Li-1,Li-1)",
+    desc: "次世代の全固体リチウムイオン電池における硫化物系固体電解質の主要原料であり、高エネルギー密度を誇るリチウム硫黄電池の放電生成物としても注目される無機化合物だ。",
+    model3D: {
+      atoms: [
+        { type: "S", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Li", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "Li", x: 2.05, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Li3N",
+    formula: "Li3N",
+    name: "窒化リチウム (Lithium Nitride)",
+    geometry: "平面三角形構造 (N(-Li)3 / Li-N 1.76 Å)",
+    signature: "Li(N-1)|Li(N-1)|Li(N-1)|N(Li-1,Li-1,Li-1)",
+    desc: "アルカリ金属の中で唯一、室温でも窒素ガスと直接反応して生成する赤褐色の安定な窒化物だ。高いリチウムイオン伝導性を示し、水素吸蔵材料や固体電解質の研究対象として知られる。",
+    model3D: {
+      atoms: [
+        { type: "N", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Li", x: 0.0, y: 1.76, z: 0.0 },
+        { type: "Li", x: -1.52, y: -0.88, z: 0.0 },
+        { type: "Li", x: 1.52, y: -0.88, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Li2CO3",
+    formula: "Li2CO3",
+    name: "炭酸リチウム (Lithium Carbonate)",
+    geometry: "平面炭酸骨格構造 (O=C(-O-Li)2)",
+    signature: "C(O-1,O-1,O-2)|Li(O-1)|Li(O-1)|O(C-1,Li-1)|O(C-1,Li-1)|O(C-2)",
+    desc: "リチウムイオン電池の正極材料を製造するための最も基礎的な原料であり、現代の電動化社会を支える重要物質だ。耐熱ガラスの添加剤や、医療分野では双極性障害の気分安定薬としても用いられる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.22, z: 0.0 },
+        { type: "O", x: -1.16, y: -0.67, z: 0.0 },
+        { type: "O", x: 1.16, y: -0.67, z: 0.0 },
+        { type: "Li", x: -2.65, y: -0.05, z: 0.0 },
+        { type: "Li", x: 2.65, y: -0.05, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CH3Li",
+    formula: "CH3Li",
+    name: "メチルリチウム (Methyllithium)",
+    geometry: "四面体構造 (Li-CH3 / C-Li 2.00 Å)",
+    signature: "C(H-1,H-1,H-1,Li-1)|H(C-1)|H(C-1)|H(C-1)|Li(C-1)",
+    desc: "最も単純な有機リチウム試薬だ。炭素-リチウム結合が強く分極しているため極めて高い求核性と強塩基性を持ち、有機合成でメチル基を導入する際の定番試薬として活躍する。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Li", x: -2.00, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.36, y: 1.03, z: 0.0 },
+        { type: "H", x: 0.36, y: -0.51, z: 0.89 },
+        { type: "H", x: 0.36, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H5Li",
+    formula: "C2H5Li",
+    name: "エチルリチウム (Ethyllithium)",
+    geometry: "四面体鎖状構造 (Li-CH2-CH3)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,Li-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Li(C-1)",
+    desc: "エチル基にリチウムが直接結合した有機金属化合物だ。高い反応性を持ち、合成ゴムや機能性ポリマーを製造するアニオン重合の開始剤や有機合成試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.32, y: 0.76, z: 0.0 },
+        { type: "Li", x: -1.73, y: 1.00, z: 0.0 },
+        { type: "H", x: 0.0, y: -0.63, z: 0.89 },
+        { type: "H", x: 0.0, y: -0.63, z: -0.89 },
+        { type: "H", x: 2.18, y: 0.10, z: 0.0 },
+        { type: "H", x: 1.37, y: 1.39, z: 0.89 },
+        { type: "H", x: 1.37, y: 1.39, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C4H9Li",
+    formula: "C4H9Li",
+    name: "n-ブチルリチウム (n-Butyllithium)",
+    geometry: "ジグザグ炭素鎖＋末端Li (Li-(CH2)3-CH3)",
+    signature: "C(C-1,C-1,H-1,H-1)|C(C-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,Li-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Li(C-1)",
+    desc: "有機化学の研究室や工場で最も広く使われる超強塩基・有機リチウム試薬だ。スチレン・ブタジエンゴム（SBR）の工業的重合開始剤として大量に消費されるほか、医薬品合成の脱プロトン化に欠かせない。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.90, y: -0.38, z: 0.0 },
+        { type: "C", x: -0.64, y: 0.38, z: 0.0 },
+        { type: "C", x: 0.64, y: -0.38, z: 0.0 },
+        { type: "C", x: 1.90, y: 0.38, z: 0.0 },
+        { type: "Li", x: -3.60, y: 0.62, z: 0.0 },
+        { type: "H", x: -1.90, y: -1.01, z: 0.89 },
+        { type: "H", x: -1.90, y: -1.01, z: -0.89 },
+        { type: "H", x: -0.64, y: 1.01, z: 0.89 },
+        { type: "H", x: -0.64, y: 1.01, z: -0.89 },
+        { type: "H", x: 0.64, y: -1.01, z: 0.89 },
+        { type: "H", x: 0.64, y: -1.01, z: -0.89 },
+        { type: "H", x: 2.81, y: -0.22, z: 0.0 },
+        { type: "H", x: 1.90, y: 1.01, z: 0.89 },
+        { type: "H", x: 1.90, y: 1.01, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "LiOCH3",
+    formula: "LiOCH3",
+    name: "リチウムメトキシド (Lithium Methoxide)",
+    geometry: "折れ線O骨格＋四面体メチル基 (Li-O-CH3)",
+    signature: "C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|Li(O-1)|O(C-1,Li-1)",
+    desc: "メタノールの水素をリチウムに置き換えた金属アルコキシドだ。有機合成において穏やかで扱いやすい塩基触媒として、エステル交換反応や縮合反応などに広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Li", x: -1.62, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.23, y: 0.71, z: 0.0 },
+        { type: "H", x: 2.08, y: 0.03, z: 0.0 },
+        { type: "H", x: 1.28, y: 1.34, z: 0.89 },
+        { type: "H", x: 1.28, y: 1.34, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3COOLi",
+    formula: "CH3COOLi",
+    name: "酢酸リチウム (Lithium Acetate)",
+    geometry: "平面カルボキシ骨格＋メチル基 (CH3-C(=O)-O-Li)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,O-1,O-2)|H(C-1)|H(C-1)|H(C-1)|Li(O-1)|O(C-1,Li-1)|O(C-2)",
+    desc: "酢酸のリチウム塩だ。分子生物学の実験において酵母へDNAを導入する形質転換（酢酸リチウム法）の必須試薬として知られ、DNA電気泳動の緩衝液としても使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.50, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.61, y: 1.06, z: 0.0 },
+        { type: "O", x: 0.67, y: -1.16, z: 0.0 },
+        { type: "Li", x: 2.27, y: -1.16, z: 0.0 },
+        { type: "H", x: -1.86, y: 1.03, z: 0.0 },
+        { type: "H", x: -1.86, y: -0.51, z: 0.89 },
+        { type: "H", x: -1.86, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 1, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 0, to: 7, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "KH",
+    formula: "KH",
+    name: "水素化カリウム (Potassium Hydride)",
+    geometry: "直線構造 (2原子 / K-H 2.24 Å)",
+    signature: "H(K-1)|K(H-1)",
+    desc: "水素化ナトリウムよりもさらに強力な塩基性を持つ金属水素化物だ。水と極めて激しく反応して水素ガスを発生させるため、通常は鉱油に分散させて保管され、有機合成の脱プロトン化試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "K", x: -1.12, y: 0.0, z: 0.0 },
+        { type: "H", x: 1.12, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "KF",
+    formula: "KF",
+    name: "フッ化カリウム (Potassium Fluoride)",
+    geometry: "直線構造 (2原子 / K-F 2.17 Å)",
+    signature: "F(K-1)|K(F-1)",
+    desc: "有機合成において塩素などをフッ素に置き換えるフッ素化剤として広く用いられる無色の塩だ。ガラスのエッチング加工やはんだ付けのフラックス（融剤）の成分としても活躍する。",
+    model3D: {
+      atoms: [
+        { type: "K", x: -1.085, y: 0.0, z: 0.0 },
+        { type: "F", x: 1.085, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "KCl",
+    formula: "KCl",
+    name: "塩化カリウム (Potassium Chloride)",
+    geometry: "直線構造 (2原子 / K-Cl 2.67 Å)",
+    signature: "Cl(K-1)|K(Cl-1)",
+    desc: "植物の生育に不可欠なカリウム肥料の最も主要な原料だ。食塩の代替となる減塩調味料や、医療分野での電解質補給液など、農業から食品・医療まで極めて幅広い用途を持つ。",
+    model3D: {
+      atoms: [
+        { type: "K", x: -1.335, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 1.335, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "KBr",
+    formula: "KBr",
+    name: "臭化カリウム (Potassium Bromide)",
+    geometry: "直線構造 (2原子 / K-Br 2.82 Å)",
+    signature: "Br(K-1)|K(Br-1)",
+    desc: "赤外線をよく透過する性質を持つため、赤外分光法（IR）で固体試料を測定する際のKBr錠剤法のマトリックスとして化学分析に欠かせない。古くは鎮静剤や写真フィルムの現像抑制剤としても使われた。",
+    model3D: {
+      atoms: [
+        { type: "K", x: -1.41, y: 0.0, z: 0.0 },
+        { type: "Br", x: 1.41, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "KI",
+    formula: "KI",
+    name: "ヨウ化カリウム (Potassium Iodide)",
+    geometry: "直線構造 (2原子 / K-I 3.05 Å)",
+    signature: "I(K-1)|K(I-1)",
+    desc: "ヨウ素を水に溶けやすくする性質があり、ヨウ素デンプン反応の試薬（ルゴール液）の調整に必須の塩だ。医療分野では原子力災害時に甲状腺を保護する安定ヨウ素剤としても知られる。",
+    model3D: {
+      atoms: [
+        { type: "K", x: -1.525, y: 0.0, z: 0.0 },
+        { type: "I", x: 1.525, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+{
+    id: "K2O",
+    formula: "K2O",
+    name: "酸化カリウム (Potassium Oxide)",
+    geometry: "直線構造 (K-O-K / K-O 2.18 Å)",
+    signature: "K(O-1)|K(O-1)|O(K-1,K-1)",
+    desc: "水と激しく反応して水酸化カリウムを生成する強い塩基性酸化物だ。農業用のカリウム肥料の成分表示では酸化カリウム換算（K2O%）が標準指標として用いられるほか、ガラスや陶磁器の釉薬の原料にもなる。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "K", x: -2.18, y: 0.0, z: 0.0 },
+        { type: "K", x: 2.18, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "KOH",
+    formula: "KOH",
+    name: "水酸化カリウム (Potassium Hydroxide)",
+    geometry: "直線構造 (K-O-H / K-O 2.20 Å)",
+    signature: "H(O-1)|K(O-1)|O(H-1,K-1)",
+    desc: "別名「苛性カリ」と呼ばれる代表的な強塩基だ。水への溶解度とイオン伝導率が非常に高いため、アルカリ乾電池の電解液として広く使われるほか、液体石鹸（カリ石鹸）の製造原料としても欠かせない。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "K", x: -2.20, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.96, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "K2S",
+    formula: "K2S",
+    name: "硫化カリウム (Potassium Sulfide)",
+    geometry: "直線構造 (K-S-K / K-S 2.65 Å)",
+    signature: "K(S-1)|K(S-1)|S(K-1,K-1)",
+    desc: "空気中の水分や酸素と反応しやすい無色〜淡黄色の硫化物だ。金属表面の着色（いぶし銀加工など）や分析化学の試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "S", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "K", x: -2.65, y: 0.0, z: 0.0 },
+        { type: "K", x: 2.65, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "KCN",
+    formula: "KCN",
+    name: "シアン化カリウム (Potassium Cyanide)",
+    geometry: "直線構造 (K-C≡N / K-C 2.50 Å)",
+    signature: "C(K-1,N-3)|K(C-1)|N(C-3)",
+    desc: "シアン化物イオン（CN-）が金や銀と安定な錯体を形成する性質を持つため、工業分野では鉱石からの金・銀の精錬や貴金属の電気めっきなどに厳重な管理のもとで利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "K", x: -2.50, y: 0.0, z: 0.0 },
+        { type: "N", x: 1.16, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "K2CO3",
+    formula: "K2CO3",
+    name: "炭酸カリウム (Potassium Carbonate)",
+    geometry: "平面炭酸骨格構造 (O=C(-O-K)2)",
+    signature: "C(O-1,O-1,O-2)|K(O-1)|K(O-1)|O(C-1,K-1)|O(C-1,K-1)|O(C-2)",
+    desc: "古くから草木灰（ポタッシュ）の主成分として知られ、英語でカリウムを意味するPotassiumの語源にもなった塩だ。光学ガラスやクリスタルガラスの原料、さらには中華麺のコシを生む「かんすい」の主成分として活躍する。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.22, z: 0.0 },
+        { type: "O", x: -1.16, y: -0.67, z: 0.0 },
+        { type: "O", x: 1.16, y: -0.67, z: 0.0 },
+        { type: "K", x: -3.15, y: 0.15, z: 0.0 },
+        { type: "K", x: 3.15, y: 0.15, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 }
+      ]
+    }
+  },
+{
+    id: "KHCO3",
+    formula: "KHCO3",
+    name: "炭酸水素カリウム (Potassium Bicarbonate)",
+    geometry: "平面炭酸水素骨格 (O=C(-OH)(-OK))",
+    signature: "C(O-1,O-1,O-2)|H(O-1)|K(O-1)|O(C-1,H-1)|O(C-1,K-1)|O(C-2)",
+    desc: "重曹（炭酸水素ナトリウム）のカリウム版にあたる弱塩基性の塩だ。加熱すると二酸化炭素を放出するため、ナトリウムを控えたい食品の膨張剤や、油火災・電気火災向けの粉末消火剤（パープルK）の主成分として活躍する。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.22, z: 0.0 },
+        { type: "O", x: -1.16, y: -0.67, z: 0.0 },
+        { type: "O", x: 1.16, y: -0.67, z: 0.0 },
+        { type: "H", x: -1.98, y: -0.17, z: 0.0 },
+        { type: "K", x: 3.15, y: 0.15, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "HCOOK",
+    formula: "HCOOK",
+    name: "ギ酸カリウム (Potassium Formate)",
+    geometry: "平面カルボキシ骨格 (H-C(=O)-O-K)",
+    signature: "C(H-1,O-1,O-2)|H(C-1)|K(O-1)|O(C-1,K-1)|O(C-2)",
+    desc: "ギ酸のカリウム塩だ。塩化物イオンを含まず金属腐食性が極めて低いため、寒冷地の空港滑走路で使われる環境に優しい凍結防止剤（融雪剤）や、油田掘削用の高密度ブライン液として広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.09, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.61, y: 1.06, z: 0.0 },
+        { type: "O", x: 0.67, y: -1.16, z: 0.0 },
+        { type: "K", x: 2.85, y: -1.16, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 2 },
+        { from: 0, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3COOK",
+    formula: "CH3COOK",
+    name: "酢酸カリウム (Potassium Acetate)",
+    geometry: "平面カルボキシ骨格＋メチル基 (CH3-C(=O)-O-K)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,O-1,O-2)|H(C-1)|H(C-1)|H(C-1)|K(O-1)|O(C-1,K-1)|O(C-2)",
+    desc: "酢酸のカリウム塩だ。生分解性が高く腐食性も少ないため空港滑走路の凍結防止剤として定番であるほか、厨房の天ぷら油火災を消火する強化液消火剤や、分子生物学のDNA抽出試薬としても欠かせない。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.50, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.61, y: 1.06, z: 0.0 },
+        { type: "O", x: 0.67, y: -1.16, z: 0.0 },
+        { type: "K", x: 2.85, y: -1.16, z: 0.0 },
+        { type: "H", x: -1.86, y: 1.03, z: 0.0 },
+        { type: "H", x: -1.86, y: -0.51, z: 0.89 },
+        { type: "H", x: -1.86, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 1, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 0, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "KOCH3",
+    formula: "KOCH3",
+    name: "カリウムメトキシド (Potassium Methoxide)",
+    geometry: "折れ線O骨格＋四面体メチル基 (K-O-CH3)",
+    signature: "C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|K(O-1)|O(C-1,K-1)",
+    desc: "メタノールの水素をカリウムに置き換えた強塩基性のアルコキシドだ。植物油からバイオディーゼル燃料（BDF）を製造するエステル交換反応の工業触媒として高い活性を発揮する。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "K", x: -2.20, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.23, y: 0.71, z: 0.0 },
+        { type: "H", x: 2.08, y: 0.03, z: 0.0 },
+        { type: "H", x: 1.28, y: 1.34, z: 0.89 },
+        { type: "H", x: 1.28, y: 1.34, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "KOC2H5",
+    formula: "KOC2H5",
+    name: "カリウムエトキシド (Potassium Ethoxide)",
+    geometry: "折れ線O骨格＋エチル鎖 (K-O-CH2-CH3)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|K(O-1)|O(C-1,K-1)",
+    desc: "エタノール由来のカリウムアルコキシドだ。ナトリウムエトキシドよりもさらに強い塩基性を示し、有機合成におけるクライゼン縮合や脱離反応などの強塩基触媒として利用される。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "K", x: -2.20, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.23, y: 0.71, z: 0.0 },
+        { type: "C", x: 2.55, y: -0.05, z: 0.0 },
+        { type: "H", x: 1.23, y: 1.34, z: 0.89 },
+        { type: "H", x: 1.23, y: 1.34, z: -0.89 },
+        { type: "H", x: 3.49, y: 0.49, z: 0.0 },
+        { type: "H", x: 2.55, y: -0.68, z: 0.89 },
+        { type: "H", x: 2.55, y: -0.68, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 3, to: 8, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "ZnH2",
+    formula: "ZnH2",
+    name: "水素化亜鉛 (Zinc Hydride)",
+    geometry: "直線構造 (H-Zn-H / Zn-H 1.53 Å)",
+    signature: "H(Zn-1)|H(Zn-1)|Zn(H-1,H-1)",
+    desc: "亜鉛と水素からなる無色の金属水素化物だ。水や空気と反応してゆっくり水素を発生させる性質を持ち、有機合成における穏やかな還元剤や金属錯体合成の原料として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.53, y: 0.0, z: 0.0 },
+        { type: "H", x: 1.53, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ZnF2",
+    formula: "ZnF2",
+    name: "フッ化亜鉛 (Zinc Fluoride)",
+    geometry: "直線構造 (F-Zn-F / Zn-F 1.74 Å)",
+    signature: "F(Zn-1)|F(Zn-1)|Zn(F-1,F-1)",
+    desc: "他のハロゲン化亜鉛に比べて水に溶けにくく、高い融点を持つイオン性の強い化合物だ。光学ガラスの屈折率調整剤や蛍光体の母材、金属表面のめっき処理剤として使われる。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "F", x: -1.74, y: 0.0, z: 0.0 },
+        { type: "F", x: 1.74, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ZnCl2",
+    formula: "ZnCl2",
+    name: "塩化亜鉛 (Zinc Chloride)",
+    geometry: "直線構造 (Cl-Zn-Cl / Zn-Cl 2.07 Å)",
+    signature: "Cl(Zn-1)|Cl(Zn-1)|Zn(Cl-1,Cl-1)",
+    desc: "強い吸湿性とルイス酸性を併せ持つ代表的な亜鉛塩だ。マンガン乾電池の電解液や、はんだ付け時の金属酸化膜を除去するフラックス、さらには有機合成の酸触媒として幅広く活躍する。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: -2.07, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 2.07, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ZnBr2",
+    formula: "ZnBr2",
+    name: "臭化亜鉛 (Zinc Bromide)",
+    geometry: "直線構造 (Br-Zn-Br / Zn-Br 2.20 Å)",
+    signature: "Br(Zn-1)|Br(Zn-1)|Zn(Br-1,Br-1)",
+    desc: "水への溶解度が極めて高く、高密度の透明な水溶液を作るハロゲン化亜鉛だ。その高い密度を活かして油田掘削の仕上げ液や、放射線遮蔽用の透明窓液、亜鉛臭素レドックスフロー電池の電解液に用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: -2.20, y: 0.0, z: 0.0 },
+        { type: "Br", x: 2.20, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ZnI2",
+    formula: "ZnI2",
+    name: "ヨウ化亜鉛 (Zinc Iodide)",
+    geometry: "直線構造 (I-Zn-I / Zn-I 2.38 Å)",
+    signature: "I(Zn-1)|I(Zn-1)|Zn(I-1,I-1)",
+    desc: "光に当たると分解してヨウ素を遊離しやすい無色の結晶だ。有機合成におけるルイス酸触媒として用いられるほか、X線撮影の造影剤や電子顕微鏡での生体試料染色試薬としても利用される。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "I", x: -2.38, y: 0.0, z: 0.0 },
+        { type: "I", x: 2.38, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "ZnO",
+    formula: "ZnO",
+    name: "酸化亜鉛 (Zinc Oxide)",
+    geometry: "直線構造 (Zn=O / 1.70 Å)",
+    signature: "O(Zn-2)|Zn(O-2)",
+    desc: "紫外線を強く吸収・散乱する白色の半導体酸化物だ。日焼け止め化粧品や軟膏（亜鉛華軟膏）の主成分として身近であるほか、ゴムの加硫促進剤や透明導電膜・LED材料としても幅広く活躍する。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: -0.85, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.85, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "ZnS",
+    formula: "ZnS",
+    name: "硫化亜鉛 (Zinc Sulfide)",
+    geometry: "直線構造 (Zn=S / 2.05 Å)",
+    signature: "S(Zn-2)|Zn(S-2)",
+    desc: "閃亜鉛鉱やウルツ鉱の主成分であり、微量の金属を添加することで鮮やかな蛍光や蓄光を発する化合物だ。夜光塗料やブラウン管・X線スクリーンの蛍光体、赤外線光学窓の材料として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: -1.025, y: 0.0, z: 0.0 },
+        { type: "S", x: 1.025, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "Zn(OH)2",
+    formula: "Zn(OH)2",
+    name: "水酸化亜鉛 (Zinc Hydroxide)",
+    geometry: "直線Zn中心＋折れ線OH構造 (H-O-Zn-O-H)",
+    signature: "H(O-1)|H(O-1)|O(H-1,Zn-1)|O(H-1,Zn-1)|Zn(O-1,O-1)",
+    desc: "酸にも強塩基にも溶ける両性水酸化物の代表格だ。亜鉛イオンを含む水溶液に塩基を加えると白色沈殿として生じ、さらに過剰の塩基を加えると錯イオンを作って再び溶解する性質を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.80, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.80, y: 0.0, z: 0.0 },
+        { type: "H", x: -2.42, y: 0.73, z: 0.0 },
+        { type: "H", x: 2.42, y: -0.73, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ZnCO3",
+    formula: "ZnCO3",
+    name: "炭酸亜鉛 (Zinc Carbonate)",
+    geometry: "平面キレート環状構造 (O=C(-O-)2Zn)",
+    signature: "C(O-1,O-1,O-2)|O(C-1,Zn-1)|O(C-1,Zn-1)|O(C-2)|Zn(O-1,O-1)",
+    desc: "自然界では菱亜鉛鉱（スミソナイト）として産出する白色の無機塩だ。皮膚を保護する収れん作用があるためカラミンローションなどの外用薬に配合されるほか、脱硫剤やゴム添加剤としても使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.55, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.77, z: 0.0 },
+        { type: "O", x: -1.14, y: -0.15, z: 0.0 },
+        { type: "O", x: 1.14, y: -0.15, z: 0.0 },
+        { type: "Zn", x: 0.0, y: -1.65, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Zn(CN)2",
+    formula: "Zn(CN)2",
+    name: "シアン化亜鉛 (Zinc Cyanide)",
+    geometry: "直線構造 (N≡C-Zn-C≡N)",
+    signature: "C(N-3,Zn-1)|C(N-3,Zn-1)|N(C-3)|N(C-3)|Zn(C-1,C-1)",
+    desc: "亜鉛めっきの電解浴や有機合成におけるホルミル化反応（ガッターマン反応）の試薬として知られる無機化合物だ。結晶中では温度が上がると収縮する「負の熱膨張」を示す特異な性質でも研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.90, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.90, y: 0.0, z: 0.0 },
+        { type: "N", x: -3.06, y: 0.0, z: 0.0 },
+        { type: "N", x: 3.06, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 3 },
+        { from: 2, to: 4, order: 3 }
+      ]
+    }
+  },
+{
+    id: "Zn(CH3)2",
+    formula: "Zn(CH3)2",
+    name: "ジメチル亜鉛 (Dimethylzinc)",
+    geometry: "直線Zn中心＋両端メチル基 (CH3-Zn-CH3)",
+    signature: "C(H-1,H-1,H-1,Zn-1)|C(H-1,H-1,H-1,Zn-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Zn(C-1,C-1)",
+    desc: "空気中で自然発火するほど反応性が高い有機亜鉛化合物だ。半導体製造における有機金属気相成長法（MOCVD）で酸化亜鉛薄膜などを成膜する際の原料や、有機合成のメチル化試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.93, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.93, y: 0.0, z: 0.0 },
+        { type: "H", x: -2.29, y: 1.03, z: 0.0 },
+        { type: "H", x: -2.29, y: -0.51, z: 0.89 },
+        { type: "H", x: -2.29, y: -0.51, z: -0.89 },
+        { type: "H", x: 2.29, y: -1.03, z: 0.0 },
+        { type: "H", x: 2.29, y: 0.51, z: 0.89 },
+        { type: "H", x: 2.29, y: 0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Zn(C2H5)2",
+    formula: "Zn(C2H5)2",
+    name: "ジエチル亜鉛 (Diethylzinc)",
+    geometry: "直線Zn中心＋両端エチル鎖 (C2H5-Zn-C2H5)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,Zn-1)|C(C-1,H-1,H-1,Zn-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Zn(C-1,C-1)",
+    desc: "1848年に世界で初めて合成された有機金属化合物の1つだ。有機合成におけるシモンズ・スミス反応（シクロプロパン環の合成）や不斉付加反応の試薬として重要であり、太陽電池用透明電極の成膜原料にも使われる。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.95, y: 0.0, z: 0.0 },
+        { type: "C", x: -2.71, y: 1.32, z: 0.0 },
+        { type: "C", x: 1.95, y: 0.0, z: 0.0 },
+        { type: "C", x: 2.71, y: -1.32, z: 0.0 },
+        { type: "H", x: -2.31, y: -0.54, z: 0.89 },
+        { type: "H", x: -2.31, y: -0.54, z: -0.89 },
+        { type: "H", x: -3.79, y: 1.18, z: 0.0 },
+        { type: "H", x: -2.43, y: 1.91, z: 0.89 },
+        { type: "H", x: -2.43, y: 1.91, z: -0.89 },
+        { type: "H", x: 2.31, y: 0.54, z: 0.89 },
+        { type: "H", x: 2.31, y: 0.54, z: -0.89 },
+        { type: "H", x: 3.79, y: -1.18, z: 0.0 },
+        { type: "H", x: 2.43, y: -1.91, z: 0.89 },
+        { type: "H", x: 2.43, y: -1.91, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 4, to: 13, order: 1 },
+        { from: 4, to: 14, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Zn(OCH3)2",
+    formula: "Zn(OCH3)2",
+    name: "亜鉛メトキシド (Zinc Methoxide)",
+    geometry: "直線Zn中心＋両端メトキシ基 (CH3-O-Zn-O-CH3)",
+    signature: "C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Zn-1)|O(C-1,Zn-1)|Zn(O-1,O-1)",
+    desc: "亜鉛の金属アルコキシドだ。ゾル・ゲル法による高純度な酸化亜鉛ナノ粒子や機能性薄膜の合成前駆体として、材料化学の分野で広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.80, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.80, y: 0.0, z: 0.0 },
+        { type: "C", x: -2.65, y: 1.14, z: 0.0 },
+        { type: "C", x: 2.65, y: -1.14, z: 0.0 },
+        { type: "H", x: -3.69, y: 0.81, z: 0.0 },
+        { type: "H", x: -2.47, y: 1.75, z: 0.89 },
+        { type: "H", x: -2.47, y: 1.75, z: -0.89 },
+        { type: "H", x: 3.69, y: -0.81, z: 0.0 },
+        { type: "H", x: 2.47, y: -1.75, z: 0.89 },
+        { type: "H", x: 2.47, y: -1.75, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Zn(HCOO)2",
+    formula: "Zn(HCOO)2",
+    name: "ギ酸亜鉛 (Zinc Formate)",
+    geometry: "直線Zn中心＋両端ギ酸基 (H-C(=O)-O-Zn-O-C(=O)-H)",
+    signature: "C(H-1,O-1,O-2)|C(H-1,O-1,O-2)|H(C-1)|H(C-1)|O(C-1,Zn-1)|O(C-1,Zn-1)|O(C-2)|O(C-2)|Zn(O-1,O-1)",
+    desc: "ギ酸の亜鉛塩だ。繊維の防水加工剤や防腐剤として用いられるほか、熱分解すると高純度の酸化亜鉛が得られるため、触媒や電子材料の前駆体としても注目される。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.85, y: 0.0, z: 0.0 },
+        { type: "C", x: -2.65, y: 1.05, z: 0.0 },
+        { type: "O", x: -2.15, y: 2.18, z: 0.0 },
+        { type: "H", x: -3.74, y: 0.90, z: 0.0 },
+        { type: "O", x: 1.85, y: 0.0, z: 0.0 },
+        { type: "C", x: 2.65, y: -1.05, z: 0.0 },
+        { type: "O", x: 2.15, y: -2.18, z: 0.0 },
+        { type: "H", x: 3.74, y: -0.90, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 2, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 2 },
+        { from: 6, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Zn(CH3COO)2",
+    formula: "Zn(CH3COO)2",
+    name: "酢酸亜鉛 (Zinc Acetate)",
+    geometry: "直線Zn中心＋両端酢酸基 (CH3-C(=O)-O-Zn-O-C(=O)-CH3)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,O-1,O-2)|C(C-1,O-1,O-2)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Zn-1)|O(C-1,Zn-1)|O(C-2)|O(C-2)|Zn(O-1,O-1)",
+    desc: "酢酸の亜鉛塩だ。医療分野では亜鉛欠乏症の治療薬や風邪ののど飴（トローチ）の有効成分として使われ、工業的には木材の防腐剤や金属有機構造体（MOF）合成の出発原料としても重要である。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.85, y: 0.0, z: 0.0 },
+        { type: "C", x: -2.65, y: 1.05, z: 0.0 },
+        { type: "O", x: -2.15, y: 2.18, z: 0.0 },
+        { type: "C", x: -4.15, y: 0.85, z: 0.0 },
+        { type: "H", x: -4.60, y: 1.84, z: 0.0 },
+        { type: "H", x: -4.48, y: 0.31, z: 0.89 },
+        { type: "H", x: -4.48, y: 0.31, z: -0.89 },
+        { type: "O", x: 1.85, y: 0.0, z: 0.0 },
+        { type: "C", x: 2.65, y: -1.05, z: 0.0 },
+        { type: "O", x: 2.15, y: -2.18, z: 0.0 },
+        { type: "C", x: 4.15, y: -0.85, z: 0.0 },
+        { type: "H", x: 4.60, y: -1.84, z: 0.0 },
+        { type: "H", x: 4.48, y: -0.31, z: 0.89 },
+        { type: "H", x: 4.48, y: -0.31, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 2, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 4, to: 6, order: 1 },
+        { from: 4, to: 7, order: 1 },
+        { from: 0, to: 8, order: 1 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 9, to: 11, order: 1 },
+        { from: 11, to: 12, order: 1 },
+        { from: 11, to: 13, order: 1 },
+        { from: 11, to: 14, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "AgH",
+    formula: "AgH",
+    name: "水素化銀 (Silver Hydride)",
+    geometry: "直線構造 (2原子 / Ag-H 1.62 Å)",
+    signature: "Ag(H-1)|H(Ag-1)",
+    desc: "銀と水素からなる二原子分子だ。常温常圧の固体としては不安定で分解しやすいが、高温の気相中や極低温マトリックス中、さらには太陽や恒星の大気スペクトル中にも観測される分子として分光学的に研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Ag", x: -0.81, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.81, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AgF",
+    formula: "AgF",
+    name: "フッ化銀(I) (Silver(I) Fluoride)",
+    geometry: "直線構造 (2原子 / Ag-F 1.98 Å)",
+    signature: "Ag(F-1)|F(Ag-1)",
+    desc: "他のハロゲン化銀が水にほとんど溶けないのに対し、例外的に水へ極めてよく溶ける性質を持つ銀塩だ。有機合成におけるフッ素化剤として用いられるほか、歯科医療では虫歯の進行を抑える塗布剤としても利用される。",
+    model3D: {
+      atoms: [
+        { type: "Ag", x: -0.99, y: 0.0, z: 0.0 },
+        { type: "F", x: 0.99, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AgCl",
+    formula: "AgCl",
+    name: "塩化銀 (Silver Chloride)",
+    geometry: "直線構造 (2原子 / Ag-Cl 2.28 Å)",
+    signature: "Ag(Cl-1)|Cl(Ag-1)",
+    desc: "水に極めて溶けにくい白色沈殿として分析化学の塩化物イオン検出に欠かせない化合物だ。光を受けると分解して銀を析出する感光性を持ち、写真印画紙や調光レンズ（フォトクロミックレンズ）、pH測定用の参照電極に広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "Ag", x: -1.14, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 1.14, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AgBr",
+    formula: "AgBr",
+    name: "臭化銀 (Silver Bromide)",
+    geometry: "直線構造 (2原子 / Ag-Br 2.39 Å)",
+    signature: "Ag(Br-1)|Br(Ag-1)",
+    desc: "ハロゲン化銀の中でも特に優れた感光性を持つ淡黄色の結晶だ。銀塩写真フィルムの感光乳剤の主成分として写真史を支えてきた物質であり、赤外線を透過する光学材料としても利用される。",
+    model3D: {
+      atoms: [
+        { type: "Ag", x: -1.195, y: 0.0, z: 0.0 },
+        { type: "Br", x: 1.195, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AgI",
+    formula: "AgI",
+    name: "ヨウ化銀 (Silver Iodide)",
+    geometry: "直線構造 (2原子 / Ag-I 2.54 Å)",
+    signature: "Ag(I-1)|I(Ag-1)",
+    desc: "結晶構造が氷と非常によく似ているため、雲の中に散布して氷晶の核を作る「人工降雨（クラウドシーディング）」の薬剤として有名な黄色の塩だ。高温相では極めて高い銀イオン伝導性を示す超イオン伝導体としても知られる。",
+    model3D: {
+      atoms: [
+        { type: "Ag", x: -1.27, y: 0.0, z: 0.0 },
+        { type: "I", x: 1.27, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+{
+    id: "Ag2O",
+    formula: "Ag2O",
+    name: "酸化銀(I) (Silver(I) Oxide)",
+    geometry: "直線/折れ線O中心構造 (Ag-O-Ag / Ag-O 2.05 Å)",
+    signature: "Ag(O-1)|Ag(O-1)|O(Ag-1,Ag-1)",
+    desc: "暗褐色の固体で、小型の酸化銀ボタン電池の正極活物質として広く利用される化合物だ。穏やかな酸化剤や有機合成の触媒としても使われ、加熱すると約200℃以上で銀と酸素に分解する。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Ag", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "Ag", x: 2.05, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ag2S",
+    formula: "Ag2S",
+    name: "硫化銀(I) (Silver(I) Sulfide)",
+    geometry: "直線/折れ線S中心構造 (Ag-S-Ag / Ag-S 2.45 Å)",
+    signature: "Ag(S-1)|Ag(S-1)|S(Ag-1,Ag-1)",
+    desc: "銀製品が空気中の微量な硫化水素などと反応して黒ずむときの主成分となる黒色の硫化物だ。自然界では輝銀鉱（アキャンサイト）として産出し、写真乳剤の感光核形成やイオン選択性電極の材料としても知られる。",
+    model3D: {
+      atoms: [
+        { type: "S", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Ag", x: -2.45, y: 0.0, z: 0.0 },
+        { type: "Ag", x: 2.45, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ag2CO3",
+    formula: "Ag2CO3",
+    name: "炭酸銀 (Silver Carbonate)",
+    geometry: "平面炭酸骨格構造 (O=C(-O-Ag)2)",
+    signature: "Ag(O-1)|Ag(O-1)|C(O-1,O-1,O-2)|O(Ag-1,C-1)|O(Ag-1,C-1)|O(C-2)",
+    desc: "淡黄色の粉末で、光や熱に対して敏感な炭酸塩だ。有機合成においてはアルコールをアルデヒドやケトンへ酸化するフェチゾン試薬の成分や、カップリング反応の試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.22, z: 0.0 },
+        { type: "O", x: -1.16, y: -0.67, z: 0.0 },
+        { type: "O", x: 1.16, y: -0.67, z: 0.0 },
+        { type: "Ag", x: -3.05, y: 0.10, z: 0.0 },
+        { type: "Ag", x: 3.05, y: 0.10, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AgCN",
+    formula: "AgCN",
+    name: "シアン化銀 (Silver Cyanide)",
+    geometry: "直線構造 (Ag-C≡N / Ag-C 2.06 Å)",
+    signature: "Ag(C-1)|C(Ag-1,N-3)|N(C-3)",
+    desc: "銀イオン水溶液にシアン化物イオンを加えると生じる白色の沈殿だ。銀めっき浴の調製や、ハロゲン化アルキルをイソニトリルへ変換する有機合成の試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Ag", x: -2.06, y: 0.0, z: 0.0 },
+        { type: "N", x: 1.16, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "AgOCN",
+    formula: "AgOCN",
+    name: "シアン酸銀 (Silver Cyanate)",
+    geometry: "折れ線O骨格構造 (Ag-O-C≡N)",
+    signature: "Ag(O-1)|C(N-3,O-1)|N(C-3)|O(Ag-1,C-1)",
+    desc: "シアン酸の銀塩だ。1828年にフリードリヒ・ヴェーラーがシアン酸アンモニウム（異性体）から尿素を合成し、無機物から有機物が作られることを示した近代有機化学の転換点とも深く関わる化合物群の一角である。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Ag", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.38, y: 0.0, z: 0.0 },
+        { type: "N", x: 2.54, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 3 }
+      ]
+    }
+  },
+{
+    id: "HCOOAg",
+    formula: "HCOOAg",
+    name: "ギ酸銀 (Silver Formate)",
+    geometry: "平面カルボキシ骨格 (H-C(=O)-O-Ag)",
+    signature: "Ag(O-1)|C(H-1,O-1,O-2)|H(C-1)|O(Ag-1,C-1)|O(C-2)",
+    desc: "ギ酸の銀塩だ。光や加熱によって金属銀と二酸化炭素・水素へ分解しやすい性質を持ち、銀鏡反応のモデル系や導電性銀ペースト・微細銀パターンの前駆体として研究・利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.09, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.61, y: 1.06, z: 0.0 },
+        { type: "O", x: 0.67, y: -1.16, z: 0.0 },
+        { type: "Ag", x: 2.72, y: -1.16, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 2 },
+        { from: 0, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3COOAg",
+    formula: "CH3COOAg",
+    name: "酢酸銀 (Silver Acetate)",
+    geometry: "平面カルボキシ骨格＋メチル基 (CH3-C(=O)-O-Ag)",
+    signature: "Ag(O-1)|C(C-1,H-1,H-1,H-1)|C(C-1,O-1,O-2)|H(C-1)|H(C-1)|H(C-1)|O(Ag-1,C-1)|O(C-2)",
+    desc: "酢酸の銀塩だ。有機合成における脱ハロゲン化や炭素-炭素結合形成反応の試薬として利用されるほか、ハロゲン化銀の除去や分析化学の試薬としても使われる白色の結晶性粉末だ。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.50, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.61, y: 1.06, z: 0.0 },
+        { type: "O", x: 0.67, y: -1.16, z: 0.0 },
+        { type: "Ag", x: 2.72, y: -1.16, z: 0.0 },
+        { type: "H", x: -1.86, y: 1.03, z: 0.0 },
+        { type: "H", x: -1.86, y: -0.51, z: 0.89 },
+        { type: "H", x: -1.86, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 1, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 0, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AgOCH3",
+    formula: "AgOCH3",
+    name: "銀メトキシド (Silver Methoxide)",
+    geometry: "折れ線O骨格＋四面体メチル基 (Ag-O-CH3)",
+    signature: "Ag(O-1)|C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|O(Ag-1,C-1)",
+    desc: "メタノール由来の銀アルコキシドだ。有機合成における触媒や銀含有材料の前駆体として扱われ、銀-酸素結合の反応性を活かした錯体化学・材料化学の研究対象となる。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Ag", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.23, y: 0.71, z: 0.0 },
+        { type: "H", x: 2.08, y: 0.03, z: 0.0 },
+        { type: "H", x: 1.28, y: 1.34, z: 0.89 },
+        { type: "H", x: 1.28, y: 1.34, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AgOC2H5",
+    formula: "AgOC2H5",
+    name: "銀エトキシド (Silver Ethoxide)",
+    geometry: "折れ線O骨格＋エチル鎖 (Ag-O-CH2-CH3)",
+    signature: "Ag(O-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(Ag-1,C-1)",
+    desc: "エタノールと銀成分から得られる銀アルコキシドだ。有機金属化学や薄膜形成プロセスにおける前駆体として検討されるほか、アルコキシド骨格の比較対象として有用な化合物である。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Ag", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.23, y: 0.71, z: 0.0 },
+        { type: "C", x: 2.55, y: -0.05, z: 0.0 },
+        { type: "H", x: 1.23, y: 1.34, z: 0.89 },
+        { type: "H", x: 1.23, y: 1.34, z: -0.89 },
+        { type: "H", x: 3.49, y: 0.49, z: 0.0 },
+        { type: "H", x: 2.55, y: -0.68, z: 0.89 },
+        { type: "H", x: 2.55, y: -0.68, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 3, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H5Ag",
+    formula: "C2H5Ag",
+    name: "エチル銀 (Ethylsilver)",
+    geometry: "四面体鎖状構造 (Ag-CH2-CH3)",
+    signature: "Ag(C-1)|C(Ag-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "エチル基が銀原子に直接結合した単純な有機銀化合物だ。熱的安定性が低く分解しやすい特性を持つため、有機金属化合物の安定性や結合解離の挙動を学ぶうえで興味深い分子である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.32, y: 0.76, z: 0.0 },
+        { type: "Ag", x: -2.06, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.0, y: -0.63, z: 0.89 },
+        { type: "H", x: 0.0, y: -0.63, z: -0.89 },
+        { type: "H", x: 2.18, y: 0.10, z: 0.0 },
+        { type: "H", x: 1.37, y: 1.39, z: 0.89 },
+        { type: "H", x: 1.37, y: 1.39, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 }
+      ]
+    }
+  },
+{
+    id: "TiH4",
+    formula: "TiH4",
+    name: "水素化チタン(IV) (Titanium(IV) Hydride)",
+    geometry: "四面体構造 (Ti-H / 1.71 Å)",
+    signature: "H(Ti-1)|H(Ti-1)|H(Ti-1)|H(Ti-1)|Ti(H-1,H-1,H-1,H-1)",
+    desc: "4価のチタン原子に4つの水素が結合した基本の水素化物だ。金属チタンの水素貯蔵や水素化関連の文脈とも結びつきやすく、4価の結合手の広がりを直感的に確かめられる分子である。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.99, y: 0.99, z: 0.99 },
+        { type: "H", x: -0.99, y: -0.99, z: 0.99 },
+        { type: "H", x: -0.99, y: 0.99, z: -0.99 },
+        { type: "H", x: 0.99, y: -0.99, z: -0.99 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "TiF4",
+    formula: "TiF4",
+    name: "フッ化チタン(IV) (Titanium(IV) Fluoride)",
+    geometry: "四面体構造 (Ti-F / 1.75 Å)",
+    signature: "F(Ti-1)|F(Ti-1)|F(Ti-1)|F(Ti-1)|Ti(F-1,F-1,F-1,F-1)",
+    desc: "吸湿性の高い白色固体で、強いルイス酸性を示す4価のフッ化物だ。有機合成におけるフッ素導入や重合・反応の触媒、特殊光学ガラスやフッ化物材料の原料として扱われる。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "F", x: 1.01, y: 1.01, z: 1.01 },
+        { type: "F", x: -1.01, y: -1.01, z: 1.01 },
+        { type: "F", x: -1.01, y: 1.01, z: -1.01 },
+        { type: "F", x: 1.01, y: -1.01, z: -1.01 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "TiCl4",
+    formula: "TiCl4",
+    name: "四塩化チタン (Titanium(IV) Tetrachloride)",
+    geometry: "四面体構造 (Ti-Cl / 2.17 Å)",
+    signature: "Cl(Ti-1)|Cl(Ti-1)|Cl(Ti-1)|Cl(Ti-1)|Ti(Cl-1,Cl-1,Cl-1,Cl-1)",
+    desc: "金属チタン精錬の重要な中間体であり、湿った空気中で白煙を生じる代表的な4価塩化物だ。チーグラー・ナッタ系触媒の成分や有機合成のルイス酸試薬、酸化チタン顔料の出発原料としても広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 1.25, y: 1.25, z: 1.25 },
+        { type: "Cl", x: -1.25, y: -1.25, z: 1.25 },
+        { type: "Cl", x: -1.25, y: 1.25, z: -1.25 },
+        { type: "Cl", x: 1.25, y: -1.25, z: -1.25 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "TiO2",
+    formula: "TiO2",
+    name: "酸化チタン(IV) (Titanium(IV) Oxide)",
+    geometry: "直線構造 (O=Ti=O / Ti=O 1.62 Å)",
+    signature: "O(Ti-2)|O(Ti-2)|Ti(O-2,O-2)",
+    desc: "非常に高い屈折率と隠蔽力を持ち、白色顔料の王道として塗料・プラスチック・紙・化粧品などに広く使われる酸化物だ。紫外線を受けると強い酸化力を示す光触媒としても有名である。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.62, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.62, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "TiS2",
+    formula: "TiS2",
+    name: "二硫化チタン (Titanium(IV) Disulfide)",
+    geometry: "直線構造 (S=Ti=S / Ti=S 2.08 Å)",
+    signature: "S(Ti-2)|S(Ti-2)|Ti(S-2,S-2)",
+    desc: "層状構造と電気伝導性を併せ持つ4価の硫化物だ。リチウムイオン電池や固体電池の電極材料研究、さらには潤滑や機能性材料の文脈でも注目される化合物である。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "S", x: -2.08, y: 0.0, z: 0.0 },
+        { type: "S", x: 2.08, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 2 }
+      ]
+    }
+  },
+{
+    id: "Ti(OH)4",
+    formula: "Ti(OH)4",
+    name: "水酸化チタン(IV) (Titanium(IV) Hydroxide)",
+    geometry: "四面体Ti中心＋ヒドロキシ基 (Ti(-OH)4)",
+    signature: "H(O-1)|H(O-1)|H(O-1)|H(O-1)|O(H-1,Ti-1)|O(H-1,Ti-1)|O(H-1,Ti-1)|O(H-1,Ti-1)|Ti(O-1,O-1,O-1,O-1)",
+    desc: "4価のチタン原子に4つのヒドロキシ基が結びついた含水酸化物・水酸化物モデルだ。加水分解や脱水縮合を経て酸化チタン網目へ変化する前駆体イメージを掴みやすい分子である。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.05, y: 1.05, z: 1.05 },
+        { type: "O", x: -1.05, y: -1.05, z: 1.05 },
+        { type: "O", x: -1.05, y: 1.05, z: -1.05 },
+        { type: "O", x: 1.05, y: -1.05, z: -1.05 },
+        { type: "H", x: 1.65, y: 1.65, z: 0.45 },
+        { type: "H", x: -1.65, y: -1.65, z: 0.45 },
+        { type: "H", x: -1.65, y: 1.65, z: -0.45 },
+        { type: "H", x: 1.65, y: -1.65, z: -0.45 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ti(OCH3)4",
+    formula: "Ti(OCH3)4",
+    name: "チタン(IV)メトキシド (Titanium(IV) Methoxide)",
+    geometry: "四面体Ti中心＋メトキシ基 (Ti(-OCH3)4)",
+    signature: "C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Ti-1)|O(C-1,Ti-1)|O(C-1,Ti-1)|O(C-1,Ti-1)|Ti(O-1,O-1,O-1,O-1)",
+    desc: "4つのメトキシ基を持つチタンアルコキシドだ。ゾル・ゲル法による薄膜形成や酸化チタン微粒子合成の原料群の一角として扱われ、加水分解反応のモデルとしてもよく知られる。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.05, y: 1.05, z: 1.05 },
+        { type: "O", x: -1.05, y: -1.05, z: 1.05 },
+        { type: "O", x: -1.05, y: 1.05, z: -1.05 },
+        { type: "O", x: 1.05, y: -1.05, z: -1.05 },
+        { type: "C", x: 2.25, y: 1.35, z: 0.65 },
+        { type: "C", x: -2.25, y: -1.35, z: 0.65 },
+        { type: "C", x: -2.25, y: 1.35, z: -0.65 },
+        { type: "C", x: 2.25, y: -1.35, z: -0.65 },
+        { type: "H", x: 2.95, y: 0.52, z: 0.65 },
+        { type: "H", x: 2.15, y: 1.75, z: -0.35 },
+        { type: "H", x: 2.65, y: 2.12, z: 1.32 },
+        { type: "H", x: -2.95, y: -0.52, z: 0.65 },
+        { type: "H", x: -2.15, y: -1.75, z: -0.35 },
+        { type: "H", x: -2.65, y: -2.12, z: 1.32 },
+        { type: "H", x: -2.95, y: 0.52, z: -0.65 },
+        { type: "H", x: -2.15, y: 1.75, z: 0.35 },
+        { type: "H", x: -2.65, y: 2.12, z: -1.32 },
+        { type: "H", x: 2.95, y: -0.52, z: -0.65 },
+        { type: "H", x: 2.15, y: -1.75, z: 0.35 },
+        { type: "H", x: 2.65, y: -2.12, z: -1.32 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 5, to: 9, order: 1 },
+        { from: 5, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 6, to: 12, order: 1 },
+        { from: 6, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 7, to: 15, order: 1 },
+        { from: 7, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 },
+        { from: 8, to: 19, order: 1 },
+        { from: 8, to: 20, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ti(OC2H5)4",
+    formula: "Ti(OC2H5)4",
+    name: "チタン(IV)エトキシド (Titanium(IV) Ethoxide)",
+    geometry: "四面体Ti中心＋エトキシ基 (Ti(-OC2H5)4)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Ti-1)|O(C-1,Ti-1)|O(C-1,Ti-1)|O(C-1,Ti-1)|Ti(O-1,O-1,O-1,O-1)",
+    desc: "エタノール由来の代表的なチタンアルコキシドだ。コーティング剤や酸化チタン薄膜・ナノ粒子の作製、さらには有機合成におけるルイス酸・反応制御試薬としても広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.05, y: 1.05, z: 1.05 },
+        { type: "O", x: -1.05, y: -1.05, z: 1.05 },
+        { type: "O", x: -1.05, y: 1.05, z: -1.05 },
+        { type: "O", x: 1.05, y: -1.05, z: -1.05 },
+        { type: "C", x: 2.25, y: 1.35, z: 0.65 },
+        { type: "C", x: -2.25, y: -1.35, z: 0.65 },
+        { type: "C", x: -2.25, y: 1.35, z: -0.65 },
+        { type: "C", x: 2.25, y: -1.35, z: -0.65 },
+        { type: "C", x: 3.45, y: 0.45, z: 0.85 },
+        { type: "C", x: -3.45, y: -0.45, z: 0.85 },
+        { type: "C", x: -3.45, y: 0.45, z: -0.85 },
+        { type: "C", x: 3.45, y: -0.45, z: -0.85 },
+        { type: "H", x: 2.15, y: 1.75, z: -0.35 },
+        { type: "H", x: 2.45, y: 2.22, z: 1.28 },
+        { type: "H", x: -2.15, y: -1.75, z: -0.35 },
+        { type: "H", x: -2.45, y: -2.22, z: 1.28 },
+        { type: "H", x: -2.15, y: 1.75, z: 0.35 },
+        { type: "H", x: -2.45, y: 2.22, z: -1.28 },
+        { type: "H", x: 2.15, y: -1.75, z: 0.35 },
+        { type: "H", x: 2.45, y: -2.22, z: -1.28 },
+        { type: "H", x: 4.35, y: 0.85, z: 0.38 },
+        { type: "H", x: 3.65, y: 0.35, z: 1.92 },
+        { type: "H", x: 3.25, y: -0.55, z: 0.45 },
+        { type: "H", x: -4.35, y: -0.85, z: 0.38 },
+        { type: "H", x: -3.65, y: -0.35, z: 1.92 },
+        { type: "H", x: -3.25, y: 0.55, z: 0.45 },
+        { type: "H", x: -4.35, y: 0.85, z: -0.38 },
+        { type: "H", x: -3.65, y: -0.35, z: -1.92 },
+        { type: "H", x: -3.25, y: -0.55, z: -0.45 },
+        { type: "H", x: 4.35, y: -0.85, z: -0.38 },
+        { type: "H", x: 3.65, y: 0.35, z: -1.92 },
+        { type: "H", x: 3.25, y: -0.55, z: -0.45 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 5, to: 9, order: 1 },
+        { from: 6, to: 10, order: 1 },
+        { from: 7, to: 11, order: 1 },
+        { from: 8, to: 12, order: 1 },
+        { from: 5, to: 13, order: 1 },
+        { from: 5, to: 14, order: 1 },
+        { from: 6, to: 15, order: 1 },
+        { from: 6, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 7, to: 18, order: 1 },
+        { from: 8, to: 19, order: 1 },
+        { from: 8, to: 20, order: 1 },
+        { from: 9, to: 21, order: 1 },
+        { from: 9, to: 22, order: 1 },
+        { from: 9, to: 23, order: 1 },
+        { from: 10, to: 24, order: 1 },
+        { from: 10, to: 25, order: 1 },
+        { from: 10, to: 26, order: 1 },
+        { from: 11, to: 27, order: 1 },
+        { from: 11, to: 28, order: 1 },
+        { from: 11, to: 29, order: 1 },
+        { from: 12, to: 30, order: 1 },
+        { from: 12, to: 31, order: 1 },
+        { from: 12, to: 32, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ti(CH3)4",
+    formula: "Ti(CH3)4",
+    name: "テトラメチルチタン (Tetramethyltitanium)",
+    geometry: "四面体Ti中心＋4つのメチル基 (Ti(CH3)4)",
+    signature: "C(H-1,H-1,H-1,Ti-1)|C(H-1,H-1,H-1,Ti-1)|C(H-1,H-1,H-1,Ti-1)|C(H-1,H-1,H-1,Ti-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Ti(C-1,C-1,C-1,C-1)",
+    desc: "4価のチタン中心に4つのメチル基が直接結合した有機チタン化合物だ。熱分解や反応性の高さを示す遷移金属アルキルの代表例であり、炭素-金属結合の性質を学ぶうえでも興味深い分子である。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.22, y: 1.22, z: 1.22 },
+        { type: "C", x: -1.22, y: -1.22, z: 1.22 },
+        { type: "C", x: -1.22, y: 1.22, z: -1.22 },
+        { type: "C", x: 1.22, y: -1.22, z: -1.22 },
+        { type: "H", x: 1.98, y: 0.58, z: 1.62 },
+        { type: "H", x: 1.58, y: 1.98, z: 0.52 },
+        { type: "H", x: 0.72, y: 1.68, z: 2.08 },
+        { type: "H", x: -1.98, y: -0.58, z: 1.62 },
+        { type: "H", x: -1.58, y: -1.98, z: 0.52 },
+        { type: "H", x: -0.72, y: -1.68, z: 2.08 },
+        { type: "H", x: -1.98, y: 0.58, z: -1.62 },
+        { type: "H", x: -1.58, y: 1.98, z: -0.52 },
+        { type: "H", x: -0.72, y: 1.68, z: -2.08 },
+        { type: "H", x: 1.98, y: -0.58, z: -1.62 },
+        { type: "H", x: 1.58, y: -1.98, z: -0.52 },
+        { type: "H", x: 0.72, y: -1.68, z: -2.08 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 },
+        { from: 4, to: 14, order: 1 },
+        { from: 4, to: 15, order: 1 },
+        { from: 4, to: 16, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ti(C2H5)4",
+    formula: "Ti(C2H5)4",
+    name: "テトラエチルチタン (Tetraethyltitanium)",
+    geometry: "四面体Ti中心＋4つのエチル基 (Ti(C2H5)4)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,Ti-1)|C(C-1,H-1,H-1,Ti-1)|C(C-1,H-1,H-1,Ti-1)|C(C-1,H-1,H-1,Ti-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Ti(C-1,C-1,C-1,C-1)",
+    desc: "4価のチタン原子に4つのエチル基が結合した有機チタン分子だ。4方向へ伸びるアルキル鎖の立体的な広がりを3Dビューアで眺めると、四面体中心の存在感が際立つ。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.22, y: 1.22, z: 1.22 },
+        { type: "C", x: -1.22, y: -1.22, z: 1.22 },
+        { type: "C", x: -1.22, y: 1.22, z: -1.22 },
+        { type: "C", x: 1.22, y: -1.22, z: -1.22 },
+        { type: "C", x: 2.38, y: 0.42, z: 1.82 },
+        { type: "C", x: -2.38, y: -0.42, z: 1.82 },
+        { type: "C", x: -2.38, y: 0.42, z: -1.82 },
+        { type: "C", x: 2.38, y: -0.42, z: -1.82 },
+        { type: "H", x: 1.58, y: 1.98, z: 0.52 },
+        { type: "H", x: 0.72, y: 1.68, z: 2.08 },
+        { type: "H", x: -1.58, y: -1.98, z: 0.52 },
+        { type: "H", x: -0.72, y: -1.68, z: 2.08 },
+        { type: "H", x: -1.58, y: 1.98, z: -0.52 },
+        { type: "H", x: -0.72, y: 1.68, z: -2.08 },
+        { type: "H", x: 1.58, y: -1.98, z: -0.52 },
+        { type: "H", x: 0.72, y: -1.68, z: -2.08 },
+        { type: "H", x: 3.18, y: 1.05, z: 2.22 },
+        { type: "H", x: 2.78, y: -0.22, z: 1.02 },
+        { type: "H", x: 1.98, y: -0.22, z: 2.62 },
+       { type: "H", x: -3.18, y: -1.05, z: 2.22 },
+        { type: "H", x: -2.78, y: 0.22, z: 1.02 },
+        { type: "H", x: -1.98, y: 0.22, z: 2.62 },
+        { type: "H", x: -3.18, y: 1.05, z: -2.22 },
+        { type: "H", x: -2.78, y: -0.22, z: -1.02 },
+        { type: "H", x: -1.98, y: -0.22, z: -2.62 },
+        { type: "H", x: 3.18, y: -1.05, z: -2.22 },
+        { type: "H", x: 2.78, y: 0.22, z: -1.02 },
+        { type: "H", x: 1.98, y: 0.22, z: -2.62 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 1, to: 9, order: 1 },
+        { from: 1, to: 10, order: 1 },
+        { from: 2, to: 11, order: 1 },
+        { from: 2, to: 12, order: 1 },
+        { from: 3, to: 13, order: 1 },
+        { from: 3, to: 14, order: 1 },
+        { from: 4, to: 15, order: 1 },
+        { from: 4, to: 16, order: 1 },
+        { from: 5, to: 17, order: 1 },
+        { from: 5, to: 18, order: 1 },
+        { from: 5, to: 19, order: 1 },
+        { from: 6, to: 20, order: 1 },
+        { from: 6, to: 21, order: 1 },
+        { from: 6, to: 22, order: 1 },
+        { from: 7, to: 23, order: 1 },
+        { from: 7, to: 24, order: 1 },
+        { from: 7, to: 25, order: 1 },
+        { from: 8, to: 26, order: 1 },
+        { from: 8, to: 27, order: 1 },
+        { from: 8, to: 28, order: 1 }
+      ]
+    }
+  },
+{
+    id: "NiH2",
+    formula: "NiH2",
+    name: "水素化ニッケル(II) (Nickel(II) Hydride)",
+    geometry: "折れ線構造 (H-Ni-H)",
+    signature: "H(Ni-1)|H(Ni-1)|Ni(H-1,H-1)",
+    desc: "2価のニッケル原子に2つの水素が結合した基本の水素化物モデルだ。ニッケル系蓄電池や水素関連反応の文脈と結びつきやすく、2価の結合手のシンプルさを確かめられる分子である。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.15, y: -0.75, z: 0.0 },
+        { type: "H", x: 1.15, y: -0.75, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NiF2",
+    formula: "NiF2",
+    name: "フッ化ニッケル(II) (Nickel(II) Fluoride)",
+    geometry: "折れ線構造 (F-Ni-F / Ni-F 1.73 Å)",
+    signature: "F(Ni-1)|F(Ni-1)|Ni(F-1,F-1)",
+    desc: "淡緑色〜黄緑色の結晶性を示す2価のフッ化物だ。フッ素化反応の試薬や特殊光学・フッ化物材料の文脈で扱われ、高い電気陰性度を持つフッ素との組み合わせを分かりやすく見られる。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "F", x: -1.25, y: -0.82, z: 0.0 },
+        { type: "F", x: 1.25, y: -0.82, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NiCl2",
+    formula: "NiCl2",
+    name: "塩化ニッケル(II) (Nickel(II) Chloride)",
+    geometry: "折れ線構造 (Cl-Ni-Cl / Ni-Cl 2.08 Å)",
+    signature: "Cl(Ni-1)|Cl(Ni-1)|Ni(Cl-1,Cl-1)",
+    desc: "ニッケルめっきやニッケル化合物合成の定番出発物質としてよく知られる2価の塩化物だ。無水物と水和物で色調や扱いが変わる点も特徴的で、遷移金属塩の代表格のひとつである。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: -1.52, y: -0.95, z: 0.0 },
+        { type: "Cl", x: 1.52, y: -0.95, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NiO",
+    formula: "NiO",
+    name: "酸化ニッケル(II) (Nickel(II) Oxide)",
+    geometry: "二原子直線構造 (Ni=O / 1.63 Å)",
+    signature: "Ni(O-2)|O(Ni-2)",
+    desc: "緑色〜黒色の固体として知られ、触媒・ガスセンサ・電池材料やセラミックス・顔料などの分野で幅広く登場する2価の酸化物だ。二重結合1本で完結するシンプルな構造を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: -0.82, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.81, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "NiS",
+    formula: "NiS",
+    name: "硫化ニッケル(II) (Nickel(II) Sulfide)",
+    geometry: "二原子直線構造 (Ni=S / 1.98 Å)",
+    signature: "Ni(S-2)|S(Ni-2)",
+    desc: "硫黄とニッケルが2価の結合で結ばれた代表的な硫化物だ。鉱物・触媒・電気化学や硫化物系材料の文脈で顔を出すことがあり、酸化ニッケル（NiO）との対比でも見やすい分子である。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: -0.99, y: 0.0, z: 0.0 },
+        { type: "S", x: 0.99, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+{
+    id: "Ni(OH)2",
+    formula: "Ni(OH)2",
+    name: "水酸化ニッケル(II) (Nickel(II) Hydroxide)",
+    geometry: "折れ線Ni中心＋ヒドロキシ基 (Ni(-OH)2)",
+    signature: "H(O-1)|H(O-1)|Ni(O-1,O-1)|O(H-1,Ni-1)|O(H-1,Ni-1)",
+    desc: "淡緑色の固体として知られ、ニッケル水素電池やニッケルカドミウム電池の正極活物質として広く使われる2価の水酸化物だ。加熱すると脱水して酸化ニッケル(II)へ変化する。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.32, y: -0.78, z: 0.0 },
+        { type: "O", x: 1.32, y: -0.78, z: 0.0 },
+        { type: "H", x: -2.05, y: -0.15, z: 0.0 },
+        { type: "H", x: 2.05, y: -0.15, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ni(OCH3)2",
+    formula: "Ni(OCH3)2",
+    name: "ニッケル(II)メトキシド (Nickel(II) Methoxide)",
+    geometry: "折れ線Ni中心＋メトキシ基 (Ni(-OCH3)2)",
+    signature: "C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Ni(O-1,O-1)|O(C-1,Ni-1)|O(C-1,Ni-1)",
+    desc: "2価のニッケル原子に2つのメトキシ基が結合した金属アルコキシドだ。酸化ニッケル薄膜や触媒担持体のゾル・ゲル前駆体モデルとして扱われる化合物である。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.32, y: -0.78, z: 0.0 },
+        { type: "O", x: 1.32, y: -0.78, z: 0.0 },
+        { type: "C", x: -2.55, y: -0.10, z: 0.0 },
+        { type: "C", x: 2.55, y: -0.10, z: 0.0 },
+        { type: "H", x: -3.35, y: -0.82, z: 0.0 },
+        { type: "H", x: -2.62, y: 0.52, z: 0.89 },
+        { type: "H", x: -2.62, y: 0.52, z: -0.89 },
+        { type: "H", x: 3.35, y: -0.82, z: 0.0 },
+        { type: "H", x: 2.62, y: 0.52, z: 0.89 },
+        { type: "H", x: 2.62, y: 0.52, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ni(OC2H5)2",
+    formula: "Ni(OC2H5)2",
+    name: "ニッケル(II)エトキシド (Nickel(II) Ethoxide)",
+    geometry: "折れ線Ni中心＋エトキシ基 (Ni(-OC2H5)2)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Ni(O-1,O-1)|O(C-1,Ni-1)|O(C-1,Ni-1)",
+    desc: "エタノール由来の2つのエトキシ基を持つニッケルアルコキシドだ。有機溶媒へのなじみやすさを活かした薄膜形成や酸化物ナノ材料合成の前駆体として位置づけられる。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.32, y: -0.78, z: 0.0 },
+        { type: "O", x: 1.32, y: -0.78, z: 0.0 },
+        { type: "C", x: -2.55, y: -0.10, z: 0.0 },
+        { type: "C", x: 2.55, y: -0.10, z: 0.0 },
+        { type: "C", x: -3.72, y: -1.06, z: 0.0 },
+        { type: "C", x: 3.72, y: -1.06, z: 0.0 },
+        { type: "H", x: -2.62, y: 0.52, z: 0.89 },
+        { type: "H", x: -2.62, y: 0.52, z: -0.89 },
+        { type: "H", x: 2.62, y: 0.52, z: 0.89 },
+        { type: "H", x: 2.62, y: 0.52, z: -0.89 },
+        { type: "H", x: -4.65, y: -0.50, z: 0.0 },
+        { type: "H", x: -3.68, y: -1.68, z: 0.89 },
+        { type: "H", x: -3.68, y: -1.68, z: -0.89 },
+        { type: "H", x: 4.65, y: -0.50, z: 0.0 },
+        { type: "H", x: 3.68, y: -1.68, z: 0.89 },
+        { type: "H", x: 3.68, y: -1.68, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 4, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 3, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 5, to: 12, order: 1 },
+        { from: 5, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 6, to: 15, order: 1 },
+        { from: 6, to: 16, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ni(CH3)2",
+    formula: "Ni(CH3)2",
+    name: "ジメチルニッケル (Dimethylnickel)",
+    geometry: "折れ線Ni中心＋2つのメチル基 (Ni(CH3)2)",
+    signature: "C(H-1,H-1,H-1,Ni-1)|C(H-1,H-1,H-1,Ni-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Ni(C-1,C-1)",
+    desc: "2価のニッケル原子に2つのメチル基が直接結合した有機ニッケルモデルだ。クロスカップリングや有機金属触媒の中間体イメージを掴みやすいシンプルな分子である。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.55, y: -0.88, z: 0.0 },
+        { type: "C", x: 1.55, y: -0.88, z: 0.0 },
+        { type: "H", x: -2.42, y: -0.22, z: 0.0 },
+        { type: "H", x: -1.58, y: -1.50, z: 0.89 },
+        { type: "H", x: -1.58, y: -1.50, z: -0.89 },
+        { type: "H", x: 2.42, y: -0.22, z: 0.0 },
+        { type: "H", x: 1.58, y: -1.50, z: 0.89 },
+        { type: "H", x: 1.58, y: -1.50, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ni(C2H5)2",
+    formula: "Ni(C2H5)2",
+    name: "ジエチルニッケル (Diethylnickel)",
+    geometry: "折れ線Ni中心＋2つのエチル基 (Ni(C2H5)2)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,Ni-1)|C(C-1,H-1,H-1,Ni-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|Ni(C-1,C-1)",
+    desc: "2価のニッケル中心に2つのエチル基が伸びた有機ニッケル分子だ。ジメチルニッケルと比べて炭素鎖が1段伸びた立体感の違いを3Dビューアで分かりやすく比べられる。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.55, y: -0.88, z: 0.0 },
+        { type: "C", x: 1.55, y: -0.88, z: 0.0 },
+        { type: "C", x: -2.82, y: -0.04, z: 0.0 },
+        { type: "C", x: 2.82, y: -0.04, z: 0.0 },
+        { type: "H", x: -1.58, y: -1.50, z: 0.89 },
+        { type: "H", x: -1.58, y: -1.50, z: -0.89 },
+        { type: "H", x: 1.58, y: -1.50, z: 0.89 },
+        { type: "H", x: 1.58, y: -1.50, z: -0.89 },
+        { type: "H", x: -3.72, y: -0.66, z: 0.0 },
+        { type: "H", x: -2.82, y: 0.58, z: 0.89 },
+        { type: "H", x: -2.82, y: 0.58, z: -0.89 },
+        { type: "H", x: 3.72, y: -0.66, z: 0.0 },
+        { type: "H", x: 2.82, y: 0.58, z: 0.89 },
+        { type: "H", x: 2.82, y: 0.58, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 4, to: 13, order: 1 },
+        { from: 4, to: 14, order: 1 }
+      ]
+    }
+  },
+{
+    id: "CuH2",
+    formula: "CuH2",
+    name: "水素化銅(II) (Copper(II) Hydride)",
+    geometry: "折れ線構造 (H-Cu-H)",
+    signature: "Cu(H-1,H-1)|H(Cu-1)|H(Cu-1)",
+    desc: "2価の銅原子に2つの水素が結合した水素化物モデルだ。固定価数ルールのもとで、2本の単結合が作る折れ線骨格をシンプルに確かめられる分子である。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.18, y: -0.78, z: 0.0 },
+        { type: "H", x: 1.18, y: -0.78, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CuF2",
+    formula: "CuF2",
+    name: "フッ化銅(II) (Copper(II) Fluoride)",
+    geometry: "折れ線構造 (F-Cu-F / Cu-F 1.72 Å)",
+    signature: "Cu(F-1,F-1)|F(Cu-1)|F(Cu-1)",
+    desc: "白色〜淡青色の結晶性を示す2価のフッ化物だ。フッ素化反応の試薬やフッ化物系材料・電池関連の文脈で扱われ、高い電気陰性度を持つフッ素と銅の結合を直感的に見られる。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "F", x: -1.24, y: -0.82, z: 0.0 },
+        { type: "F", x: 1.24, y: -0.82, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CuCl2",
+    formula: "CuCl2",
+    name: "塩化銅(II) (Copper(II) Chloride)",
+    geometry: "折れ線構造 (Cl-Cu-Cl / Cu-Cl 2.05 Å)",
+    signature: "Cl(Cu-1)|Cl(Cu-1)|Cu(Cl-1,Cl-1)",
+    desc: "無水物は黄褐色、水和物は青緑色を呈することでよく知られる2価の塩化物だ。有機合成や触媒反応、花火・炎色反応や電気化学の文脈でもなじみ深い定番化合物である。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: -1.50, y: -0.94, z: 0.0 },
+        { type: "Cl", x: 1.50, y: -0.94, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CuO",
+    formula: "CuO",
+    name: "酸化銅(II) (Copper(II) Oxide)",
+    geometry: "二原子直線構造 (Cu=O / 1.72 Å)",
+    signature: "Cu(O-2)|O(Cu-2)",
+    desc: "黒色の固体としてよく知られる2価の酸化物だ。酸化剤や触媒、顔料・ガラス・セラミックス着色、さらには半導体や電池関連材料の文脈でも頻繁に登場する代表的な分子である。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: -0.86, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.86, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "CuS",
+    formula: "CuS",
+    name: "硫化銅(II) (Copper(II) Sulfide)",
+    geometry: "二原子直線構造 (Cu=S / 2.05 Å)",
+    signature: "Cu(S-2)|S(Cu-2)",
+    desc: "濃青色〜黒色の硫化物で、天然のコベリン（銅藍）とも結びつく2価の化合物だ。硫化物の沈殿反応や触媒・機能性材料の文脈で登場し、酸化銅(II)との対比でも見やすい分子である。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: -1.03, y: 0.0, z: 0.0 },
+        { type: "S", x: 1.02, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+{
+    id: "Cu(OH)2",
+    formula: "Cu(OH)2",
+    name: "水酸化銅(II) (Copper(II) Hydroxide)",
+    geometry: "折れ線Cu中心＋ヒドロキシ基 (Cu(-OH)2)",
+    signature: "Cu(O-1,O-1)|H(O-1)|H(O-1)|O(Cu-1,H-1)|O(Cu-1,H-1)",
+    desc: "鮮やかな淡青色の沈殿としてよく知られる2価の水酸化物だ。加熱すると容易に脱水して黒色の酸化銅(II)へ変化し、農薬（ボルドー液系）や顔料・銅塩合成の中間体としても登場する。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.35, y: -0.80, z: 0.0 },
+        { type: "O", x: 1.35, y: -0.80, z: 0.0 },
+        { type: "H", x: -2.08, y: -0.16, z: 0.0 },
+        { type: "H", x: 2.08, y: -0.16, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Cu(OCH3)2",
+    formula: "Cu(OCH3)2",
+    name: "銅(II)メトキシド (Copper(II) Methoxide)",
+    geometry: "折れ線Cu中心＋メトキシ基 (Cu(-OCH3)2)",
+    signature: "C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|Cu(O-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Cu-1)|O(C-1,Cu-1)",
+    desc: "2価の銅原子に2つのメトキシ基が結合した銅アルコキシドだ。有機合成における銅触媒・試薬の前駆体や、酸化銅薄膜のゾル・ゲル原料モデルとして扱われる化合物である。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.35, y: -0.80, z: 0.0 },
+        { type: "O", x: 1.35, y: -0.80, z: 0.0 },
+        { type: "C", x: -2.58, y: -0.12, z: 0.0 },
+        { type: "C", x: 2.58, y: -0.12, z: 0.0 },
+        { type: "H", x: -3.38, y: -0.84, z: 0.0 },
+        { type: "H", x: -2.65, y: 0.50, z: 0.89 },
+        { type: "H", x: -2.65, y: 0.50, z: -0.89 },
+        { type: "H", x: 3.38, y: -0.84, z: 0.0 },
+        { type: "H", x: 2.65, y: 0.50, z: 0.89 },
+        { type: "H", x: 2.65, y: 0.50, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Cu(OC2H5)2",
+    formula: "Cu(OC2H5)2",
+    name: "銅(II)エトキシド (Copper(II) Ethoxide)",
+    geometry: "折れ線Cu中心＋エトキシ基 (Cu(-OC2H5)2)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|Cu(O-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Cu-1)|O(C-1,Cu-1)",
+    desc: "エタノール由来の2つのエトキシ基を持つ銅アルコキシドだ。銅酸化物系材料や機能性薄膜の調製において、アルコキシ鎖の長さによる溶解性や反応性の違いを見るモデルになる。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.35, y: -0.80, z: 0.0 },
+        { type: "O", x: 1.35, y: -0.80, z: 0.0 },
+        { type: "C", x: -2.58, y: -0.12, z: 0.0 },
+        { type: "C", x: 2.58, y: -0.12, z: 0.0 },
+        { type: "C", x: -3.75, y: -1.08, z: 0.0 },
+        { type: "C", x: 3.75, y: -1.08, z: 0.0 },
+        { type: "H", x: -2.65, y: 0.50, z: 0.89 },
+        { type: "H", x: -2.65, y: 0.50, z: -0.89 },
+        { type: "H", x: 2.65, y: 0.50, z: 0.89 },
+        { type: "H", x: 2.65, y: 0.50, z: -0.89 },
+        { type: "H", x: -4.68, y: -0.52, z: 0.0 },
+        { type: "H", x: -3.71, y: -1.70, z: 0.89 },
+        { type: "H", x: -3.71, y: -1.70, z: -0.89 },
+        { type: "H", x: 4.68, y: -0.52, z: 0.0 },
+        { type: "H", x: 3.71, y: -1.70, z: 0.89 },
+        { type: "H", x: 3.71, y: -1.70, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 4, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 3, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 5, to: 12, order: 1 },
+        { from: 5, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 6, to: 15, order: 1 },
+        { from: 6, to: 16, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Cu(CH3)2",
+    formula: "Cu(CH3)2",
+    name: "ジメチル銅 (Dimethylcopper)",
+    geometry: "折れ線Cu中心＋2つのメチル基 (Cu(CH3)2)",
+    signature: "C(Cu-1,H-1,H-1,H-1)|C(Cu-1,H-1,H-1,H-1)|Cu(C-1,C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "2価の銅原子に2つのメチル基が直接結合した有機銅モデルだ。ギルマン試薬などの有機銅反応の骨格イメージとつながりやすく、炭素-銅結合のシンプルさを確かめられる。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.58, y: -0.90, z: 0.0 },
+        { type: "C", x: 1.58, y: -0.90, z: 0.0 },
+        { type: "H", x: -2.45, y: -0.24, z: 0.0 },
+        { type: "H", x: -1.61, y: -1.52, z: 0.89 },
+        { type: "H", x: -1.61, y: -1.52, z: -0.89 },
+        { type: "H", x: 2.45, y: -0.24, z: 0.0 },
+        { type: "H", x: 1.61, y: -1.52, z: 0.89 },
+        { type: "H", x: 1.61, y: -1.52, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Cu(C2H5)2",
+    formula: "Cu(C2H5)2",
+    name: "ジエチル銅 (Diethylcopper)",
+    geometry: "折れ線Cu中心＋2つのエチル基 (Cu(C2H5)2)",
+    signature: "C(C-1,Cu-1,H-1,H-1)|C(C-1,Cu-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|Cu(C-1,C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "2価の銅中心に2つのエチル基が伸びた有機銅分子だ。ジメチル銅から炭素鎖が1段伸びた立体的な広がりを、ジエチルニッケルとも並べて見比べられる。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.58, y: -0.90, z: 0.0 },
+        { type: "C", x: 1.58, y: -0.90, z: 0.0 },
+        { type: "C", x: -2.85, y: -0.06, z: 0.0 },
+        { type: "C", x: 2.85, y: -0.06, z: 0.0 },
+        { type: "H", x: -1.61, y: -1.52, z: 0.89 },
+        { type: "H", x: -1.61, y: -1.52, z: -0.89 },
+        { type: "H", x: 1.61, y: -1.52, z: 0.89 },
+        { type: "H", x: 1.61, y: -1.52, z: -0.89 },
+        { type: "H", x: -3.75, y: -0.68, z: 0.0 },
+        { type: "H", x: -2.85, y: 0.56, z: 0.89 },
+        { type: "H", x: -2.85, y: 0.56, z: -0.89 },
+        { type: "H", x: 3.75, y: -0.68, z: 0.0 },
+        { type: "H", x: 2.85, y: 0.56, z: 0.89 },
+        { type: "H", x: 2.85, y: 0.56, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 4, to: 13, order: 1 },
+        { from: 4, to: 14, order: 1 }
+      ]
+    }
+  },
+{
+    id: "FeH3",
+    formula: "FeH3",
+    name: "水素化鉄(III) (Iron(III) Hydride)",
+    geometry: "三角平面構造 (FeH3 / Fe-H 1.56 Å)",
+    signature: "Fe(H-1,H-1,H-1)|H(Fe-1)|H(Fe-1)|H(Fe-1)",
+    desc: "3価の鉄原子に3つの水素が結合した基本の水素化物モデルだ。4価（Ti）や2価（Ni, Cu）とは異なる3本手の三角平面バランスを直感的に確かめられる。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.0, y: 1.56, z: 0.0 },
+        { type: "H", x: -1.35, y: -0.78, z: 0.0 },
+        { type: "H", x: 1.35, y: -0.78, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "FeF3",
+    formula: "FeF3",
+    name: "フッ化鉄(III) (Iron(III) Fluoride)",
+    geometry: "三角平面構造 (FeF3 / Fe-F 1.76 Å)",
+    signature: "F(Fe-1)|F(Fe-1)|F(Fe-1)|Fe(F-1,F-1,F-1)",
+    desc: "淡緑色〜白色の結晶性を示す3価のフッ化物だ。有機合成におけるフッ素化・触媒反応や、リチウムイオン電池向け正極材料の研究文脈でも登場する化合物である。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "F", x: 0.0, y: 1.76, z: 0.0 },
+        { type: "F", x: -1.52, y: -0.88, z: 0.0 },
+        { type: "F", x: 1.52, y: -0.88, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "FeCl3",
+    formula: "FeCl3",
+    name: "塩化鉄(III) (Iron(III) Chloride)",
+    geometry: "三角平面構造 (FeCl3 / Fe-Cl 2.14 Å)",
+    signature: "Cl(Fe-1)|Cl(Fe-1)|Cl(Fe-1)|Fe(Cl-1,Cl-1,Cl-1)",
+    desc: "プリント基板の銅エッチング液や水処理の凝集剤、さらには有機合成のルイス酸触媒・フェノール類の呈色試薬として幅広く活躍する代表的な3価塩化物だ。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 0.0, y: 2.14, z: 0.0 },
+        { type: "Cl", x: -1.85, y: -1.07, z: 0.0 },
+        { type: "Cl", x: 1.85, y: -1.07, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Fe2O3",
+    formula: "Fe2O3",
+    name: "酸化鉄(III) (Iron(III) Oxide)",
+    geometry: "酸素架橋構造 (O=Fe-O-Fe=O)",
+    signature: "Fe(O-1,O-2)|Fe(O-1,O-2)|O(Fe-1,Fe-1)|O(Fe-2)|O(Fe-2)",
+    desc: "赤鉄鉱や赤錆・弁柄（べんがら）顔料の主成分として極めて身近な3価の酸化物だ。製鉄原料や磁性材料・触媒としても重要で、2つの鉄原子を酸素が橋渡しする骨格を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: -1.55, y: -0.25, z: 0.0 },
+        { type: "Fe", x: 1.55, y: -0.25, z: 0.0 },
+        { type: "O", x: -3.05, y: 0.45, z: 0.0 },
+        { type: "O", x: 0.0, y: 0.65, z: 0.0 },
+        { type: "O", x: 3.05, y: 0.45, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 2, order: 2 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 1, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "Fe2S3",
+    formula: "Fe2S3",
+    name: "硫化鉄(III) (Iron(III) Sulfide)",
+    geometry: "硫黄架橋構造 (S=Fe-S-Fe=S)",
+    signature: "Fe(S-1,S-2)|Fe(S-1,S-2)|S(Fe-1,Fe-1)|S(Fe-2)|S(Fe-2)",
+    desc: "3価の鉄と硫黄からなる黒褐色の硫化物だ。酸化鉄(III)と同じ架橋骨格を持ち、鉄-硫黄系の鉱物化学や脱硫反応の文脈で酸化物と対比しながら見られる分子である。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: -1.85, y: -0.30, z: 0.0 },
+        { type: "Fe", x: 1.85, y: -0.30, z: 0.0 },
+        { type: "S", x: -3.65, y: 0.55, z: 0.0 },
+        { type: "S", x: 0.0, y: 0.80, z: 0.0 },
+        { type: "S", x: 3.65, y: 0.55, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 2, order: 2 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 1, to: 4, order: 2 }
+      ]
+    }
+  },
+{
+    id: "AuH",
+    formula: "AuH",
+    name: "水素化金(I) (Gold(I) Hydride)",
+    geometry: "二原子直線構造 (Au-H / 1.52 Å)",
+    signature: "Au(H-1)|H(Au-1)",
+    desc: "1価の金原子と水素原子が単結合で結ばれたシンプルな二原子分子だ。相対論効果による金-水素結合の短さや、貴金属水素化物のモデルとして物理化学の文脈で注目される。",
+    model3D: {
+      atoms: [
+        { type: "Au", x: -0.76, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.76, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AuF",
+    formula: "AuF",
+    name: "フッ化金(I) (Gold(I) Fluoride)",
+    geometry: "二原子直線構造 (Au-F / 1.92 Å)",
+    signature: "Au(F-1)|F(Au-1)",
+    desc: "1価の金とフッ素からなる二原子分子だ。電気陰性度が非常に高いフッ素と貴金属である金の組み合わせとして、気相分光学や理論化学の研究対象として知られる。",
+    model3D: {
+      atoms: [
+        { type: "Au", x: -0.96, y: 0.0, z: 0.0 },
+        { type: "F", x: 0.96, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AuCl",
+    formula: "AuCl",
+    name: "塩化金(I) (Gold(I) Chloride)",
+    geometry: "二原子直線構造 (Au-Cl / 2.20 Å)",
+    signature: "Au(Cl-1)|Cl(Au-1)",
+    desc: "淡黄色の固体として知られる1価の塩化金だ。有機合成における金触媒反応の前駆体や、各種金錯体を合成する際の出発物質として利用される定番化合物である。",
+    model3D: {
+      atoms: [
+        { type: "Au", x: -1.10, y: 0.0, z: 0.0 },
+        { type: "Cl", x: 1.10, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Au2O",
+    formula: "Au2O",
+    name: "酸化金(I) (Gold(I) Oxide)",
+    geometry: "折れ線構造 (Au-O-Au / Au-O 2.02 Å)",
+    signature: "Au(O-1)|Au(O-1)|O(Au-1,Au-1)",
+    desc: "酸素原子を2つの1価金原子が挟む折れ線構造の酸化物だ。酸化銀(I)と同じ骨格を持ち、金ナノ粒子の表面酸化や触媒活性点のモデルとして対比しやすい分子である。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.65, z: 0.0 },
+        { type: "Au", x: -1.65, y: -0.52, z: 0.0 },
+        { type: "Au", x: 1.65, y: -0.52, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Au2S",
+    formula: "Au2S",
+    name: "硫化金(I) (Gold(I) Sulfide)",
+    geometry: "折れ線構造 (Au-S-Au / Au-S 2.28 Å)",
+    signature: "Au(S-1)|Au(S-1)|S(Au-1,Au-1)",
+    desc: "金と硫黄の強い親和性を反映した1価の硫化物だ。金表面へのチオール自己組織化単分子膜（SAM）や金ナノ材料の化学とも縁が深く、硫化銀(I)との比較も面白い。",
+    model3D: {
+      atoms: [
+        { type: "S", x: 0.0, y: 0.78, z: 0.0 },
+        { type: "Au", x: -1.85, y: -0.58, z: 0.0 },
+        { type: "Au", x: 1.85, y: -0.58, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "Fe(OH)3",
+    formula: "Fe(OH)3",
+    name: "水酸化鉄(III) (Iron(III) Hydroxide)",
+    geometry: "三角平面Fe中心＋ヒドロキシ基 (Fe(-OH)3)",
+    signature: "Fe(O-1,O-1,O-1)|H(O-1)|H(O-1)|H(O-1)|O(Fe-1,H-1)|O(Fe-1,H-1)|O(Fe-1,H-1)",
+    desc: "赤褐色の沈殿としてよく知られる3価の水酸化物だ。水処理における凝集沈殿や、加熱脱水によって酸化鉄(III)へ変化する過程を学ぶうえでも定番の化合物である。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.82, z: 0.0 },
+        { type: "O", x: -1.58, y: -0.91, z: 0.0 },
+        { type: "O", x: 1.58, y: -0.91, z: 0.0 },
+        { type: "H", x: 0.78, y: 2.38, z: 0.0 },
+        { type: "H", x: -2.45, y: -0.45, z: 0.0 },
+        { type: "H", x: 1.68, y: -1.88, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Fe(OCH3)3",
+    formula: "Fe(OCH3)3",
+    name: "鉄(III)メトキシド (Iron(III) Methoxide)",
+    geometry: "三角平面Fe中心＋メトキシ基 (Fe(-OCH3)3)",
+    signature: "C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|Fe(O-1,O-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Fe-1)|O(C-1,Fe-1)|O(C-1,Fe-1)",
+    desc: "3価の鉄原子に3つのメトキシ基が結合した鉄アルコキシドだ。ゾル・ゲル法による酸化鉄薄膜や磁性ナノ粒子合成の前駆体モデルとして位置づけられる。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.82, z: 0.0 },
+        { type: "O", x: -1.58, y: -0.91, z: 0.0 },
+        { type: "O", x: 1.58, y: -0.91, z: 0.0 },
+        { type: "C", x: 1.15, y: 2.65, z: 0.0 },
+        { type: "C", x: -2.88, y: -0.32, z: 0.0 },
+        { type: "C", x: 1.72, y: -2.32, z: 0.0 },
+        { type: "H", x: 0.92, y: 3.72, z: 0.0 },
+        { type: "H", x: 1.75, y: 2.42, z: 0.89 },
+        { type: "H", x: 1.75, y: 2.42, z: -0.89 },
+        { type: "H", x: -3.65, y: -1.10, z: 0.0 },
+        { type: "H", x: -3.02, y: 0.30, z: 0.89 },
+        { type: "H", x: -3.02, y: 0.30, z: -0.89 },
+        { type: "H", x: 2.78, y: -2.58, z: 0.0 },
+        { type: "H", x: 1.25, y: -2.75, z: 0.89 },
+        { type: "H", x: 1.25, y: -2.75, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 4, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 5, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 5, to: 12, order: 1 },
+        { from: 6, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 6, to: 15, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Fe(OC2H5)3",
+    formula: "Fe(OC2H5)3",
+    name: "鉄(III)エトキシド (Iron(III) Ethoxide)",
+    geometry: "三角平面Fe中心＋エトキシ基 (Fe(-OC2H5)3)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|Fe(O-1,O-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,Fe-1)|O(C-1,Fe-1)|O(C-1,Fe-1)",
+    desc: "エタノール由来の3つのエトキシ基を持つ鉄アルコキシドだ。酸化鉄コーティングや触媒担体作製の前駆体として扱われ、3方向へ伸びるエトキシ鎖の広がりが特徴的である。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.82, z: 0.0 },
+        { type: "O", x: -1.58, y: -0.91, z: 0.0 },
+        { type: "O", x: 1.58, y: -0.91, z: 0.0 },
+        { type: "C", x: 1.15, y: 2.65, z: 0.0 },
+        { type: "C", x: -2.88, y: -0.32, z: 0.0 },
+        { type: "C", x: 1.72, y: -2.32, z: 0.0 },
+        { type: "C", x: 0.85, y: 4.14, z: 0.0 },
+        { type: "C", x: -4.02, y: -1.32, z: 0.0 },
+        { type: "C", x: 3.16, y: -2.82, z: 0.0 },
+        { type: "H", x: 1.75, y: 2.42, z: 0.89 },
+        { type: "H", x: 1.75, y: 2.42, z: -0.89 },
+        { type: "H", x: -3.02, y: 0.30, z: 0.89 },
+        { type: "H", x: -3.02, y: 0.30, z: -0.89 },
+        { type: "H", x: 1.25, y: -2.75, z: 0.89 },
+        { type: "H", x: 1.25, y: -2.75, z: -0.89 },
+        { type: "H", x: 1.78, y: 4.72, z: 0.0 },
+        { type: "H", x: 0.25, y: 4.42, z: 0.89 },
+        { type: "H", x: 0.25, y: 4.42, z: -0.89 },
+        { type: "H", x: -4.98, y: -0.80, z: 0.0 },
+        { type: "H", x: -3.98, y: -1.94, z: 0.89 },
+        { type: "H", x: -3.98, y: -1.94, z: -0.89 },
+        { type: "H", x: 3.22, y: -3.91, z: 0.0 },
+        { type: "H", x: 3.68, y: -2.42, z: 0.89 },
+        { type: "H", x: 3.68, y: -2.42, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 4, to: 7, order: 1 },
+        { from: 5, to: 8, order: 1 },
+        { from: 6, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 5, to: 12, order: 1 },
+        { from: 5, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 6, to: 15, order: 1 },
+        { from: 7, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 7, to: 18, order: 1 },
+        { from: 8, to: 19, order: 1 },
+        { from: 8, to: 20, order: 1 },
+        { from: 8, to: 21, order: 1 },
+        { from: 9, to: 22, order: 1 },
+        { from: 9, to: 23, order: 1 },
+        { from: 9, to: 24, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Fe(CH3)3",
+    formula: "Fe(CH3)3",
+    name: "トリメチル鉄 (Trimethyliron)",
+    geometry: "三角平面Fe中心＋3つのメチル基 (Fe(CH3)3)",
+    signature: "C(Fe-1,H-1,H-1,H-1)|C(Fe-1,H-1,H-1,H-1)|C(Fe-1,H-1,H-1,H-1)|Fe(C-1,C-1,C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "3価の鉄原子に3つのメチル基が直接結合した有機鉄モデルだ。鉄触媒によるクロスカップリング反応の活性種イメージを掴みやすいシンプルな骨格を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.98, z: 0.0 },
+        { type: "C", x: -1.71, y: -0.99, z: 0.0 },
+        { type: "C", x: 1.71, y: -0.99, z: 0.0 },
+        { type: "H", x: 0.0, y: 2.52, z: 0.95 },
+        { type: "H", x: 0.89, y: 2.35, z: -0.52 },
+        { type: "H", x: -0.89, y: 2.35, z: -0.52 },
+        { type: "H", x: -2.62, y: -0.40, z: 0.0 },
+        { type: "H", x: -1.75, y: -1.62, z: 0.89 },
+        { type: "H", x: -1.75, y: -1.62, z: -0.89 },
+        { type: "H", x: 2.62, y: -0.40, z: 0.0 },
+        { type: "H", x: 1.75, y: -1.62, z: 0.89 },
+        { type: "H", x: 1.75, y: -1.62, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Fe(C2H5)3",
+    formula: "Fe(C2H5)3",
+    name: "トリエチル鉄 (Triethyliron)",
+    geometry: "三角平面Fe中心＋3つのエチル基 (Fe(C2H5)3)",
+    signature: "C(C-1,Fe-1,H-1,H-1)|C(C-1,Fe-1,H-1,H-1)|C(C-1,Fe-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|Fe(C-1,C-1,C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "3価の鉄中心から3方向へエチル基が伸びる有機鉄分子だ。トリメチル鉄と比べると腕が1段長くなり、3回対称の立体シルエットが3Dビューアで際立つ。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.98, z: 0.0 },
+        { type: "C", x: -1.71, y: -0.99, z: 0.0 },
+        { type: "C", x: 1.71, y: -0.99, z: 0.0 },
+        { type: "C", x: 1.25, y: 2.86, z: 0.0 },
+        { type: "C", x: -3.10, y: -0.35, z: 0.0 },
+        { type: "C", x: 1.85, y: -2.51, z: 0.0 },
+        { type: "H", x: -0.62, y: 2.25, z: 0.89 },
+        { type: "H", x: -0.62, y: 2.25, z: -0.89 },
+        { type: "H", x: -1.65, y: -1.62, z: 0.89 },
+        { type: "H", x: -1.65, y: -1.62, z: -0.89 },
+        { type: "H", x: 2.28, y: -0.68, z: 0.89 },
+        { type: "H", x: 2.28, y: -0.68, z: -0.89 },
+        { type: "H", x: 1.25, y: 3.95, z: 0.0 },
+        { type: "H", x: 1.85, y: 2.58, z: 0.89 },
+        { type: "H", x: 1.85, y: 2.58, z: -0.89 },
+        { type: "H", x: -3.95, y: -1.04, z: 0.0 },
+        { type: "H", x: -3.18, y: 0.28, z: 0.89 },
+        { type: "H", x: -3.18, y: 0.28, z: -0.89 },
+        { type: "H", x: 2.91, y: -2.78, z: 0.0 },
+        { type: "H", x: 1.38, y: -2.95, z: 0.89 },
+        { type: "H", x: 1.38, y: -2.95, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 },
+        { from: 4, to: 13, order: 1 },
+        { from: 4, to: 14, order: 1 },
+        { from: 4, to: 15, order: 1 },
+        { from: 5, to: 16, order: 1 },
+        { from: 5, to: 17, order: 1 },
+        { from: 5, to: 18, order: 1 },
+        { from: 6, to: 19, order: 1 },
+        { from: 6, to: 20, order: 1 },
+        { from: 6, to: 21, order: 1 }
+      ]
+    }
+  },
+{
+    id: "AuOH",
+    formula: "AuOH",
+    name: "水酸化金(I) (Gold(I) Hydroxide)",
+    geometry: "折れ線構造 (Au-O-H)",
+    signature: "Au(O-1)|H(O-1)|O(Au-1,H-1)",
+    desc: "1価の金原子にヒドロキシ基が結合したシンプルな水酸化物モデルだ。金触媒表面での水酸基種や、酸化金(I)へ脱水する前駆体イメージを掴みやすい分子である。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Au", x: -2.02, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.35, y: 0.90, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AuOCH3",
+    formula: "AuOCH3",
+    name: "金(I)メトキシド (Gold(I) Methoxide)",
+    geometry: "折れ線O骨格＋四面体メチル基 (Au-O-CH3)",
+    signature: "Au(O-1)|C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|O(Au-1,C-1)",
+    desc: "メタノール由来の1価金アルコキシドだ。有機合成における金触媒反応の中間体や、銀メトキシド（AgOCH3）との貴金属比較モデルとして見やすい構造を持つ。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Au", x: -2.02, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.23, y: 0.71, z: 0.0 },
+        { type: "H", x: 2.08, y: 0.03, z: 0.0 },
+        { type: "H", x: 1.28, y: 1.34, z: 0.89 },
+        { type: "H", x: 1.28, y: 1.34, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AuOC2H5",
+    formula: "AuOC2H5",
+    name: "金(I)エトキシド (Gold(I) Ethoxide)",
+    geometry: "折れ線O骨格＋エチル鎖 (Au-O-CH2-CH3)",
+    signature: "Au(O-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(Au-1,C-1)",
+    desc: "エタノール由来の1価金アルコキシドだ。酸素を介した金-有機鎖のつながりを3Dビューアで確認でき、銀エトキシド（AgOC2H5）と対比しやすい分子である。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Au", x: -2.02, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.23, y: 0.71, z: 0.0 },
+        { type: "C", x: 2.55, y: -0.05, z: 0.0 },
+        { type: "H", x: 1.23, y: 1.34, z: 0.89 },
+        { type: "H", x: 1.23, y: 1.34, z: -0.89 },
+        { type: "H", x: 3.49, y: 0.49, z: 0.0 },
+        { type: "H", x: 2.55, y: -0.68, z: 0.89 },
+        { type: "H", x: 2.55, y: -0.68, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 3, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3Au",
+    formula: "CH3Au",
+    name: "メチル金 (Methylgold)",
+    geometry: "四面体メチル基＋Au単結合 (Au-CH3)",
+    signature: "Au(C-1)|C(Au-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "1価の金原子にメチル基が直接結合した単純な有機金化合物だ。有機金属化学における金-炭素結合の基本骨格として、配位子付き錯体の土台イメージを掴みやすい。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Au", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.36, y: 1.03, z: 0.0 },
+        { type: "H", x: 0.36, y: -0.51, z: 0.89 },
+        { type: "H", x: 0.36, y: -0.51, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H5Au",
+    formula: "C2H5Au",
+    name: "エチル金 (Ethylgold)",
+    geometry: "四面体鎖状構造 (Au-CH2-CH3)",
+    signature: "Au(C-1)|C(Au-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "エチル基が1価の金原子に直接結合した有機金分子だ。エチル銀（C2H5Ag）と同じ骨格を持ち、貴金属とアルキル鎖の組み合わせを3Dビューアで比べられる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 1.32, y: 0.76, z: 0.0 },
+        { type: "Au", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "H", x: 0.0, y: -0.63, z: 0.89 },
+        { type: "H", x: 0.0, y: -0.63, z: -0.89 },
+        { type: "H", x: 2.18, y: 0.10, z: 0.0 },
+        { type: "H", x: 1.37, y: 1.39, z: 0.89 },
+        { type: "H", x: 1.37, y: 1.39, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 }
+      ]
+    }
+  }
 
 
 
@@ -9432,11 +12291,184 @@ const QUANTUM_ELEMENT_SPECS = {
     mullikenEN: "2.20 eV",
     ionizationEnergy: 589.8,
     electronAffinity: 2.4,
-    nmrIsotope: "43Ca (Spin 7/2, 0.135%)",
+   nmrIsotope: "43Ca (Spin 7/2, 0.135%)",
     cloudColor: "#22d3ee",
     coreColor: "#0891b2"
+  },
+  Li: {
+    z: 3,
+    enName: "LITHIUM",
+    atomicMass: "6.94 u",
+    shells: "K:2, L:1",
+    shellCount: 2,
+    baseConfig: "[He] 2s1",
+    valenceElectrons: 1,
+    targetOctet: 2,
+    covalentRadius: 128,
+    vdwRadius: 182,
+    paulingEN: 0.98,
+    mullikenEN: "3.01 eV",
+    ionizationEnergy: 520.2,
+    electronAffinity: 59.6,
+    nmrIsotope: "7Li (Spin 3/2, 92.41%)",
+    cloudColor: "#d8b4fe",
+    coreColor: "#9333ea"
+  },
+  K: {
+    z: 19,
+    enName: "POTASSIUM",
+    atomicMass: "39.098 u",
+    shells: "K:2, L:8, M:8, N:1",
+    shellCount: 4,
+    baseConfig: "[Ar] 4s1",
+    valenceElectrons: 1,
+    targetOctet: 8,
+    covalentRadius: 203,
+    vdwRadius: 275,
+    paulingEN: 0.82,
+    mullikenEN: "2.42 eV",
+    ionizationEnergy: 418.8,
+    electronAffinity: 48.4,
+    nmrIsotope: "39K (Spin 3/2, 93.26%)",
+    cloudColor: "#a78bfa",
+    coreColor: "#5b21b6"
+  },
+  Zn: {
+    z: 30,
+    enName: "ZINC",
+    atomicMass: "65.38 u",
+    shells: "K:2, L:8, M:18, N:2",
+    shellCount: 4,
+    baseConfig: "[Ar] 3d10 4s2",
+    valenceElectrons: 2,
+    targetOctet: 8,
+    covalentRadius: 122,
+    vdwRadius: 139,
+    paulingEN: 1.65,
+    mullikenEN: "4.45 eV",
+    ionizationEnergy: 906.4,
+    electronAffinity: 0.0,
+    nmrIsotope: "67Zn (Spin 5/2, 4.10%)",
+    cloudColor: "#818cf8",
+    coreColor: "#4338ca"
+  },
+  Ag: {
+    z: 47,
+    enName: "SILVER",
+    atomicMass: "107.868 u",
+    shells: "K:2, L:8, M:18, N:18, O:1",
+    shellCount: 5,
+    baseConfig: "[Kr] 4d10 5s1",
+    valenceElectrons: 1,
+    targetOctet: 8,
+    covalentRadius: 145,
+    vdwRadius: 172,
+    paulingEN: 1.93,
+    mullikenEN: "4.44 eV",
+    ionizationEnergy: 731.0,
+    electronAffinity: 125.6,
+    nmrIsotope: "109Ag (Spin 1/2, 48.16%)",
+  cloudColor: "#e2e8f0",
+    coreColor: "#64748b"
+  },
+  Ti: {
+    z: 22,
+    enName: "TITANIUM",
+    atomicMass: "47.867 u",
+    shells: "K:2, L:8, M:10, N:2",
+    shellCount: 4,
+    baseConfig: "[Ar] 3d2 4s2",
+    valenceElectrons: 4,
+    targetOctet: 8,
+    covalentRadius: 160,
+    vdwRadius: 211,
+    paulingEN: 1.54,
+    mullikenEN: "3.45 eV",
+    ionizationEnergy: 658.8,
+    electronAffinity: 7.6,
+    nmrIsotope: "47Ti (Spin 5/2, 7.44%)",
+    cloudColor: "#94a3b8",
+    coreColor: "#475569"
+  },
+  Ni: {
+    z: 28,
+    enName: "NICKEL",
+    atomicMass: "58.693 u",
+    shells: "K:2, L:8, M:16, N:2",
+    shellCount: 4,
+    baseConfig: "[Ar] 3d8 4s2",
+    valenceElectrons: 2,
+    targetOctet: 8,
+    covalentRadius: 124,
+    vdwRadius: 163,
+    paulingEN: 1.91,
+    mullikenEN: "4.40 eV",
+    ionizationEnergy: 737.1,
+    electronAffinity: 112.0,
+    nmrIsotope: "61Ni (Spin 3/2, 1.14%)",
+    cloudColor: "#34d399",
+    coreColor: "#047857"
+  },
+  Cu: {
+    z: 29,
+    enName: "COPPER",
+    atomicMass: "63.546 u",
+    shells: "K:2, L:8, M:18, N:1",
+    shellCount: 4,
+    baseConfig: "[Ar] 3d10 4s1",
+    valenceElectrons: 2,
+    targetOctet: 8,
+    covalentRadius: 132,
+    vdwRadius: 140,
+    paulingEN: 1.90,
+    mullikenEN: "4.53 eV",
+    ionizationEnergy: 745.5,
+    electronAffinity: 119.2,
+    nmrIsotope: "63Cu (Spin 3/2, 69.17%)",
+   cloudColor: "#fb923c",
+    coreColor: "#c2410c"
+  },
+  Fe: {
+    z: 26,
+    enName: "IRON",
+    atomicMass: "55.845 u",
+    shells: "K:2, L:8, M:14, N:2",
+    shellCount: 4,
+    baseConfig: "[Ar] 3d6 4s2",
+    valenceElectrons: 3,
+    targetOctet: 8,
+    covalentRadius: 132,
+    vdwRadius: 194,
+    paulingEN: 1.83,
+    mullikenEN: "4.06 eV",
+    ionizationEnergy: 762.5,
+    electronAffinity: 15.7,
+    nmrIsotope: "57Fe (Spin 1/2, 2.12%)",
+    cloudColor: "#d97706",
+    coreColor: "#78350f"
+  },
+  Au: {
+    z: 79,
+    enName: "GOLD",
+    atomicMass: "196.967 u",
+    shells: "K:2, L:8, M:18, N:32, O:18, P:1",
+    shellCount: 6,
+    baseConfig: "[Xe] 4f14 5d10 6s1",
+    valenceElectrons: 1,
+    targetOctet: 8,
+    covalentRadius: 136,
+    vdwRadius: 166,
+    paulingEN: 2.54,
+    mullikenEN: "5.77 eV",
+    ionizationEnergy: 890.1,
+    electronAffinity: 222.8,
+    nmrIsotope: "197Au (Spin 3/2, 100%)",
+    cloudColor: "#facc15",
+    coreColor: "#a16207"
   }
 };
+
+
 
 // 平均結合解離エンタルピー (kJ/mol)
 const BOND_ENTHALPY_TABLE = {
@@ -9514,10 +12546,71 @@ const BOND_ENTHALPY_TABLE = {
   "Al-Cl:1": 421,
   "Al-F:1": 664,
   "Al-O:1": 512,
-  "Ca-Cl:1": 398,
+ "Ca-Cl:1": 398,
   "Ca-O:1": 402,
-  "Ca-O:2": 402
+  "Ca-O:2": 402,
+  "C-Li:1": 215,
+  "Cl-Li:1": 469,
+  "F-Li:1": 577,
+  "H-Li:1": 238,
+  "Li-O:1": 341,
+  "Br-K:1": 380,
+  "Cl-K:1": 427,
+  "F-K:1": 498,
+  "H-K:1": 183,
+  "I-K:1": 325,
+  "K-O:1": 278,
+  "C-Zn:1": 177,
+  "Cl-Zn:1": 229,
+  "F-Zn:1": 368,
+  "O-Zn:1": 250,
+  "O-Zn:2": 250,
+  "S-Zn:1": 205,
+  "S-Zn:2": 205,
+  "Ag-Br:1": 293,
+  "Ag-Cl:1": 314,
+  "Ag-F:1": 354,
+"Ag-I:1": 255,
+  "Ag-O:1": 221,
+  "Ag-S:1": 217,
+  "C-Ti:1": 310,
+  "Cl-Ti:1": 430,
+  "F-Ti:1": 584,
+  "H-Ti:1": 205,
+  "O-Ti:1": 460,
+  "O-Ti:2": 662,
+  "S-Ti:1": 395,
+  "C-Ni:1": 265,
+  "Cl-Ni:1": 370,
+  "F-Ni:1": 445,
+  "H-Ni:1": 250,
+  "Ni-O:1": 366,
+  "Ni-O:2": 480,
+  "Ni-S:1": 340,
+  "C-Cu:1": 255,
+  "Cl-Cu:1": 372,
+  "Cu-F:1": 431,
+  "Cu-H:1": 276,
+  "Cu-O:1": 287,
+  "Cu-O:2": 410,
+"Cu-S:1": 275,
+  "C-Fe:1": 280,
+  "Cl-Fe:1": 340,
+  "F-Fe:1": 447,
+  "Fe-H:1": 157,
+  "Fe-O:1": 409,
+  "Fe-O:2": 480,
+  "Fe-S:1": 322,
+  "Fe-S:2": 390,
+  "Au-C:1": 240,
+  "Au-Cl:1": 280,
+  "Au-F:1": 305,
+  "Au-H:1": 292,
+  "Au-I:1": 230,
+  "Au-O:1": 223,
+  "Au-S:1": 253
 };
+
 
 // 段階アンロック式・官能基ブロック定義（結合線視認性確保のため 2 GRID_PITCH = 64px 基準で配置）
 const FUNCTIONAL_BLOCKS = {
@@ -11317,8 +14410,9 @@ function updateLiveFormulaInspector() {
   });
 
 // 残余結合手（未接続の原子価）の計算
-  const defaultValence = { H: 1, Cl: 1, Br: 1, F: 1, I: 1, O: 2, S: 2, N: 3, P: 3, B: 3, C: 4, Si: 4, Na: 1, Mg: 2, Al: 3, Ca: 2 };
+  const defaultValence = { H: 1, Cl: 1, Br: 1, F: 1, I: 1, O: 2, S: 2, N: 3, P: 3, B: 3, C: 4, Si: 4, Na: 1, Mg: 2, Al: 3, Ca: 2, Li: 1, K: 1, Zn: 2, Ag: 1 };
   let openHands = 0;
+
   atoms.forEach(a => {
     const used = (adj.get(a.id) || []).reduce((sum, e) => sum + e.order, 0);
     const maxV = (typeof ELEMENTS !== "undefined" && ELEMENTS[a.type] && ELEMENTS[a.type].valence) || defaultValence[a.type] || 4;
@@ -11560,7 +14654,7 @@ for (let y = 0; y <= logicalH; y += pitch) {
 
 // 背景格子と同じ色・薄さで周期表（1〜7周期・18族、ランタノイド/アクチノイド追加）を描画
   const ptTable = [
-    { z: 1, sym: "H(1)", col: 1, row: 1 }, { z: 2, sym: "He", col: 18, row: 1 },
+    { z: 1, sym: "H", col: 1, row: 1 }, { z: 2, sym: "He", col: 18, row: 1 },
     { z: 3, sym: "Li", col: 1, row: 2 }, { z: 4, sym: "Be", col: 2, row: 2 },
     { z: 5, sym: "B", col: 13, row: 2 }, { z: 6, sym: "C", col: 14, row: 2 }, { z: 7, sym: "N", col: 15, row: 2 }, { z: 8, sym: "O", col: 16, row: 2 }, { z: 9, sym: "F", col: 17, row: 2 }, { z: 10, sym: "Ne", col: 18, row: 2 },
     { z: 11, sym: "Na", col: 1, row: 3 }, { z: 12, sym: "Mg", col: 2, row: 3 },
@@ -11579,17 +14673,75 @@ for (let y = 0; y <= logicalH; y += pitch) {
   ctx.fillStyle = "rgba(148, 163, 184, 0.28)";
   ctx.lineWidth = 1;
 
-  ctx.font = `${Math.max(9, Math.round(pitch * 0.36))}px monospace`;
+ const atomList = Array.isArray(chemState.atoms) ? chemState.atoms : [];
+
+const getPtCategoryColor = (item) => {
+    if (item.row === 9) return "#ec4899";
+    if (item.row === 10) return "#d946ef";
+    if (item.col === 18) return "#8b5cf6";
+    if (item.col === 17) return "#06b6d4";
+    if (item.col === 1 && item.z !== 1) return "#ef4444";
+    if (item.col === 2) return "#f97316";
+    if (item.col >= 3 && item.col <= 12) return "#eab308";
+    if ([5, 14, 32, 33, 51, 52, 84].includes(item.z)) return "#14b8a6";
+    if ([1, 6, 7, 8, 15, 16, 34].includes(item.z)) return "#22c55e";
+    return "#3b82f6";
+  };
+ const activeSyms = new Set(atomList.map(a => a.type || a.sym || a.element));
+  const ptFontSize = Math.max(9, Math.round(pitch * 0.36));
+  const basePtFont = `${ptFontSize}px monospace`;
+  const boldPtFont = `bold ${ptFontSize}px monospace`;
+  ctx.font = basePtFont;
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
   ptTable.forEach(item => {
     const cx = ptOriginX + (item.col - 1) * pitch;
     const cy = ptOriginY + (item.row - 1) * pitch;
     if (cx <= logicalW && cy <= logicalH) {
-      ctx.strokeRect(cx, cy, pitch, pitch);
-      ctx.fillText(item.sym, cx + pitch * 0.5, cy + pitch * 0.5);
+      const catColor = getPtCategoryColor(item);
+      const elSpec = ELEMENTS[item.sym];
+      const isActive = activeSyms.has(item.sym);
+     if (isActive && elSpec) {
+        ctx.globalAlpha = 0.60;
+        ctx.fillStyle = catColor;
+        ctx.fillRect(cx, cy, pitch, pitch);
+        ctx.globalAlpha = 1.0;
+        ctx.shadowColor = catColor;
+        ctx.shadowBlur = 12;
+        ctx.strokeStyle = "#ffffff";
+        ctx.lineWidth = 2;
+        ctx.strokeRect(cx, cy, pitch, pitch);
+        ctx.shadowBlur = 0;
+        ctx.font = boldPtFont;
+        ctx.fillStyle = "#ffffff";
+        ctx.fillText(item.sym, cx + pitch * 0.5, cy + pitch * 0.5);
+        ctx.font = basePtFont;
+      } else if (elSpec) {
+        ctx.globalAlpha = 0.16;
+        ctx.fillStyle = catColor;
+        ctx.fillRect(cx, cy, pitch, pitch);
+        ctx.globalAlpha = 0.55;
+        ctx.strokeStyle = catColor;
+        ctx.lineWidth = 1.2;
+        ctx.strokeRect(cx, cy, pitch, pitch);
+        ctx.globalAlpha = 0.85;
+        ctx.fillStyle = "#e2e8f0";
+        ctx.fillText(item.sym, cx + pitch * 0.5, cy + pitch * 0.5);
+      } else {
+        ctx.globalAlpha = 0.05;
+        ctx.fillStyle = catColor;
+        ctx.fillRect(cx, cy, pitch, pitch);
+        ctx.globalAlpha = 0.22;
+        ctx.strokeStyle = catColor;
+        ctx.lineWidth = 1;
+        ctx.strokeRect(cx, cy, pitch, pitch);
+        ctx.globalAlpha = 1.0;
+        ctx.fillStyle = "rgba(148, 163, 184, 0.35)";
+        ctx.fillText(item.sym, cx + pitch * 0.5, cy + pitch * 0.5);
+      }
     }
   });
+
   ctx.restore();
 
 
@@ -14072,13 +17224,63 @@ const syncGalleryToggleActive = (isOpen) => {
         refreshSimulation();
       });
 
-   btn.dataset.origIdx = String(grid.children.length);
+ btn.dataset.origIdx = String(grid.children.length);
       btn.dataset.formula = String(mol.formula || "");
       btn.dataset.atoms = String((mol.model3D && Array.isArray(mol.model3D.atoms)) ? mol.model3D.atoms.length : 0);
       const enMatch = String(mol.name || "").match(/\(([^)]+)\)\s*$/);
       btn.dataset.alpha = (enMatch ? enMatch[1] : String(mol.name || "")).trim().toLowerCase();
+      btn.dataset.searchText = [
+        mol.id,
+        mol.formula,
+        mol.name,
+        mol.geometry,
+        mol.desc
+      ].filter(Boolean).join(" ").toLowerCase();
       grid.appendChild(btn);
     });
+
+    const searchRow = document.createElement("div");
+    searchRow.style.cssText = "display:flex; align-items:center; gap:6px; margin-top:6px; flex-shrink:0;";
+
+    const searchInput = document.createElement("input");
+    searchInput.type = "text";
+    searchInput.placeholder = "分子名・化学式・解説を検索 (例: Zn, 触媒, 酸)...";
+    searchInput.style.cssText = "flex:1; min-width:0; background:#0f172a; border:1px solid #475569; color:#f8fafc; padding:4px 8px; border-radius:4px; font-size:11px; outline:none;";
+
+    const clearSearchBtn = document.createElement("button");
+    clearSearchBtn.type = "button";
+    clearSearchBtn.textContent = "クリア";
+    clearSearchBtn.style.cssText = "background:#1e293b; border:1px solid #475569; color:#cbd5e1; padding:4px 8px; border-radius:4px; font-size:11px; cursor:pointer;";
+
+    const hitCountSpan = document.createElement("span");
+    hitCountSpan.style.cssText = "color:#94a3b8; font-size:10.5px; white-space:nowrap;";
+
+    const allBtns = Array.from(grid.children);
+    const applyGalleryFilter = () => {
+      const q = searchInput.value.trim().toLowerCase();
+      const tokens = q ? q.split(/\s+/) : [];
+      let matchedCount = 0;
+      allBtns.forEach(btn => {
+        const hay = btn.dataset.searchText || "";
+        const isMatch = tokens.every(tok => hay.includes(tok));
+        btn.style.display = isMatch ? "" : "none";
+        if (isMatch) matchedCount++;
+      });
+      hitCountSpan.textContent = q ? `${matchedCount} / ${allBtns.length}件` : `全${allBtns.length}件`;
+    };
+
+    searchInput.addEventListener("input", applyGalleryFilter);
+    clearSearchBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      applyGalleryFilter();
+      searchInput.focus();
+    });
+    applyGalleryFilter();
+
+    searchRow.appendChild(searchInput);
+    searchRow.appendChild(clearSearchBtn);
+    searchRow.appendChild(hitCountSpan);
+    modal.appendChild(searchRow);
 
     let sortModeIndex = 0;
     const sortModes = [
@@ -14339,6 +17541,21 @@ const devLogs = [
       "",
       "",
       "【次回実装予定】"
+    ]
+  },
+
+ {
+    tag: "CHEMISIM",
+    date: "03_12_2026",
+    title: "いろいろ",
+    details: [
+      "周期表と2D3Dの連携、光るようにした",
+      "Li・K・Zn・Ag 各15分子＝計60分子追加、全323分子",
+      "検索機能追加",
+      "Ti, Ni, Cu, Fe, Au）全50分子追加、全373分子",
+      "",
+      "",
+      "【次回実装予定】：（水晶・ケイ酸塩5分子から着手）"
     ]
   },
 
