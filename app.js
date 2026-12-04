@@ -1,7 +1,6 @@
 
 
-
-    /* parioetlaforet@Gmail.com  M.morimoto   03_02_2026  */
+    /* parioetlaforet@Gmail.com  M.morimoto   04_12_2026  */
 // ======================================================================
 // 【第1章：基盤環境・幾何座標・システム設定 (Environment & Layout)】
 // 2D作業キャンバス寸法、グリッド吸着ピッチ、3Dビューア基本定数
@@ -11959,8 +11958,4077 @@ id: "C17H21NO4_COCAINE",
         { from: 1, to: 7, order: 1 }
       ]
     }
-  }
+  },
 
+{
+    id: "SiO2",
+    formula: "SiO2",
+    name: "水晶 / クォーツ (Quartz)",
+    geometry: "直線構造 (O=Si=O)",
+    signature: "O(Si-2)|O(Si-2)|Si(O-2,O-2)",
+    desc: "二酸化ケイ素からなる最も代表的な宝石鉱物だ。ケイ素原子の両側に酸素が二重結合する基本骨格を持ち、水晶や石英の出発点となる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.60, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.60, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "Si3O6",
+    formula: "Si3O6",
+    name: "アメジスト骨格 / 環状石英 (Cyclotrisiloxane Quartz)",
+    geometry: "平面6員環構造 (Si-O 環状骨格)",
+    signature: "O(Si-1,Si-1)|O(Si-1,Si-1)|O(Si-1,Si-1)|O(Si-2)|O(Si-2)|O(Si-2)|Si(O-1,O-1,O-2)|Si(O-1,O-1,O-2)|Si(O-1,O-1,O-2)",
+    desc: "ケイ素と酸素が交互に連なる6員環に、3つの末端酸素が二重結合した環状シリカ骨格だ。水晶の結晶ネットワークを3Dビューアで観察できる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 1.60, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.80, y: 1.39, z: 0.0 },
+        { type: "Si", x: -0.80, y: 1.39, z: 0.0 },
+        { type: "O", x: -1.60, y: 0.0, z: 0.0 },
+        { type: "Si", x: -0.80, y: -1.39, z: 0.0 },
+        { type: "O", x: 0.80, y: -1.39, z: 0.0 },
+        { type: "O", x: 3.15, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.58, y: 2.73, z: 0.0 },
+        { type: "O", x: -1.58, y: -2.73, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 2 },
+        { from: 2, to: 7, order: 2 },
+        { from: 4, to: 8, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "Si2C2",
+    formula: "Si2C2",
+    name: "モアッサナイト骨格 (Moissanite Unit)",
+    geometry: "平面4員環構造 (Si=C 環状骨格)",
+    signature: "C(Si-2,Si-2)|C(Si-2,Si-2)|Si(C-2,C-2)|Si(C-2,C-2)",
+    desc: "ダイヤモンドに匹敵する屈折率と輝きを持つ炭化ケイ素（SiC）の環状結晶ユニットだ。4価のケイ素と炭素が二重結合で交互に閉じた高対称構造をとる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 1.24, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.24, z: 0.0 },
+        { type: "Si", x: -1.24, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: -1.24, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 2 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 0, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "AlOOH",
+    formula: "AlO(OH)",
+    name: "ズルタナイト / ダイアスポア (Zultanite)",
+    geometry: "折れ線鎖状構造 (O=Al-O-H)",
+    signature: "Al(O-1,O-2)|H(O-1)|O(Al-1,H-1)|O(Al-2)",
+    desc: "光源によってグリーンからピンク系へ劇的に変色する希少宝石ダイアスポアの基本分子だ。3価のアルミニウムにオキソ酸素とヒドロキシ基が結合する。",
+    model3D: {
+      atoms: [
+        { type: "Al", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.65, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.75, y: 0.0, z: 0.0 },
+        { type: "H", x: 2.35, y: 0.78, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Mg2SiO4",
+    formula: "Mg2SiO4",
+    name: "ペリドット / 苦土カンラン石 (Peridot)",
+    geometry: "スピロ四面体構造 (Mg-O2-Si-O2-Mg)",
+    signature: "Mg(O-1,O-1)|Mg(O-1,O-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "地球のマントルや隕石にも含まれる鮮やかな黄緑色の8月の誕生石だ。中央のSiO4四面体を2つのマグネシウム原子が直交する面で架橋している。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.05, y: 1.15, z: 0.0 },
+        { type: "O", x: -1.05, y: -1.15, z: 0.0 },
+        { type: "O", x: 1.05, y: 0.0, z: 1.15 },
+        { type: "O", x: 1.05, y: 0.0, z: -1.15 },
+        { type: "Mg", x: -2.55, y: 0.0, z: 0.0 },
+        { type: "Mg", x: 2.55, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 5, to: 1, order: 1 },
+        { from: 5, to: 2, order: 1 },
+        { from: 6, to: 3, order: 1 },
+        { from: 6, to: 4, order: 1 }
+      ]
+    }
+  },
+{
+    id: "MgAl2O4",
+    formula: "MgAl2O4",
+    name: "レッドスピネル母体 (Spinel)",
+    geometry: "縮合環骨格 (Mg-O2-Al2-O2)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|Mg(O-1,O-1)|O(Al-1,Al-1)|O(Al-1,Al-1)|O(Al-1,Mg-1)|O(Al-1,Mg-1)",
+    desc: "かつてルビーと混同された歴史を持つ代表的な宝石スピネルの基本骨格だ。2つのアルミニウムを酸素が二重架橋し、マグネシウムと環を閉じる。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: -2.40, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.10, y: 1.25, z: 0.0 },
+        { type: "O", x: -1.10, y: -1.25, z: 0.0 },
+        { type: "Al", x: 0.65, y: 1.20, z: 0.0 },
+        { type: "Al", x: 0.65, y: -1.20, z: 0.0 },
+        { type: "O", x: 1.75, y: 0.0, z: 0.95 },
+        { type: "O", x: 1.75, y: 0.0, z: -0.95 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 4, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ZnAl2O4",
+    formula: "ZnAl2O4",
+    name: "ブルースピネル / ガーナイト (Gahnite)",
+    geometry: "縮合環骨格 (Zn-O2-Al2-O2)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|O(Al-1,Al-1)|O(Al-1,Al-1)|O(Al-1,Zn-1)|O(Al-1,Zn-1)|Zn(O-1,O-1)",
+    desc: "スピネルのマグネシウムが亜鉛に置き換わった亜鉛スピネルだ。深い青や緑の結晶として産出し、Mg体と同じ骨格で元素の違いを比較できる。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: -2.42, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.10, y: 1.25, z: 0.0 },
+        { type: "O", x: -1.10, y: -1.25, z: 0.0 },
+        { type: "Al", x: 0.65, y: 1.20, z: 0.0 },
+        { type: "Al", x: 0.65, y: -1.20, z: 0.0 },
+        { type: "O", x: 1.75, y: 0.0, z: 0.95 },
+        { type: "O", x: 1.75, y: 0.0, z: -0.95 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 4, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Al2SiO5",
+    formula: "Al2SiO5",
+    name: "カイヤナイト / 藍晶石 (Kyanite)",
+    geometry: "架橋ケージ構造 (Al-O-Al + SiO4)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|O(Al-1,Al-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "深いサファイアブルーで知られるケイ酸アルミニウム宝石だ。SiO4四面体を2つのアルミニウムが挟み、さらに頂点の酸素で橋渡しされた立体ケージ構造をとる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: -0.35, z: 0.0 },
+        { type: "O", x: -1.05, y: -1.35, z: 0.65 },
+        { type: "O", x: -1.05, y: -1.35, z: -0.65 },
+        { type: "O", x: 1.05, y: -1.35, z: 0.65 },
+        { type: "O", x: 1.05, y: -1.35, z: -0.65 },
+        { type: "Al", x: -1.65, y: 0.35, z: 0.0 },
+        { type: "Al", x: 1.65, y: 0.35, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.45, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 5, to: 1, order: 1 },
+        { from: 5, to: 2, order: 1 },
+        { from: 6, to: 3, order: 1 },
+        { from: 6, to: 4, order: 1 },
+        { from: 5, to: 7, order: 1 },
+        { from: 6, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaTiSiO5",
+    formula: "CaTiSiO5",
+    name: "スフェーン / チタン石 (Sphene)",
+    geometry: "チタニル架橋四面体 (Ca-O2-Si-O2-Ti=O)",
+    signature: "Ca(O-1,O-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Si-1,Ti-1)|O(Si-1,Ti-1)|O(Ti-2)|Si(O-1,O-1,O-1,O-1)|Ti(O-1,O-1,O-2)",
+    desc: "ダイヤモンドを超える強い虹色の分散光（ファイア）を放つ希少宝石だ。SiO4四面体の片側にカルシウム、反対側にチタニル基（Ti=O）が結合する。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.05, y: 1.15, z: 0.0 },
+        { type: "O", x: -1.05, y: -1.15, z: 0.0 },
+        { type: "O", x: 1.05, y: 0.0, z: 1.15 },
+        { type: "O", x: 1.05, y: 0.0, z: -1.15 },
+        { type: "Ca", x: -2.65, y: 0.0, z: 0.0 },
+        { type: "Ti", x: 2.55, y: 0.0, z: 0.0 },
+        { type: "O", x: 4.18, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 5, to: 1, order: 1 },
+        { from: 5, to: 2, order: 1 },
+        { from: 6, to: 3, order: 1 },
+        { from: 6, to: 4, order: 1 },
+        { from: 6, to: 7, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "Al2SiO4F2",
+    formula: "Al2SiO4F2",
+    name: "フッ素トパーズ (Fluorotopaz)",
+    geometry: "フッ素末端スピロ構造 (F-Al-O2-Si-O2-Al-F)",
+    signature: "Al(F-1,O-1,O-1)|Al(F-1,O-1,O-1)|F(Al-1)|F(Al-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "11月の誕生石として親しまれるトパーズのフッ素端成分だ。中央のSiO4四面体を2つのアルミニウムが挟み、両端をフッ素原子がキャップしている。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.05, y: 1.15, z: 0.0 },
+        { type: "O", x: -1.05, y: -1.15, z: 0.0 },
+        { type: "O", x: 1.05, y: 0.0, z: 1.15 },
+        { type: "O", x: 1.05, y: 0.0, z: -1.15 },
+        { type: "Al", x: -2.45, y: 0.0, z: 0.0 },
+        { type: "Al", x: 2.45, y: 0.0, z: 0.0 },
+        { type: "F", x: -4.15, y: 0.0, z: 0.0 },
+        { type: "F", x: 4.15, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 5, to: 1, order: 1 },
+        { from: 5, to: 2, order: 1 },
+        { from: 6, to: 3, order: 1 },
+        { from: 6, to: 4, order: 1 },
+        { from: 5, to: 7, order: 1 },
+        { from: 6, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Al2SiO4OH2",
+    formula: "Al2SiO4(OH)2",
+    name: "インペリアルトパーズ (Imperial Topaz)",
+    geometry: "ヒドロキシ末端スピロ構造 (HO-Al-O2-Si-O2-Al-OH)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|H(O-1)|H(O-1)|O(Al-1,H-1)|O(Al-1,H-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "シェリー酒のような気品ある黄金色を帯びる最高級トパーズのOH端成分だ。フッ素トパーズの両端Fをヒドロキシ基に置換した構造を比較できる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.05, y: 1.15, z: 0.0 },
+        { type: "O", x: -1.05, y: -1.15, z: 0.0 },
+        { type: "O", x: 1.05, y: 0.0, z: 1.15 },
+        { type: "O", x: 1.05, y: 0.0, z: -1.15 },
+        { type: "Al", x: -2.45, y: 0.0, z: 0.0 },
+        { type: "Al", x: 2.45, y: 0.0, z: 0.0 },
+        { type: "O", x: -4.18, y: 0.0, z: 0.0 },
+        { type: "O", x: 4.18, y: 0.0, z: 0.0 },
+        { type: "H", x: -4.78, y: 0.78, z: 0.0 },
+        { type: "H", x: 4.78, y: 0.0, z: 0.78 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 5, to: 1, order: 1 },
+        { from: 5, to: 2, order: 1 },
+        { from: 6, to: 3, order: 1 },
+        { from: 6, to: 4, order: 1 },
+        { from: 5, to: 7, order: 1 },
+        { from: 6, to: 8, order: 1 },
+        { from: 7, to: 9, order: 1 },
+        { from: 8, to: 10, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "CuSiO3",
+    formula: "CuSiO3",
+    name: "クリソコラ / 珪孔雀石 (Chrysocolla)",
+    geometry: "4員環オキソ骨格 (O=Si-O2-Cu)",
+    signature: "Cu(O-1,O-1)|O(Cu-1,Si-1)|O(Cu-1,Si-1)|O(Si-2)|Si(O-1,O-1,O-2)",
+    desc: "ターコイズに似た鮮やかな青緑色を帯びる銅のケイ酸塩宝石だ。銅とケイ素が2つの酸素で4員環を結び、末端にSi=O二重結合を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.70, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.40, y: 1.15, z: 0.0 },
+        { type: "O", x: -0.40, y: -1.15, z: 0.0 },
+        { type: "O", x: 2.28, y: 0.0, z: 0.0 },
+        { type: "Cu", x: -1.85, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 2 },
+        { from: 4, to: 1, order: 1 },
+        { from: 4, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Zn2SiO4",
+    formula: "Zn2SiO4",
+    name: "ウィレマイト / 蛍光珪亜鉛鉱 (Willemite)",
+    geometry: "スピロ四面体構造 (Zn-O2-Si-O2-Zn)",
+    signature: "O(Si-1,Zn-1)|O(Si-1,Zn-1)|O(Si-1,Zn-1)|O(Si-1,Zn-1)|Si(O-1,O-1,O-1,O-1)|Zn(O-1,O-1)|Zn(O-1,O-1)",
+    desc: "紫外線を当てると強烈なネオングリーンに発光する希少な蛍光鉱物だ。ペリドット（Mg2SiO4）のマグネシウムを亜鉛に置き換えたスピロ骨格を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: -1.05, y: 1.15, z: 0.0 },
+        { type: "O", x: -1.05, y: -1.15, z: 0.0 },
+        { type: "O", x: 1.05, y: 0.0, z: 1.15 },
+        { type: "O", x: 1.05, y: 0.0, z: -1.15 },
+        { type: "Zn", x: -2.58, y: 0.0, z: 0.0 },
+        { type: "Zn", x: 2.58, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 5, to: 1, order: 1 },
+        { from: 5, to: 2, order: 1 },
+        { from: 6, to: 3, order: 1 },
+        { from: 6, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaSiO3",
+    formula: "CaSiO3",
+    name: "ウォラストナイト / 珪灰石 (Wollastonite)",
+    geometry: "4員環オキソ骨格 (O=Si-O2-Ca)",
+    signature: "Ca(O-1,O-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Si-2)|Si(O-1,O-1,O-2)",
+    desc: "絹糸のような光沢を持つ白色の繊維状ケイ酸塩鉱物だ。カルシウムとケイ素が酸素架橋で結ばれ、工業用セラミックスの原料としても重要である。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.72, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.38, y: 1.16, z: 0.0 },
+        { type: "O", x: -0.38, y: -1.16, z: 0.0 },
+        { type: "O", x: 2.30, y: 0.0, z: 0.0 },
+        { type: "Ca", x: -2.02, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 2 },
+        { from: 4, to: 1, order: 1 },
+        { from: 4, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "MgSiO3",
+    formula: "MgSiO3",
+    name: "エンスタタイト / 頑火輝石 (Enstatite)",
+    geometry: "4員環オキソ骨格 (O=Si-O2-Mg)",
+    signature: "Mg(O-1,O-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Si-2)|Si(O-1,O-1,O-2)",
+    desc: "深い緑や茶褐色の結晶として産出し、隕石や地球下部マントルの主要構成鉱物でもある輝石族の宝石だ。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.70, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.40, y: 1.15, z: 0.0 },
+        { type: "O", x: -0.40, y: -1.15, z: 0.0 },
+        { type: "O", x: 2.28, y: 0.0, z: 0.0 },
+        { type: "Mg", x: -1.90, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 2 },
+        { from: 4, to: 1, order: 1 },
+        { from: 4, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaTiO3",
+    formula: "CaTiO3",
+    name: "ペロブスカイト / 灰チタン石 (Perovskite)",
+    geometry: "4員環チタニル骨格 (O=Ti-O2-Ca)",
+    signature: "Ca(O-1,O-1)|O(Ca-1,Ti-1)|O(Ca-1,Ti-1)|O(Ti-2)|Ti(O-1,O-1,O-2)",
+    desc: "次世代太陽電池の結晶構造名としても有名なチタン酸カルシウム鉱物だ。ウォラストナイトのケイ素を4価のチタンに置換した構造をとる。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.78, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.42, y: 1.22, z: 0.0 },
+        { type: "O", x: -0.42, y: -1.22, z: 0.0 },
+        { type: "O", x: 2.42, y: 0.0, z: 0.0 },
+        { type: "Ca", x: -2.08, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 2 },
+        { from: 4, to: 1, order: 1 },
+        { from: 4, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "NaAlSi2O6",
+    formula: "NaAlSi2O6",
+    name: "ジェダイト / 本翡翠・硬玉 (Jadeite)",
+    geometry: "架橋6員環骨格 (Na-O-Si2-Al-O5)",
+    signature: "Al(O-1,O-1,O-1)|Na(O-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Na-1,Si-1)|O(Si-1,Si-1)|O(Si-2)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-2)",
+    desc: "東洋を代表する深い緑の宝石、本翡翠（硬玉）の基本分子だ。ケイ素とアルミニウムが酸素を介して立体的に架橋し、末端にナトリウムが結合する。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -1.35, y: 0.95, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.65, z: 0.0 },
+        { type: "Si", x: 1.35, y: 0.95, z: 0.0 },
+        { type: "O", x: 1.35, y: -0.65, z: 0.85 },
+        { type: "Al", x: 0.0, y: -1.45, z: 0.0 },
+        { type: "O", x: -1.35, y: -0.65, z: 0.0 },
+        { type: "O", x: -2.75, y: 1.70, z: 0.0 },
+        { type: "O", x: 2.75, y: 1.65, z: 0.0 },
+        { type: "Na", x: 4.35, y: 0.85, z: 0.0 },
+        { type: "O", x: 1.35, y: -0.65, z: -0.85 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 2 },
+        { from: 2, to: 7, order: 1 },
+        { from: 7, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 4, to: 9, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "LiAlSi2O6",
+    formula: "LiAlSi2O6",
+    name: "クンツァイト / リシア輝石 (Kunzite)",
+    geometry: "架橋6員環骨格 (Li-O-Si2-Al-O5)",
+    signature: "Al(O-1,O-1,O-1)|Li(O-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Li-1,Si-1)|O(Si-1,Si-1)|O(Si-2)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-2)",
+    desc: "優美なライラックピンクを帯びる宝石クンツァイトの基本骨格だ。本翡翠（NaAlSi2O6）のナトリウムがリチウムに置き換わった同型構造を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -1.35, y: 0.95, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.65, z: 0.0 },
+        { type: "Si", x: 1.35, y: 0.95, z: 0.0 },
+        { type: "O", x: 1.35, y: -0.65, z: 0.85 },
+        { type: "Al", x: 0.0, y: -1.45, z: 0.0 },
+        { type: "O", x: -1.35, y: -0.65, z: 0.0 },
+        { type: "O", x: -2.75, y: 1.70, z: 0.0 },
+        { type: "O", x: 2.75, y: 1.65, z: 0.0 },
+        { type: "Li", x: 4.18, y: 0.95, z: 0.0 },
+        { type: "O", x: 1.35, y: -0.65, z: -0.85 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 2 },
+        { from: 2, to: 7, order: 1 },
+        { from: 7, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 4, to: 9, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaMgSi2O6",
+    formula: "CaMgSi2O6",
+    name: "クロムダイオプサイド母体 (Diopside)",
+    geometry: "3連スピロ環骨格 (Ca-O2-Si-O2-Si-O2-Mg)",
+    signature: "Ca(O-1,O-1)|Mg(O-1,O-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Si-1,Si-1)|O(Si-1,Si-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "エメラルドに匹敵する深い緑を放つ宝石ダイオプサイドの母体だ。中央のSi2O2環を挟んでカルシウムとマグネシウムが直交するスピロ環を連ねる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -1.15, y: 0.0, z: 0.0 },
+        { type: "Si", x: 1.15, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.12, z: 0.0 },
+        { type: "O", x: 0.0, y: -1.12, z: 0.0 },
+        { type: "O", x: -2.25, y: 0.0, z: 1.12 },
+        { type: "O", x: -2.25, y: 0.0, z: -1.12 },
+        { type: "Ca", x: -3.85, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.25, y: 0.0, z: 1.12 },
+        { type: "O", x: 2.25, y: 0.0, z: -1.12 },
+        { type: "Mg", x: 3.72, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 6, to: 4, order: 1 },
+        { from: 6, to: 5, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 9, to: 7, order: 1 },
+        { from: 9, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Cu2OH2CO3",
+    formula: "Cu2(OH)2CO3",
+    name: "マラカイト / 孔雀石 (Malachite)",
+    geometry: "対称鎖状炭酸銅構造 (HO-Cu-O-CO-O-Cu-OH)",
+    signature: "C(O-1,O-1,O-2)|Cu(O-1,O-1)|Cu(O-1,O-1)|H(O-1)|H(O-1)|O(C-1,Cu-1)|O(C-1,Cu-1)|O(C-2)|O(Cu-1,H-1)|O(Cu-1,H-1)",
+    desc: "孔雀の羽のような深い緑の縞模様で知られる塩基性炭酸銅の宝石だ。中央の炭酸基の両側を2つの銅原子とヒドロキシ基が対称に挟んでいる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.45, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.72, z: 0.0 },
+        { type: "O", x: -1.18, y: -0.22, z: 0.0 },
+        { type: "O", x: 1.18, y: -0.22, z: 0.0 },
+        { type: "Cu", x: -2.88, y: 0.35, z: 0.0 },
+        { type: "Cu", x: 2.88, y: 0.35, z: 0.0 },
+        { type: "O", x: -4.55, y: -0.25, z: 0.0 },
+        { type: "O", x: 4.55, y: -0.25, z: 0.0 },
+        { type: "H", x: -5.18, y: 0.52, z: 0.0 },
+        { type: "H", x: 5.18, y: 0.52, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 },
+        { from: 4, to: 6, order: 1 },
+        { from: 5, to: 7, order: 1 },
+        { from: 6, to: 8, order: 1 },
+        { from: 7, to: 9, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Cu3CO32OH2",
+    formula: "Cu3(CO3)2(OH)2",
+    name: "アズライト / 藍銅鉱 (Azurite)",
+    geometry: "長鎖状複炭酸銅構造 (HO-Cu-CO3-Cu-CO3-Cu-OH)",
+    signature: "C(O-1,O-1,O-2)|C(O-1,O-1,O-2)|Cu(O-1,O-1)|Cu(O-1,O-1)|Cu(O-1,O-1)|H(O-1)|H(O-1)|O(C-1,Cu-1)|O(C-1,Cu-1)|O(C-1,Cu-1)|O(C-1,Cu-1)|O(C-2)|O(C-2)|O(Cu-1,H-1)|O(Cu-1,H-1)",
+    desc: "マラカイトと対をなす深い群青色の宝石、藍銅鉱だ。中央の銅原子が2つの炭酸基を橋渡しし、両端にさらに銅とヒドロキシ基が連なる15原子構造をとる。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: -0.45, z: 0.0 },
+        { type: "O", x: -1.68, y: -0.15, z: 0.0 },
+        { type: "O", x: 1.68, y: -0.15, z: 0.0 },
+        { type: "C", x: -2.75, y: 0.65, z: 0.0 },
+        { type: "C", x: 2.75, y: 0.65, z: 0.0 },
+        { type: "O", x: -2.65, y: 1.92, z: 0.0 },
+        { type: "O", x: 2.65, y: 1.92, z: 0.0 },
+        { type: "O", x: -3.95, y: 0.0, z: 0.0 },
+        { type: "O", x: 3.95, y: 0.0, z: 0.0 },
+        { type: "Cu", x: -5.58, y: 0.62, z: 0.0 },
+        { type: "Cu", x: 5.58, y: 0.62, z: 0.0 },
+        { type: "O", x: -7.22, y: 0.0, z: 0.0 },
+        { type: "O", x: 7.22, y: 0.0, z: 0.0 },
+        { type: "H", x: -7.85, y: 0.78, z: 0.0 },
+        { type: "H", x: 7.85, y: 0.78, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 2 },
+        { from: 4, to: 6, order: 2 },
+        { from: 3, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 7, to: 9, order: 1 },
+        { from: 8, to: 10, order: 1 },
+        { from: 9, to: 11, order: 1 },
+        { from: 10, to: 12, order: 1 },
+        { from: 11, to: 13, order: 1 },
+        { from: 12, to: 14, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaB2Si2O8",
+    formula: "CaB2Si2O8",
+    name: "ダンビュライト / ダンブリ石 (Danburite)",
+    geometry: "ホウケイ酸塩ケージ構造 (Ca + B2O + Si2O)",
+    signature: "B(O-1,O-1,O-1)|B(O-1,O-1,O-1)|Ca(O-1,O-1)|O(B-1,B-1)|O(B-1,Si-1)|O(B-1,Si-1)|O(B-1,Si-1)|O(B-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Si-1,Si-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "ダイヤモンドに似た高い透明度と輝きを持つ希少宝石だ。Si-O-Si骨格の上下をホウ素架橋（B-O-B）とカルシウムが立体的に閉じ込めた美しいケージ構造をとる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -1.45, y: 0.0, z: 0.0 },
+        { type: "Si", x: 1.45, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 0.45, z: 0.0 },
+        { type: "O", x: -1.95, y: 1.15, z: 0.95 },
+        { type: "O", x: -1.95, y: 1.15, z: -0.95 },
+        { type: "O", x: 1.95, y: 1.15, z: 0.95 },
+        { type: "O", x: 1.95, y: 1.15, z: -0.95 },
+        { type: "B", x: -1.35, y: 2.25, z: 0.0 },
+        { type: "B", x: 1.35, y: 2.25, z: 0.0 },
+        { type: "O", x: 0.0, y: 2.85, z: 0.0 },
+        { type: "O", x: -1.45, y: -1.55, z: 0.0 },
+        { type: "O", x: 1.45, y: -1.55, z: 0.0 },
+        { type: "Ca", x: 0.0, y: -2.75, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 7, to: 3, order: 1 },
+        { from: 7, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 8, to: 5, order: 1 },
+        { from: 8, to: 6, order: 1 },
+        { from: 7, to: 9, order: 1 },
+        { from: 8, to: 9, order: 1 },
+        { from: 0, to: 10, order: 1 },
+        { from: 1, to: 11, order: 1 },
+        { from: 12, to: 10, order: 1 },
+        { from: 12, to: 11, order: 1 }
+      ]
+    }
+  },
+{
+    id: "KAlSi3O8",
+    formula: "KAlSi3O8",
+    name: "ムーンストーン / 正長石 (Moonstone)",
+    geometry: "架橋8員環長石骨格 (K-O-Si3Al-O7)",
+    signature: "Al(O-1,O-1,O-1)|K(O-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(K-1,Si-1)|O(Si-1,Si-1)|O(Si-1,Si-1)|O(Si-2)|O(Si-2)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-2)|Si(O-1,O-1,O-2)",
+    desc: "月光のような青いシラー効果で知られる6月の誕生石ムーンストーン（正長石）の基本骨格だ。3つのケイ素とアルミニウムが酸素架橋で立体環を組み、末端にカリウムが結合する。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -1.80, y: 1.45, z: 0.0 },
+        { type: "O", x: 0.0, y: 2.10, z: 0.0 },
+        { type: "Si", x: 1.80, y: 1.45, z: 0.0 },
+        { type: "O", x: 2.35, y: 0.0, z: 0.0 },
+        { type: "Si", x: 1.80, y: -1.45, z: 0.0 },
+        { type: "O", x: 0.0, y: -2.05, z: 0.85 },
+        { type: "Al", x: -1.80, y: -1.45, z: 0.0 },
+        { type: "O", x: -2.35, y: 0.0, z: 0.0 },
+        { type: "O", x: -3.15, y: 2.30, z: 0.0 },
+        { type: "O", x: 3.15, y: 2.30, z: 0.0 },
+        { type: "O", x: 0.0, y: -2.05, z: -0.85 },
+        { type: "O", x: 3.15, y: -2.25, z: 0.0 },
+        { type: "K", x: 4.95, y: -1.35, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 0, order: 1 },
+        { from: 0, to: 8, order: 2 },
+        { from: 2, to: 9, order: 2 },
+        { from: 4, to: 10, order: 1 },
+        { from: 6, to: 10, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 11, to: 12, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NaAlSi3O8",
+    formula: "NaAlSi3O8",
+    name: "ブルームーンストーン母体 / 曹長石 (Albite)",
+    geometry: "架橋8員環長石骨格 (Na-O-Si3Al-O7)",
+    signature: "Al(O-1,O-1,O-1)|Na(O-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Na-1,Si-1)|O(Si-1,Si-1)|O(Si-1,Si-1)|O(Si-2)|O(Si-2)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-2)|Si(O-1,O-1,O-2)",
+    desc: "正長石と交互に層を重ねることで神秘的な青い閃光を生み出す曹長石の基本分子だ。ムーンストーン（KAlSi3O8）のカリウムをナトリウムに置換した同型構造をとる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -1.80, y: 1.45, z: 0.0 },
+        { type: "O", x: 0.0, y: 2.10, z: 0.0 },
+        { type: "Si", x: 1.80, y: 1.45, z: 0.0 },
+        { type: "O", x: 2.35, y: 0.0, z: 0.0 },
+        { type: "Si", x: 1.80, y: -1.45, z: 0.0 },
+        { type: "O", x: 0.0, y: -2.05, z: 0.85 },
+        { type: "Al", x: -1.80, y: -1.45, z: 0.0 },
+        { type: "O", x: -2.35, y: 0.0, z: 0.0 },
+        { type: "O", x: -3.15, y: 2.30, z: 0.0 },
+        { type: "O", x: 3.15, y: 2.30, z: 0.0 },
+        { type: "O", x: 0.0, y: -2.05, z: -0.85 },
+        { type: "O", x: 3.15, y: -2.25, z: 0.0 },
+        { type: "Na", x: 4.75, y: -1.42, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 0, order: 1 },
+        { from: 0, to: 8, order: 2 },
+        { from: 2, to: 9, order: 2 },
+        { from: 4, to: 10, order: 1 },
+        { from: 6, to: 10, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 11, to: 12, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaAl2Si2O8",
+    formula: "CaAl2Si2O8",
+    name: "ラブラドライト母体 / 灰長石 (Anorthite)",
+    geometry: "アルミノケイ酸塩ケージ構造 (Ca + Al2O + Si2O)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|Ca(O-1,O-1)|O(Al-1,Al-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Si-1,Si-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "蝶の羽のような虹色のラブラドレッセンスを放つラブラドライトの端成分（灰長石）だ。月の高地を構成する主要鉱物でもあり、ダンビュライトと同型の立体ケージを組む。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -1.48, y: 0.0, z: 0.0 },
+        { type: "Si", x: 1.48, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 0.48, z: 0.0 },
+        { type: "O", x: -2.00, y: 1.18, z: 0.98 },
+        { type: "O", x: -2.00, y: 1.18, z: -0.98 },
+        { type: "O", x: 2.00, y: 1.18, z: 0.98 },
+        { type: "O", x: 2.00, y: 1.18, z: -0.98 },
+        { type: "Al", x: -1.42, y: 2.38, z: 0.0 },
+        { type: "Al", x: 1.42, y: 2.38, z: 0.0 },
+        { type: "O", x: 0.0, y: 3.05, z: 0.0 },
+        { type: "O", x: -1.48, y: -1.58, z: 0.0 },
+        { type: "O", x: 1.48, y: -1.58, z: 0.0 },
+        { type: "Ca", x: 0.0, y: -2.82, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 7, to: 3, order: 1 },
+        { from: 7, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 8, to: 5, order: 1 },
+        { from: 8, to: 6, order: 1 },
+        { from: 7, to: 9, order: 1 },
+        { from: 8, to: 9, order: 1 },
+        { from: 0, to: 10, order: 1 },
+        { from: 1, to: 11, order: 1 },
+        { from: 12, to: 10, order: 1 },
+        { from: 12, to: 11, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Mg3Al2Si3O12",
+    formula: "Mg3Al2(SiO4)3",
+    name: "パイロープ・ガーネット (Pyrope Garnet)",
+    geometry: "3回対称ランタン結晶ケージ (20原子 / D3h型)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|Mg(O-1,O-1)|Mg(O-1,O-1)|Mg(O-1,O-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "燃えるような深紅を宿す1月の誕生石、パイロープ・ガーネットだ。3つのSiO4四面体を上下のアルミニウムと外周のマグネシウムが束ねる20原子の壮麗な対称ケージ骨格を持つ。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 2.80, y: 0.0, z: 0.0 },
+        { type: "Si", x: -1.40, y: 2.42, z: 0.0 },
+        { type: "Si", x: -1.40, y: -2.42, z: 0.0 },
+        { type: "O", x: 1.55, y: 0.0, z: 1.15 },
+        { type: "O", x: -0.78, y: 1.34, z: 1.15 },
+        { type: "O", x: -0.78, y: -1.34, z: 1.15 },
+        { type: "O", x: 1.55, y: 0.0, z: -1.15 },
+        { type: "O", x: -0.78, y: 1.34, z: -1.15 },
+        { type: "O", x: -0.78, y: -1.34, z: -1.15 },
+        { type: "O", x: 3.15, y: -1.50, z: 0.0 },
+        { type: "O", x: 3.15, y: 1.50, z: 0.0 },
+        { type: "O", x: -0.28, y: 3.48, z: 0.0 },
+        { type: "O", x: -2.88, y: 1.98, z: 0.0 },
+        { type: "O", x: -2.88, y: -1.98, z: 0.0 },
+        { type: "O", x: -0.28, y: -3.48, z: 0.0 },
+        { type: "Al", x: 0.0, y: 0.0, z: 2.20 },
+        { type: "Al", x: 0.0, y: 0.0, z: -2.20 },
+        { type: "Mg", x: 1.85, y: 3.20, z: 0.0 },
+        { type: "Mg", x: -3.70, y: 0.0, z: 0.0 },
+        { type: "Mg", x: 1.85, y: -3.20, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 15, to: 3, order: 1 },
+        { from: 15, to: 4, order: 1 },
+        { from: 15, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 16, to: 6, order: 1 },
+        { from: 16, to: 7, order: 1 },
+        { from: 16, to: 8, order: 1 },
+        { from: 0, to: 9, order: 1 },
+        { from: 0, to: 10, order: 1 },
+        { from: 1, to: 11, order: 1 },
+        { from: 1, to: 12, order: 1 },
+        { from: 2, to: 13, order: 1 },
+        { from: 2, to: 14, order: 1 },
+        { from: 17, to: 10, order: 1 },
+        { from: 17, to: 11, order: 1 },
+        { from: 18, to: 12, order: 1 },
+        { from: 18, to: 13, order: 1 },
+        { from: 19, to: 14, order: 1 },
+        { from: 19, to: 9, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ca3Al2Si3O12",
+    formula: "Ca3Al2(SiO4)3",
+    name: "ツァボライト・ガーネット母体 (Grossular Garnet)",
+    geometry: "3回対称ランタン結晶ケージ (20原子 / D3h型)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|Ca(O-1,O-1)|Ca(O-1,O-1)|Ca(O-1,O-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Al-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "鮮やかなエメラルドグリーンを放つ希少宝石ツァボライトの母体（灰礬柘榴石）だ。400分子目のフィナーレを飾る、20原子の完全対称ガーネット結晶モデルである。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 2.85, y: 0.0, z: 0.0 },
+        { type: "Si", x: -1.43, y: 2.47, z: 0.0 },
+        { type: "Si", x: -1.43, y: -2.47, z: 0.0 },
+        { type: "O", x: 1.58, y: 0.0, z: 1.15 },
+        { type: "O", x: -0.79, y: 1.37, z: 1.15 },
+        { type: "O", x: -0.79, y: -1.37, z: 1.15 },
+        { type: "O", x: 1.58, y: 0.0, z: -1.15 },
+        { type: "O", x: -0.79, y: 1.37, z: -1.15 },
+        { type: "O", x: -0.79, y: -1.37, z: -1.15 },
+        { type: "O", x: 3.22, y: -1.52, z: 0.0 },
+        { type: "O", x: 3.22, y: 1.52, z: 0.0 },
+        { type: "O", x: -0.29, y: 3.55, z: 0.0 },
+        { type: "O", x: -2.93, y: 2.02, z: 0.0 },
+        { type: "O", x: -2.93, y: -2.02, z: 0.0 },
+        { type: "O", x: -0.29, y: -3.55, z: 0.0 },
+        { type: "Al", x: 0.0, y: 0.0, z: 2.22 },
+        { type: "Al", x: 0.0, y: 0.0, z: -2.22 },
+        { type: "Ca", x: 1.95, y: 3.38, z: 0.0 },
+        { type: "Ca", x: -3.90, y: 0.0, z: 0.0 },
+        { type: "Ca", x: 1.95, y: -3.38, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 15, to: 3, order: 1 },
+        { from: 15, to: 4, order: 1 },
+        { from: 15, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 16, to: 6, order: 1 },
+        { from: 16, to: 7, order: 1 },
+        { from: 16, to: 8, order: 1 },
+        { from: 0, to: 9, order: 1 },
+        { from: 0, to: 10, order: 1 },
+        { from: 1, to: 11, order: 1 },
+        { from: 1, to: 12, order: 1 },
+        { from: 2, to: 13, order: 1 },
+        { from: 2, to: 14, order: 1 },
+        { from: 17, to: 10, order: 1 },
+        { from: 17, to: 11, order: 1 },
+        { from: 18, to: 12, order: 1 },
+        { from: 18, to: 13, order: 1 },
+        { from: 19, to: 14, order: 1 },
+        { from: 19, to: 9, order: 1 }
+      ]
+    }
+  },
+
+  {
+    id: "C2H5SH",
+    formula: "C2H5SH",
+    name: "エタンチオール (Ethanethiol)",
+    geometry: "鎖状チオール構造 (sp3 / 屈曲型)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,S-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(S-1)|S(C-1,H-1)",
+    desc: "エタノールの酸素を硫黄に同価置換したチオールだ。極めて強い臭気を持つため、都市ガスのガス漏れ検知用付臭剤として広く利用されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.45, y: -0.35, z: 0.0 },
+        { type: "C", x: 0.0, y: 0.15, z: 0.0 },
+        { type: "S", x: 1.38, y: -0.95, z: 0.0 },
+        { type: "H", x: -2.12, y: 0.51, z: 0.0 },
+        { type: "H", x: -1.65, y: -0.96, z: 0.89 },
+        { type: "H", x: -1.65, y: -0.96, z: -0.89 },
+        { type: "H", x: 0.18, y: 0.78, z: 0.88 },
+        { type: "H", x: 0.18, y: 0.78, z: -0.88 },
+        { type: "H", x: 2.42, y: -0.12, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH4N2S",
+    formula: "CH4N2S",
+    name: "チオ尿素 (Thiourea)",
+    geometry: "平面三角形骨格 (C2v対称)",
+    signature: "C(N-1,N-1,S-2)|H(N-1)|H(N-1)|H(N-1)|H(N-1)|N(C-1,H-1,H-1)|N(C-1,H-1,H-1)|S(C-2)",
+    desc: "尿素のカルボニル酸素を硫黄に同価置換した化合物だ。金属イオンと強く錯体を作る性質があり、写真の定着処理や金属メッキ、銀の変色除去などに使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.15, z: 0.0 },
+        { type: "S", x: 0.0, y: 1.82, z: 0.0 },
+        { type: "N", x: -1.18, y: -0.58, z: 0.0 },
+        { type: "N", x: 1.18, y: -0.58, z: 0.0 },
+        { type: "H", x: -2.05, y: -0.05, z: 0.0 },
+        { type: "H", x: -1.18, y: -1.59, z: 0.0 },
+        { type: "H", x: 2.05, y: -0.05, z: 0.0 },
+        { type: "H", x: 1.18, y: -1.59, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C3H6S",
+    formula: "C3H6S",
+    name: "チオアセトン (Thioacetone)",
+    geometry: "平面チオカルボニル骨格 (C2v対称)",
+    signature: "C(C-1,C-1,S-2)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|S(C-2)",
+    desc: "アセトンの酸素を硫黄に同価置換したチオケトンだ。わずかな量でも数百メートル先まで届く強烈な悪臭を放つことで知られ、化学史上屈指の臭気物質として有名である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.12, z: 0.0 },
+        { type: "S", x: 0.0, y: 1.76, z: 0.0 },
+        { type: "C", x: -1.32, y: -0.65, z: 0.0 },
+        { type: "C", x: 1.32, y: -0.65, z: 0.0 },
+        { type: "H", x: -2.14, y: 0.06, z: 0.0 },
+        { type: "H", x: -1.38, y: -1.28, z: 0.89 },
+        { type: "H", x: -1.38, y: -1.28, z: -0.89 },
+        { type: "H", x: 2.14, y: 0.06, z: 0.0 },
+        { type: "H", x: 1.38, y: -1.28, z: 0.89 },
+        { type: "H", x: 1.38, y: -1.28, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 3, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H4S",
+    formula: "C2H4S",
+    name: "チイラン / エチレンスルフィド (Thiirane)",
+    geometry: "含硫黄3員環構造 (C2v対称)",
+    signature: "C(C-1,H-1,H-1,S-1)|C(C-1,H-1,H-1,S-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|S(C-1,C-1)",
+    desc: "エチレンオキシドの酸素を硫黄に同価置換した最小の含硫黄複素環化合物だ。3員環の強い環ひずみを持つため反応性が高く、高分子合成や有機合成の中間体として使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.75, y: -0.52, z: 0.0 },
+        { type: "C", x: 0.75, y: -0.52, z: 0.0 },
+        { type: "S", x: 0.0, y: 1.08, z: 0.0 },
+        { type: "H", x: -1.28, y: -0.95, z: 0.86 },
+        { type: "H", x: -1.28, y: -0.95, z: -0.86 },
+        { type: "H", x: 1.28, y: -0.95, z: 0.86 },
+        { type: "H", x: 1.28, y: -0.95, z: -0.86 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH2S",
+    formula: "CH2S",
+    name: "チオホルムアルデヒド (Thioformaldehyde)",
+    geometry: "平面三角形構造 (C2v対称)",
+    signature: "C(H-1,H-1,S-2)|H(C-1)|H(C-1)|S(C-2)",
+    desc: "ホルムアルデヒドの酸素を硫黄に同価置換した最小のチオアルデヒドだ。地上では不安定で重合しやすいが、宇宙空間の分子雲では星間分子として安定に観測されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: -0.45, z: 0.0 },
+        { type: "S", x: 0.0, y: 1.18, z: 0.0 },
+        { type: "H", x: -0.94, y: -1.02, z: 0.0 },
+        { type: "H", x: 0.94, y: -1.02, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3COSH",
+    formula: "CH3COSH",
+    name: "チオ酢酸 (Thioacetic Acid)",
+    geometry: "平面カルボニル-チオール構造",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,O-2,S-1)|H(C-1)|H(C-1)|H(C-1)|H(S-1)|O(C-2)|S(C-1,H-1)",
+    desc: "酢酸のヒドロキシ基の酸素を硫黄に同価置換したチオカルボン酸だ。有機合成でチオール基を導入する際のアセチル化試薬として重要な役割を果たす。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.48, y: -0.15, z: 0.0 },
+        { type: "C", x: 0.0, y: 0.12, z: 0.0 },
+        { type: "O", x: 0.55, y: 1.22, z: 0.0 },
+        { type: "S", x: 1.02, y: -1.32, z: 0.0 },
+        { type: "H", x: -2.02, y: 0.8, z: 0.0 },
+        { type: "H", x: -1.78, y: -0.72, z: 0.88 },
+        { type: "H", x: -1.78, y: -0.72, z: -0.88 },
+        { type: "H", x: 2.24, y: -0.78, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 1, to: 3, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C3H8S",
+    formula: "C3H8S",
+    name: "1-プロパンチオール (1-Propanethiol)",
+    geometry: "直鎖アルカンチオール構造",
+    signature: "C(C-1,C-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,S-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(S-1)|S(C-1,H-1)",
+    desc: "1-プロパノールの酸素を硫黄に同価置換したチオールだ。生の玉ねぎを切ったときに生じる特有のツンとした臭気成分のひとつとして知られている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.18, y: 0.25, z: 0.0 },
+        { type: "C", x: -0.78, y: -0.35, z: 0.0 },
+        { type: "C", x: 0.28, y: 0.72, z: 0.0 },
+        { type: "S", x: 1.92, y: -0.05, z: 0.0 },
+        { type: "H", x: -2.92, y: -0.55, z: 0.0 },
+        { type: "H", x: -2.35, y: 0.87, z: 0.89 },
+        { type: "H", x: -2.35, y: 0.87, z: -0.89 },
+        { type: "H", x: -0.64, y: -0.98, z: 0.88 },
+        { type: "H", x: -0.64, y: -0.98, z: -0.88 },
+        { type: "H", x: 0.18, y: 1.35, z: 0.88 },
+        { type: "H", x: 0.18, y: 1.35, z: -0.88 },
+        { type: "H", x: 2.75, y: 1.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 2, to: 10, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H6S2",
+    formula: "C2H6S2",
+    name: "ジメチルジスルフィド (Dimethyl Disulfide)",
+    geometry: "ねじれジスルフィド結合構造 (C2対称)",
+    signature: "C(H-1,H-1,H-1,S-1)|C(H-1,H-1,H-1,S-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|S(C-1,S-1)|S(C-1,S-1)",
+    desc: "メタンチオール2分子が酸化されてS-S結合で繋がったジスルフィドだ。ニンニクや玉ねぎなどの香り成分であり、石油精製の硫化剤としても利用される。",
+    model3D: {
+      atoms: [
+        { type: "S", x: -1.02, y: 0.0, z: 0.0 },
+        { type: "S", x: 1.02, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.48, y: 1.48, z: 0.85 },
+        { type: "C", x: 1.48, y: -1.48, z: 0.85 },
+        { type: "H", x: -2.56, y: 1.56, z: 0.85 },
+        { type: "H", x: -1.1, y: 1.42, z: 1.87 },
+        { type: "H", x: -1.08, y: 2.36, z: 0.35 },
+        { type: "H", x: 2.56, y: -1.56, z: 0.85 },
+        { type: "H", x: 1.1, y: -1.42, z: 1.87 },
+        { type: "H", x: 1.08, y: -2.36, z: 0.35 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 3, to: 8, order: 1 },
+        { from: 3, to: 9, order: 1 }
+      ]
+    }
+  },
+{
+    id: "SiS2",
+    formula: "SiS2",
+    name: "二硫化ケイ素 (Silicon Disulfide)",
+    geometry: "直線構造 (D∞h対称)",
+    signature: "S(Si-2)|S(Si-2)|Si(S-2,S-2)",
+    desc: "二酸化ケイ素（水晶）の酸素を硫黄に同価置換した無機化合物だ。固体では四面体共有結合鎖を形成し、全固体電池の硫化物系固体電解質の原料としても注目されている。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "S", x: -1.95, y: 0.0, z: 0.0 },
+        { type: "S", x: 1.95, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "B2S3",
+    formula: "B2S3",
+    name: "三硫化二ホウ素 (Boron Sulfide)",
+    geometry: "折れ線型ホウ素硫化物骨格 (C2v対称)",
+    signature: "B(S-1,S-2)|B(S-1,S-2)|S(B-1,B-1)|S(B-2)|S(B-2)",
+    desc: "ホウ素と硫黄からなる代表的な硫化物だ。水と激しく反応して硫化水素を発生する一方、リチウムイオン伝導性ガラスや固体電解質の材料として研究されている。",
+    model3D: {
+      atoms: [
+        { type: "S", x: -2.55, y: 0.72, z: 0.0 },
+        { type: "B", x: -1.12, y: -0.15, z: 0.0 },
+        { type: "S", x: 0.0, y: 0.85, z: 0.0 },
+        { type: "B", x: 1.12, y: -0.15, z: 0.0 },
+        { type: "S", x: 2.55, y: 0.72, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "S2",
+    formula: "S2",
+    name: "二原子硫黄 (Disulfur)",
+    geometry: "直線構造 (二原子分子)",
+    signature: "S(S-2)|S(S-2)",
+    desc: "酸素分子（O2）の酸素を硫黄に同価置換した二原子分子だ。常温では環状のS8が安定だが、高温の硫黄蒸気や木星の衛星イオの大気中ではこのS2分子が実在する。",
+    model3D: {
+      atoms: [
+        { type: "S", x: -0.95, y: 0.0, z: 0.0 },
+        { type: "S", x: 0.95, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "AgSCN",
+    formula: "AgSCN",
+    name: "チオシアン酸銀 (Silver Thiocyanate)",
+    geometry: "屈曲チオシアナト鎖状構造",
+    signature: "Ag(S-1)|C(N-3,S-1)|N(C-3)|S(Ag-1,C-1)",
+    desc: "シアン酸銀（AgOCN）の酸素を硫黄に同価置換した難溶性の白色塩だ。銀イオンとチオシアン酸イオンの滴定（フォルハルト法）で重要な役割を果たす。",
+    model3D: {
+      atoms: [
+        { type: "Ag", x: -2.45, y: -0.65, z: 0.0 },
+        { type: "S", x: -0.95, y: 0.55, z: 0.0 },
+        { type: "C", x: 0.75, y: 0.15, z: 0.0 },
+        { type: "N", x: 1.92, y: -0.12, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "KSCN",
+    formula: "KSCN",
+    name: "チオシアン酸カリウム (Potassium Thiocyanate)",
+    geometry: "屈曲チオシアナト塩構造",
+    signature: "C(N-3,S-1)|K(S-1)|N(C-3)|S(C-1,K-1)",
+    desc: "鉄(III)イオンと反応して鮮やかな血赤色の錯体を作ることで有名な定番試薬だ。水に溶ける際に周囲の熱を奪う吸熱反応が強く、冷却パックの実験でも知られる。",
+    model3D: {
+      atoms: [
+        { type: "K", x: -2.55, y: -0.65, z: 0.0 },
+        { type: "S", x: -0.95, y: 0.55, z: 0.0 },
+        { type: "C", x: 0.75, y: 0.15, z: 0.0 },
+        { type: "N", x: 1.92, y: -0.12, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "Na2CS3",
+    formula: "Na2CS3",
+    name: "トリチオ炭酸ナトリウム (Sodium Trithiocarbonate)",
+    geometry: "平面三角形チオ炭酸塩構造 (C2v対称)",
+    signature: "C(S-1,S-1,S-2)|Na(S-1)|Na(S-1)|S(C-1,Na-1)|S(C-1,Na-1)|S(C-2)",
+    desc: "炭酸ナトリウム（Na2CO3）の3つの酸素すべてを硫黄に同価置換した塩だ。排水中の重金属イオンを不溶性の硫化物として沈殿除去する重金属捕集剤などに使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.15, z: 0.0 },
+        { type: "S", x: 0.0, y: 1.82, z: 0.0 },
+        { type: "S", x: -1.45, y: -0.72, z: 0.0 },
+        { type: "S", x: 1.45, y: -0.72, z: 0.0 },
+        { type: "Na", x: -2.85, y: 0.35, z: 0.0 },
+        { type: "Na", x: 2.85, y: 0.35, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "KHS",
+    formula: "KHS",
+    name: "硫化水素カリウム (Potassium Hydrosulfide)",
+    geometry: "折れ線構造",
+    signature: "H(S-1)|K(S-1)|S(H-1,K-1)",
+    desc: "水酸化カリウム（KOH）の酸素を硫黄に同価置換した硫化水素塩だ。有機合成でチオール類を合成する際の硫黄導入試薬として利用される。",
+    model3D: {
+      atoms: [
+        { type: "K", x: -1.65, y: -0.25, z: 0.0 },
+        { type: "S", x: 0.25, y: 0.45, z: 0.0 },
+        { type: "H", x: 1.38, y: -0.35, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "MgAl2S4",
+    formula: "MgAl2S4",
+    name: "マグネシウムチオスピネル (Magnesium Thiospinel)",
+    geometry: "チオスピネル型縮合二環骨格 (C2v対称)",
+    signature: "Al(S-1,S-1,S-1)|Al(S-1,S-1,S-1)|Mg(S-1,S-1)|S(Al-1,Al-1)|S(Al-1,Al-1)|S(Al-1,Mg-1)|S(Al-1,Mg-1)",
+    desc: "レッドスピネル（MgAl2O4）の酸素をすべて硫黄に同価置換したチオスピネルだ。層状およびスピネル型の結晶構造をとり、マグネシウムイオン電池の固体電解質候補として研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 2.15, z: 0.0 },
+        { type: "Al", x: -1.45, y: -0.55, z: 0.0 },
+        { type: "Al", x: 1.45, y: -0.55, z: 0.0 },
+        { type: "S", x: -1.55, y: 1.35, z: 0.0 },
+        { type: "S", x: 1.55, y: 1.35, z: 0.0 },
+        { type: "S", x: 0.0, y: -1.25, z: 1.25 },
+        { type: "S", x: 0.0, y: -1.25, z: -1.25 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ZnAl2S4",
+    formula: "ZnAl2S4",
+    name: "亜鉛チオスピネル (Zinc Thiospinel)",
+    geometry: "チオスピネル型縮合二環骨格 (C2v対称)",
+    signature: "Al(S-1,S-1,S-1)|Al(S-1,S-1,S-1)|S(Al-1,Al-1)|S(Al-1,Al-1)|S(Al-1,Zn-1)|S(Al-1,Zn-1)|Zn(S-1,S-1)",
+    desc: "ブルースピネル（ZnAl2O4）の酸素を硫黄に同価置換した半導体・蛍光体材料だ。広いバンドギャップを持ち、青色〜紫外領域の発光材料や光電子デバイスへの応用が研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 2.15, z: 0.0 },
+        { type: "Al", x: -1.45, y: -0.55, z: 0.0 },
+        { type: "Al", x: 1.45, y: -0.55, z: 0.0 },
+        { type: "S", x: -1.55, y: 1.35, z: 0.0 },
+        { type: "S", x: 1.55, y: 1.35, z: 0.0 },
+        { type: "S", x: 0.0, y: -1.25, z: 1.25 },
+        { type: "S", x: 0.0, y: -1.25, z: -1.25 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "MgFe2S4",
+    formula: "MgFe2S4",
+    name: "鉄マグネシウムチオスピネル (Magnesium Iron Thiospinel)",
+    geometry: "チオスピネル型縮合二環骨格 (C2v対称)",
+    signature: "Fe(S-1,S-1,S-1)|Fe(S-1,S-1,S-1)|Mg(S-1,S-1)|S(Fe-1,Fe-1)|S(Fe-1,Fe-1)|S(Fe-1,Mg-1)|S(Fe-1,Mg-1)",
+    desc: "スピネル骨格のAlをFe、OをSへ同価置換した鉄硫化物チオスピネルだ。Fe2MgS2のような低硫黄組成に硫黄を補って化学量論的に安定化した磁性半導体骨格である。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 2.15, z: 0.0 },
+        { type: "Fe", x: -1.45, y: -0.55, z: 0.0 },
+        { type: "Fe", x: 1.45, y: -0.55, z: 0.0 },
+        { type: "S", x: -1.55, y: 1.35, z: 0.0 },
+        { type: "S", x: 1.55, y: 1.35, z: 0.0 },
+        { type: "S", x: 0.0, y: -1.25, z: 1.25 },
+        { type: "S", x: 0.0, y: -1.25, z: -1.25 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ZnFe2S4",
+    formula: "ZnFe2S4",
+    name: "亜鉛鉄チオスピネル (Zinc Iron Thiospinel)",
+    geometry: "チオスピネル型縮合二環骨格 (C2v対称)",
+    signature: "Fe(S-1,S-1,S-1)|Fe(S-1,S-1,S-1)|S(Fe-1,Fe-1)|S(Fe-1,Fe-1)|S(Fe-1,Zn-1)|S(Fe-1,Zn-1)|Zn(S-1,S-1)",
+    desc: "亜鉛と鉄(III)からなるチオスピネル型硫化物だ。可視光応答性の光触媒や磁性ナノ材料、リチウムイオン電池の負極材料として幅広く研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 2.15, z: 0.0 },
+        { type: "Fe", x: -1.45, y: -0.55, z: 0.0 },
+        { type: "Fe", x: 1.45, y: -0.55, z: 0.0 },
+        { type: "S", x: -1.55, y: 1.35, z: 0.0 },
+        { type: "S", x: 1.55, y: 1.35, z: 0.0 },
+        { type: "S", x: 0.0, y: -1.25, z: 1.25 },
+        { type: "S", x: 0.0, y: -1.25, z: -1.25 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+{
+    id: "MgFe2O4",
+    formula: "MgFe2O4",
+    name: "マグネシオフェライト (Magnesioferrite)",
+    geometry: "スピネル型縮合二環骨格 (C2v対称)",
+    signature: "Fe(O-1,O-1,O-1)|Fe(O-1,O-1,O-1)|Mg(O-1,O-1)|O(Fe-1,Fe-1)|O(Fe-1,Fe-1)|O(Fe-1,Mg-1)|O(Fe-1,Mg-1)",
+    desc: "レッドスピネル（MgAl2O4）のAlをFeに同価置換した天然の磁性鉱物だ。ソフトフェライト材料として高周波トランスや磁気センサー、触媒などに広く利用されている。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: 0.0, y: 1.95, z: 0.0 },
+        { type: "Fe", x: -1.30, y: -0.50, z: 0.0 },
+        { type: "Fe", x: 1.30, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 0.0, y: -1.10, z: 1.10 },
+        { type: "O", x: 0.0, y: -1.10, z: -1.10 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "ZnFe2O4",
+    formula: "ZnFe2O4",
+    name: "フランクリン鉄鉱 / 亜鉛フェライト (Franklinite)",
+    geometry: "スピネル型縮合二環骨格 (C2v対称)",
+    signature: "Fe(O-1,O-1,O-1)|Fe(O-1,O-1,O-1)|O(Fe-1,Fe-1)|O(Fe-1,Fe-1)|O(Fe-1,Zn-1)|O(Fe-1,Zn-1)|Zn(O-1,O-1)",
+    desc: "ブルースピネル（ZnAl2O4）のAlをFeに同価置換した天然鉱物（フランクリン鉄鉱）だ。正スピネル構造をとり、防錆顔料や可視光応答型の光触媒材料として知られる。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: 0.0, y: 1.95, z: 0.0 },
+        { type: "Fe", x: -1.30, y: -0.50, z: 0.0 },
+        { type: "Fe", x: 1.30, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 0.0, y: -1.10, z: 1.10 },
+        { type: "O", x: 0.0, y: -1.10, z: -1.10 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NiAl2O4",
+    formula: "NiAl2O4",
+    name: "ニッケルスピネル / アルミン酸ニッケル (Nickel Aluminate)",
+    geometry: "スピネル型縮合二環骨格 (C2v対称)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|Ni(O-1,O-1)|O(Al-1,Al-1)|O(Al-1,Al-1)|O(Al-1,Ni-1)|O(Al-1,Ni-1)",
+    desc: "スピネルのMgを同じ2価のNiに同価置換した青色のセラミック酸化物だ。高温安定性に優れ、メタン改質反応の触媒担体や耐熱性青色顔料として用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 1.95, z: 0.0 },
+        { type: "Al", x: -1.30, y: -0.50, z: 0.0 },
+        { type: "Al", x: 1.30, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 0.0, y: -1.10, z: 1.10 },
+        { type: "O", x: 0.0, y: -1.10, z: -1.10 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CuAl2O4",
+    formula: "CuAl2O4",
+    name: "銅スピネル / アルミン酸銅 (Copper Aluminate)",
+    geometry: "スピネル型縮合二環骨格 (C2v対称)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|Cu(O-1,O-1)|O(Al-1,Al-1)|O(Al-1,Al-1)|O(Al-1,Cu-1)|O(Al-1,Cu-1)",
+    desc: "スピネルのMgを同じ2価のCuに同価置換した酸化物だ。優れた化学的安定性を持ち、水素製造用の改質触媒やセラミック顔料として研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 1.95, z: 0.0 },
+        { type: "Al", x: -1.30, y: -0.50, z: 0.0 },
+        { type: "Al", x: 1.30, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 0.0, y: -1.10, z: 1.10 },
+        { type: "O", x: 0.0, y: -1.10, z: -1.10 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NiFe2O4",
+    formula: "NiFe2O4",
+    name: "トレボライト / ニッケルフェライト (Trevorite)",
+    geometry: "スピネル型縮合二環骨格 (C2v対称)",
+    signature: "Fe(O-1,O-1,O-1)|Fe(O-1,O-1,O-1)|Ni(O-1,O-1)|O(Fe-1,Fe-1)|O(Fe-1,Fe-1)|O(Fe-1,Ni-1)|O(Fe-1,Ni-1)",
+    desc: "天然の希少な磁性鉱物トレボライトの組成を持つ逆スピネル型フェライトだ。高い電気抵抗と優れた磁気特性から、高周波電子部品のフェライトコア材料として定番である。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 1.95, z: 0.0 },
+        { type: "Fe", x: -1.30, y: -0.50, z: 0.0 },
+        { type: "Fe", x: 1.30, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 0.0, y: -1.10, z: 1.10 },
+        { type: "O", x: 0.0, y: -1.10, z: -1.10 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CuFe2O4",
+    formula: "CuFe2O4",
+    name: "銅フェライト / キュプロスピネル (Cuprospinel)",
+    geometry: "スピネル型縮合二環骨格 (C2v対称)",
+    signature: "Cu(O-1,O-1)|Fe(O-1,O-1,O-1)|Fe(O-1,O-1,O-1)|O(Cu-1,Fe-1)|O(Cu-1,Fe-1)|O(Fe-1,Fe-1)|O(Fe-1,Fe-1)",
+    desc: "銅と鉄(III)からなるスピネル型磁性酸化物（キュプロスピネル）だ。磁性材料としてだけでなく、水分解や有機反応の回収可能な磁性ナノ触媒としても注目されている。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 1.95, z: 0.0 },
+        { type: "Fe", x: -1.30, y: -0.50, z: 0.0 },
+        { type: "Fe", x: 1.30, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 1.40, y: 1.20, z: 0.0 },
+        { type: "O", x: 0.0, y: -1.10, z: 1.10 },
+        { type: "O", x: 0.0, y: -1.10, z: -1.10 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+{
+    id: "Ni2SiO4",
+    formula: "Ni2SiO4",
+    name: "リーベンベルグ石 / ケイ酸ニッケル (Liebenbergite)",
+    geometry: "カンラン石型オルトケイ酸塩骨格",
+    signature: "Ni(O-1,O-1)|Ni(O-1,O-1)|O(Ni-1,Si-1)|O(Ni-1,Si-1)|O(Ni-1,Si-1)|O(Ni-1,Si-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "ペリドット（Mg2SiO4）のMgを同じ2価のNiに同価置換したカンラン石族鉱物だ。緑色〜黄緑色の結晶をなし、ニッケル鉱床や超苦鉄質岩の脈絡で産出する。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.25, z: 0.0 },
+        { type: "O", x: 1.25, y: 0.95, z: 0.85 },
+        { type: "O", x: -1.25, y: 0.95, z: 0.85 },
+        { type: "O", x: 0.0, y: -0.95, z: 1.15 },
+        { type: "O", x: 0.0, y: 0.35, z: -1.45 },
+        { type: "Ni", x: 2.35, y: -0.25, z: 0.25 },
+        { type: "Ni", x: -2.35, y: -0.25, z: 0.25 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 5, to: 1, order: 1 },
+        { from: 5, to: 3, order: 1 },
+        { from: 6, to: 2, order: 1 },
+        { from: 6, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Ca2SiO4",
+    formula: "Ca2SiO4",
+    name: "ラーナイト / ケイ酸二カルシウム (Larnite)",
+    geometry: "オルトケイ酸塩骨格",
+    signature: "Ca(O-1,O-1)|Ca(O-1,O-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "カルシウムとケイ素からなるオルトケイ酸塩鉱物（ラーナイト）だ。ポルトランドセメントの主要構成成分（ビーライト相）のひとつであり、水和反応を通じてコンクリート強度を支える。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.25, z: 0.0 },
+        { type: "O", x: 1.25, y: 0.95, z: 0.85 },
+        { type: "O", x: -1.25, y: 0.95, z: 0.85 },
+        { type: "O", x: 0.0, y: -0.95, z: 1.15 },
+        { type: "O", x: 0.0, y: 0.35, z: -1.45 },
+        { type: "Ca", x: 2.45, y: -0.25, z: 0.25 },
+        { type: "Ca", x: -2.45, y: -0.25, z: 0.25 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 5, to: 1, order: 1 },
+        { from: 5, to: 3, order: 1 },
+        { from: 6, to: 2, order: 1 },
+        { from: 6, to: 4, order: 1 }
+      ]
+    }
+  },
+{
+    id: "ZnSiO3",
+    formula: "ZnSiO3",
+    name: "メタケイ酸亜鉛 (Zinc Metasilicate)",
+    geometry: "環状メタケイ酸塩骨格 (C2v対称)",
+    signature: "O(Si-1,Zn-1)|O(Si-1,Zn-1)|O(Si-2)|Si(O-1,O-1,O-2)|Zn(O-1,O-1)",
+    desc: "エンスタタイト（MgSiO3）やウォラストナイト（CaSiO3）と同じメタケイ酸塩組成のZn版だ。ケイ酸亜鉛系蛍光体やガラスセラミックスの母体組成として研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: -1.85, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.65, y: 1.15, z: 0.0 },
+        { type: "O", x: -0.65, y: -1.15, z: 0.0 },
+        { type: "Si", x: 0.65, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.15, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 3, to: 1, order: 1 },
+        { from: 3, to: 2, order: 1 },
+        { from: 3, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "MgTiO3",
+    formula: "MgTiO3",
+    name: "ゲイキ石 / チタン酸マグネシウム (Geikielite)",
+    geometry: "イルメナイト型酸化物骨格 (C2v対称)",
+    signature: "Mg(O-1,O-1)|O(Mg-1,Ti-1)|O(Mg-1,Ti-1)|O(Ti-2)|Ti(O-1,O-1,O-2)",
+    desc: "ペロブスカイト（CaTiO3）のCaをMgに同価置換したチタン酸塩鉱物（ゲイキ石）だ。マイクロ波誘電体セラミックスやコンデンサ材料として電子部品分野で広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "Mg", x: -1.85, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.65, y: 1.15, z: 0.0 },
+        { type: "O", x: -0.65, y: -1.15, z: 0.0 },
+        { type: "Ti", x: 0.65, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.15, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 3, to: 1, order: 1 },
+        { from: 3, to: 2, order: 1 },
+        { from: 3, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "NiTiO3",
+    formula: "NiTiO3",
+    name: "チタン酸ニッケル (Nickel Titanate)",
+    geometry: "イルメナイト型酸化物骨格 (C2v対称)",
+    signature: "Ni(O-1,O-1)|O(Ni-1,Ti-1)|O(Ni-1,Ti-1)|O(Ti-2)|Ti(O-1,O-1,O-2)",
+    desc: "ニッケルとチタンからなるイルメナイト型酸化物だ。黄色〜緑色の耐熱性無機顔料（イエロー顔料）として知られるほか、ガスセンサーや光触媒材料としても研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: -1.85, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.65, y: 1.15, z: 0.0 },
+        { type: "O", x: -0.65, y: -1.15, z: 0.0 },
+        { type: "Ti", x: 0.65, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.15, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 3, to: 1, order: 1 },
+        { from: 3, to: 2, order: 1 },
+        { from: 3, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "ZnTiO3",
+    formula: "ZnTiO3",
+    name: "チタン酸亜鉛 (Zinc Titanate)",
+    geometry: "イルメナイト型酸化物骨格 (C2v対称)",
+    signature: "O(Ti-1,Zn-1)|O(Ti-1,Zn-1)|O(Ti-2)|Ti(O-1,O-1,O-2)|Zn(O-1,O-1)",
+    desc: "亜鉛とチタンからなる複合酸化物だ。誘電特性や可視光応答・光触媒特性、さらには脱硫剤や環境浄化材料など幅広い応用が検討されている。",
+    model3D: {
+      atoms: [
+        { type: "Zn", x: -1.85, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.65, y: 1.15, z: 0.0 },
+        { type: "O", x: -0.65, y: -1.15, z: 0.0 },
+        { type: "Ti", x: 0.65, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.15, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 3, to: 1, order: 1 },
+        { from: 3, to: 2, order: 1 },
+        { from: 3, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "NiCO3",
+    formula: "NiCO3",
+    name: "炭酸ニッケル(II) (Nickel(II) Carbonate)",
+    geometry: "炭酸塩骨格",
+    signature: "C(O-1,O-1,O-2)|Ni(O-1,O-1)|O(C-1,Ni-1)|O(C-1,Ni-1)|O(C-2)",
+    desc: "炭酸マグネシウム（MgCO3）や炭酸カルシウム（CaCO3）の2価金属をNiに同価置換した炭酸塩だ。ニッケル触媒や電極材料の前駆体・原料として用いられる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.65, y: 0.25, z: 0.0 },
+        { type: "O", x: 0.65, y: 1.85, z: 0.0 },
+        { type: "O", x: -0.75, y: -0.55, z: 0.0 },
+        { type: "O", x: 1.95, y: -0.55, z: 0.0 },
+        { type: "Ni", x: -2.15, y: 0.35, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 4, to: 2, order: 1 },
+        { from: 4, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CuCO3",
+    formula: "CuCO3",
+    name: "炭酸銅(II) (Copper(II) Carbonate)",
+    geometry: "炭酸塩骨格",
+    signature: "C(O-1,O-1,O-2)|Cu(O-1,O-1)|O(C-1,Cu-1)|O(C-1,Cu-1)|O(C-2)",
+    desc: "マラカイト（Cu2(OH)2CO3）やアズライト（Cu3(CO3)2(OH)2）と同じ銅炭酸塩系の基本組成だ。銅系触媒や顔料・防汚関連素材の原料文脈で語られる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.65, y: 0.25, z: 0.0 },
+        { type: "O", x: 0.65, y: 1.85, z: 0.0 },
+        { type: "O", x: -0.75, y: -0.55, z: 0.0 },
+        { type: "O", x: 1.95, y: -0.55, z: 0.0 },
+        { type: "Cu", x: -2.15, y: 0.35, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 4, to: 2, order: 1 },
+        { from: 4, to: 3, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "BBr3",
+    formula: "BBr3",
+    name: "三臭化ホウ素 (Boron Tribromide)",
+    geometry: "平面正三角形構造 (D3h対称)",
+    signature: "B(Br-1,Br-1,Br-1)|Br(B-1)|Br(B-1)|Br(B-1)",
+    desc: "BF3やBCl3のハロゲンを臭素に同価置換した強力なルイス酸だ。有機合成におけるエーテル結合の開裂試薬や、半導体製造でのホウ素ドーピング源として広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "B", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: 0.0, y: 1.89, z: 0.0 },
+        { type: "Br", x: 1.64, y: -0.95, z: 0.0 },
+        { type: "Br", x: -1.64, y: -0.95, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "BI3",
+    formula: "BI3",
+    name: "三ヨウ化ホウ素 (Boron Triiodide)",
+    geometry: "平面正三角形構造 (D3h対称)",
+    signature: "B(I-1,I-1,I-1)|I(B-1)|I(B-1)|I(B-1)",
+    desc: "ホウ素のハロゲン化物シリーズ（BX3）を締めくくるヨウ化物だ。大きなヨウ素原子3つが中心のホウ素を取り囲む平面三角形分子であり、強いルイス酸性を示す。",
+    model3D: {
+      atoms: [
+        { type: "B", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "I", x: 0.0, y: 2.10, z: 0.0 },
+        { type: "I", x: 1.82, y: -1.05, z: 0.0 },
+        { type: "I", x: -1.82, y: -1.05, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "PI3",
+    formula: "PI3",
+    name: "三ヨウ化リン (Phosphorus Triiodide)",
+    geometry: "三角錐形構造 (C3v対称)",
+    signature: "I(P-1)|I(P-1)|I(P-1)|P(I-1,I-1,I-1)",
+    desc: "PF3・PCl3・PBr3に続く三ハロゲン化リン（PX3）のヨウ素版だ。赤色の結晶性固体で、アルコールを対応するヨウ化アルキルへ変換する反応などに用いられる。",
+    model3D: {
+      atoms: [
+        { type: "P", x: 0.0, y: 0.0, z: 0.45 },
+        { type: "I", x: 0.0, y: 2.05, z: -0.35 },
+        { type: "I", x: 1.78, y: -1.03, z: -0.35 },
+        { type: "I", x: -1.78, y: -1.03, z: -0.35 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiI4",
+    formula: "SiI4",
+    name: "四ヨウ化ケイ素 (Silicon Tetraiodide)",
+    geometry: "正四面体構造 (Td対称)",
+    signature: "I(Si-1)|I(Si-1)|I(Si-1)|I(Si-1)|Si(I-1,I-1,I-1,I-1)",
+    desc: "SiF4・SiCl4・SiBr4と並ぶ四ハロゲン化ケイ素（SiX4）のヨウ素版だ。熱分解によって超高純度シリコンを析出させる高純度精製プロセスの中間体として知られる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "I", x: 1.41, y: 1.41, z: 1.41 },
+        { type: "I", x: -1.41, y: -1.41, z: 1.41 },
+        { type: "I", x: -1.41, y: 1.41, z: -1.41 },
+        { type: "I", x: 1.41, y: -1.41, z: -1.41 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "TiBr4",
+    formula: "TiBr4",
+    name: "四臭化チタン(IV) (Titanium(IV) Tetrabromide)",
+    geometry: "正四面体構造 (Td対称)",
+    signature: "Br(Ti-1)|Br(Ti-1)|Br(Ti-1)|Br(Ti-1)|Ti(Br-1,Br-1,Br-1,Br-1)",
+    desc: "四塩化チタン（TiCl4）の塩素を臭素に同価置換した橙黄色の結晶性化合物だ。有機合成におけるルイス酸触媒やチタン薄膜形成の原料として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: 1.34, y: 1.34, z: 1.34 },
+        { type: "Br", x: -1.34, y: -1.34, z: 1.34 },
+        { type: "Br", x: -1.34, y: 1.34, z: -1.34 },
+        { type: "Br", x: 1.34, y: -1.34, z: -1.34 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "TiI4",
+    formula: "TiI4",
+    name: "四ヨウ化チタン(IV) (Titanium(IV) Tetraiodide)",
+    geometry: "正四面体構造 (Td対称)",
+    signature: "I(Ti-1)|I(Ti-1)|I(Ti-1)|I(Ti-1)|Ti(I-1,I-1,I-1,I-1)",
+    desc: "四ハロゲン化チタン（TiX4）を完結させる暗褐色の分子性固体だ。気化させたTiI4を熱フィラメント上で分解して超高純度チタンを得るヨウ化物法（ファン・アルケル法）で有名である。",
+    model3D: {
+      atoms: [
+        { type: "Ti", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "I", x: 1.48, y: 1.48, z: 1.48 },
+        { type: "I", x: -1.48, y: -1.48, z: 1.48 },
+        { type: "I", x: -1.48, y: 1.48, z: -1.48 },
+        { type: "I", x: 1.48, y: -1.48, z: -1.48 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "FeBr3",
+    formula: "FeBr3",
+    name: "臭化鉄(III) (Iron(III) Bromide)",
+    geometry: "平面正三角形構造 (単量体モデル)",
+    signature: "Br(Fe-1)|Br(Fe-1)|Br(Fe-1)|Fe(Br-1,Br-1,Br-1)",
+    desc: "塩化鉄(III)（FeCl3）の塩素を臭素に同価置換したルイス酸触媒だ。ベンゼン環に臭素を導入する芳香族求電子置換反応の定番触媒として高校・大学化学でおなじみの化合物である。",
+    model3D: {
+      atoms: [
+        { type: "Fe", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: 0.0, y: 2.12, z: 0.0 },
+        { type: "Br", x: 1.84, y: -1.06, z: 0.0 },
+        { type: "Br", x: -1.84, y: -1.06, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NiBr2",
+    formula: "NiBr2",
+    name: "臭化ニッケル(II) (Nickel(II) Bromide)",
+    geometry: "直線構造 (単量体モデル)",
+    signature: "Br(Ni-1)|Br(Ni-1)|Ni(Br-1,Br-1)",
+    desc: "塩化ニッケル(II)（NiCl2）の塩素を臭素に同価置換した黄褐色の無機塩だ。クロスカップリング反応などに用いられる有機ニッケル錯体触媒の重要な出発原料である。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: -2.05, y: 0.0, z: 0.0 },
+        { type: "Br", x: 2.05, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CuBr2",
+    formula: "CuBr2",
+    name: "臭化銅(II) (Copper(II) Bromide)",
+    geometry: "直線構造 (単量体モデル)",
+    signature: "Br(Cu-1)|Br(Cu-1)|Cu(Br-1,Br-1)",
+    desc: "塩化銅(II)（CuCl2）の塩素を臭素に同価置換した黒灰色の結晶性固体だ。有機化合物の選択的臭素化試薬や銅蒸気レーザーの発振媒質として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "Br", x: -2.08, y: 0.0, z: 0.0 },
+        { type: "Br", x: 2.08, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "NiI2",
+    formula: "NiI2",
+    name: "ヨウ化ニッケル(II) (Nickel(II) Iodide)",
+    geometry: "直線構造 (単量体モデル)",
+    signature: "I(Ni-1)|I(Ni-1)|Ni(I-1,I-1)",
+    desc: "フッ化・塩化・臭化ニッケルに続くハロゲン化ニッケル(II)シリーズのヨウ素版だ。黒色の潮解性結晶で、一酸化炭素から酢酸を合成するカルボニル化触媒系などで活躍する。",
+    model3D: {
+      atoms: [
+        { type: "Ni", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "I", x: -2.22, y: 0.0, z: 0.0 },
+        { type: "I", x: 2.22, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H5Cl",
+    formula: "C2H5Cl",
+    name: "クロロエタン / 塩化エチル (Chloroethane)",
+    geometry: "四面体連結アルカン骨格 (Cs対称)",
+    signature: "C(C-1,Cl-1,H-1,H-1)|C(C-1,H-1,H-1,H-1)|Cl(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "フルオロエタンやブロモエタンのハロゲンを塩素に同価置換した定番のハロゲン化アルキルだ。気化熱が大きいためスポーツ医療用の冷却スプレー（局所麻酔）やエチル化剤として使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.35, y: -0.25, z: 0.0 },
+        { type: "C", x: 0.08, y: 0.25, z: 0.0 },
+        { type: "Cl", x: 1.32, y: -1.02, z: 0.0 },
+        { type: "H", x: -2.02, y: 0.61, z: 0.0 },
+        { type: "H", x: -1.55, y: -0.86, z: 0.89 },
+        { type: "H", x: -1.55, y: -0.86, z: -0.89 },
+        { type: "H", x: 0.26, y: 0.88, z: 0.88 },
+        { type: "H", x: 0.26, y: 0.88, z: -0.88 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H5I",
+    formula: "C2H5I",
+    name: "ヨードエタン / ヨウ化エチル (Iodoethane)",
+    geometry: "四面体連結アルカン骨格 (Cs対称)",
+    signature: "C(C-1,H-1,H-1,H-1)|C(C-1,H-1,H-1,I-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|I(C-1)",
+    desc: "ハロエタン（C2H5X）シリーズを完結させるヨウ素置換体だ。C-I結合が切れやすく脱離能が高いため、有機合成でエチル基を導入する強力なアルキル化試薬として重宝される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.45, y: -0.25, z: 0.0 },
+        { type: "C", x: -0.02, y: 0.25, z: 0.0 },
+        { type: "I", x: 1.48, y: -1.25, z: 0.0 },
+        { type: "H", x: -2.12, y: 0.61, z: 0.0 },
+        { type: "H", x: -1.65, y: -0.86, z: 0.89 },
+        { type: "H", x: -1.65, y: -0.86, z: -0.89 },
+        { type: "H", x: 0.16, y: 0.88, z: 0.88 },
+        { type: "H", x: 0.16, y: 0.88, z: -0.88 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AuBr",
+    formula: "AuBr",
+    name: "臭化金(I) (Gold(I) Bromide)",
+    geometry: "直線構造 (二原子分子モデル)",
+    signature: "Au(Br-1)|Br(Au-1)",
+    desc: "フッ化金(I)・塩化金(I)のハロゲンを臭素に同価置換した黄灰色の無機金化合物だ。固体ではジグザグ鎖状ポリマーを形成し、有機金触媒の前駆体としても知られる。",
+    model3D: {
+      atoms: [
+        { type: "Au", x: -1.18, y: 0.0, z: 0.0 },
+        { type: "Br", x: 1.18, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AuI",
+    formula: "AuI",
+    name: "ヨウ化金(I) (Gold(I) Iodide)",
+    geometry: "直線構造 (二原子分子モデル)",
+    signature: "Au(I-1)|I(Au-1)",
+    desc: "ハロゲン化金(I)シリーズ（AuX）を完結させるレモンイエローの固体化合物だ。金(III)イオンにヨウ化物イオンを加えると還元を伴いながらこのAuIが生成する。",
+    model3D: {
+      atoms: [
+        { type: "Au", x: -1.28, y: 0.0, z: 0.0 },
+        { type: "I", x: 1.28, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "AuCN",
+    formula: "AuCN",
+    name: "シアン化金(I) (Gold(I) Cyanide)",
+    geometry: "直線構造 (C∞v対称)",
+    signature: "Au(C-1)|C(Au-1,N-3)|N(C-3)",
+    desc: "シアン化銀（AgCN）やシアン化ナトリウム（NaCN）の1価金属を金に同価置換した鮮やかな黄色の無機化合物だ。電子基板や装飾品の金メッキ液における中核的な化学種である。",
+    model3D: {
+      atoms: [
+        { type: "Au", x: -1.55, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.42, y: 0.0, z: 0.0 },
+        { type: "N", x: 1.58, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "NaSCN",
+    formula: "NaSCN",
+    name: "チオシアン酸ナトリウム (Sodium Thiocyanate)",
+    geometry: "屈曲チオシアナト塩構造",
+    signature: "C(N-3,S-1)|N(C-3)|Na(S-1)|S(C-1,Na-1)",
+    desc: "チオシアン酸カリウム（KSCN）やチオシアン酸銀（AgSCN）の1価金属をNaに同価置換した潮解性の塩だ。アクリル繊維の紡糸溶媒や医薬・農薬の中間体原料として工業的に多用される。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -2.35, y: -0.60, z: 0.0 },
+        { type: "S", x: -0.92, y: 0.52, z: 0.0 },
+        { type: "C", x: 0.75, y: 0.15, z: 0.0 },
+        { type: "N", x: 1.92, y: -0.12, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "KClO",
+    formula: "KClO",
+    name: "次亜塩素酸カリウム (Potassium Hypochlorite)",
+    geometry: "折れ線構造",
+    signature: "Cl(O-1)|K(O-1)|O(Cl-1,K-1)",
+    desc: "次亜塩素酸ナトリウム（NaClO）のNaをKに同価置換した酸化剤・殺菌漂白成分だ。18世紀末にフランスで世界初の化学漂白液（ジャベル水）として発明された歴史的名化合物であり、450分子目を飾る。",
+    model3D: {
+      atoms: [
+        { type: "K", x: -1.85, y: -0.25, z: 0.0 },
+        { type: "O", x: 0.15, y: 0.48, z: 0.0 },
+        { type: "Cl", x: 1.65, y: -0.32, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 }
+      ]
+    }
+  },
+{
+    id: "Ca3Fe2Si3O12",
+    formula: "Ca3Fe2(SiO4)3",
+    name: "デマントイド・ガーネット母体 / 灰鉄柘榴石 (Andradite)",
+    geometry: "3回対称ランタン結晶ケージ (20原子 / D3h型)",
+    signature: "Ca(O-1,O-1)|Ca(O-1,O-1)|Ca(O-1,O-1)|Fe(O-1,O-1,O-1)|Fe(O-1,O-1,O-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Ca-1,Si-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "ツァボライト母体（Ca3Al2(SiO4)3）のAlをすべてFeに同価置換した灰鉄柘榴石（アンドラダイト）だ。ダイヤモンドを凌ぐ強い分散光（ファイア）を放つ希少宝石デマントイドの骨格である。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 2.85, y: 0.0, z: 0.0 },
+        { type: "Si", x: -1.43, y: 2.47, z: 0.0 },
+        { type: "Si", x: -1.43, y: -2.47, z: 0.0 },
+        { type: "O", x: 1.58, y: 0.0, z: 1.15 },
+        { type: "O", x: -0.79, y: 1.37, z: 1.15 },
+        { type: "O", x: -0.79, y: -1.37, z: 1.15 },
+        { type: "O", x: 1.58, y: 0.0, z: -1.15 },
+        { type: "O", x: -0.79, y: 1.37, z: -1.15 },
+        { type: "O", x: -0.79, y: -1.37, z: -1.15 },
+        { type: "O", x: 3.22, y: -1.52, z: 0.0 },
+        { type: "O", x: 3.22, y: 1.52, z: 0.0 },
+        { type: "O", x: -0.29, y: 3.55, z: 0.0 },
+        { type: "O", x: -2.93, y: 2.02, z: 0.0 },
+        { type: "O", x: -2.93, y: -2.02, z: 0.0 },
+        { type: "O", x: -0.29, y: -3.55, z: 0.0 },
+        { type: "Fe", x: 0.0, y: 0.0, z: 2.28 },
+        { type: "Fe", x: 0.0, y: 0.0, z: -2.28 },
+        { type: "Ca", x: 1.95, y: 3.38, z: 0.0 },
+        { type: "Ca", x: -3.90, y: 0.0, z: 0.0 },
+        { type: "Ca", x: 1.95, y: -3.38, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 15, to: 3, order: 1 },
+        { from: 15, to: 4, order: 1 },
+        { from: 15, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 16, to: 6, order: 1 },
+        { from: 16, to: 7, order: 1 },
+        { from: 16, to: 8, order: 1 },
+        { from: 0, to: 9, order: 1 },
+        { from: 0, to: 10, order: 1 },
+        { from: 1, to: 11, order: 1 },
+        { from: 1, to: 12, order: 1 },
+        { from: 2, to: 13, order: 1 },
+        { from: 2, to: 14, order: 1 },
+        { from: 17, to: 10, order: 1 },
+        { from: 17, to: 11, order: 1 },
+        { from: 18, to: 12, order: 1 },
+        { from: 18, to: 13, order: 1 },
+        { from: 19, to: 14, order: 1 },
+        { from: 19, to: 9, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Mg3Fe2Si3O12",
+    formula: "Mg3Fe2(SiO4)3",
+    name: "コハラ石 / 苦土鉄柘榴石 (Khoharite)",
+    geometry: "3回対称ランタン結晶ケージ (20原子 / D3h型)",
+    signature: "Fe(O-1,O-1,O-1)|Fe(O-1,O-1,O-1)|Mg(O-1,O-1)|Mg(O-1,O-1)|Mg(O-1,O-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|O(Fe-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|O(Mg-1,Si-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "パイロープ・ガーネット（Mg3Al2(SiO4)3）のAlをFeに同価置換したガーネット族端成分だ。地球深部の高圧マントル鉱物や衝撃変成を受けた隕石中に見いだされる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 2.80, y: 0.0, z: 0.0 },
+        { type: "Si", x: -1.40, y: 2.42, z: 0.0 },
+        { type: "Si", x: -1.40, y: -2.42, z: 0.0 },
+        { type: "O", x: 1.55, y: 0.0, z: 1.12 },
+        { type: "O", x: -0.78, y: 1.34, z: 1.12 },
+        { type: "O", x: -0.78, y: -1.34, z: 1.12 },
+        { type: "O", x: 1.55, y: 0.0, z: -1.12 },
+        { type: "O", x: -0.78, y: 1.34, z: -1.12 },
+        { type: "O", x: -0.78, y: -1.34, z: -1.12 },
+        { type: "O", x: 3.16, y: -1.48, z: 0.0 },
+        { type: "O", x: 3.16, y: 1.48, z: 0.0 },
+        { type: "O", x: -0.28, y: 3.48, z: 0.0 },
+        { type: "O", x: -2.88, y: 1.98, z: 0.0 },
+        { type: "O", x: -2.88, y: -1.98, z: 0.0 },
+        { type: "O", x: -0.28, y: -3.48, z: 0.0 },
+        { type: "Fe", x: 0.0, y: 0.0, z: 2.24 },
+        { type: "Fe", x: 0.0, y: 0.0, z: -2.24 },
+        { type: "Mg", x: 1.88, y: 3.26, z: 0.0 },
+        { type: "Mg", x: -3.76, y: 0.0, z: 0.0 },
+        { type: "Mg", x: 1.88, y: -3.26, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 15, to: 3, order: 1 },
+        { from: 15, to: 4, order: 1 },
+        { from: 15, to: 5, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 16, to: 6, order: 1 },
+        { from: 16, to: 7, order: 1 },
+        { from: 16, to: 8, order: 1 },
+        { from: 0, to: 9, order: 1 },
+        { from: 0, to: 10, order: 1 },
+        { from: 1, to: 11, order: 1 },
+        { from: 1, to: 12, order: 1 },
+        { from: 2, to: 13, order: 1 },
+        { from: 2, to: 14, order: 1 },
+        { from: 17, to: 10, order: 1 },
+        { from: 17, to: 11, order: 1 },
+        { from: 18, to: 12, order: 1 },
+        { from: 18, to: 13, order: 1 },
+        { from: 19, to: 14, order: 1 },
+        { from: 19, to: 9, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaAl2O4",
+    formula: "CaAl2O4",
+    name: "クロット石 / アルミン酸カルシウム (Krotite)",
+    geometry: "縮合二環アルミネート骨格 (C2v対称)",
+    signature: "Al(O-1,O-1,O-1)|Al(O-1,O-1,O-1)|Ca(O-1,O-1)|O(Al-1,Al-1)|O(Al-1,Al-1)|O(Al-1,Ca-1)|O(Al-1,Ca-1)",
+    desc: "スピネル（MgAl2O4）のMgをCaに同価置換したアルミン酸カルシウムだ。耐火物やアルミナセメントの主要水硬性成分であるとともに、太陽系初期の炭素質隕石から発見された希少鉱物クロット石でもある。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 2.05, z: 0.0 },
+        { type: "Al", x: -1.32, y: -0.50, z: 0.0 },
+        { type: "Al", x: 1.32, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.42, y: 1.25, z: 0.0 },
+        { type: "O", x: 1.42, y: 1.25, z: 0.0 },
+        { type: "O", x: 0.0, y: -1.12, z: 1.12 },
+        { type: "O", x: 0.0, y: -1.12, z: -1.12 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CaFe2O4",
+    formula: "CaFe2O4",
+    name: "ハーミサイト / カルシウムフェライト (Harmunite)",
+    geometry: "縮合二環フェライト骨格 (C2v対称)",
+    signature: "Ca(O-1,O-1)|Fe(O-1,O-1,O-1)|Fe(O-1,O-1,O-1)|O(Ca-1,Fe-1)|O(Ca-1,Fe-1)|O(Fe-1,Fe-1)|O(Fe-1,Fe-1)",
+    desc: "マグネシオフェライト（MgFe2O4）のMgをCaに同価置換した複酸化物だ。製鉄プロセスの焼結鉱を支える重要結晶相であり、可視光で駆動する光電極材料としても研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Ca", x: 0.0, y: 2.05, z: 0.0 },
+        { type: "Fe", x: -1.32, y: -0.50, z: 0.0 },
+        { type: "Fe", x: 1.32, y: -0.50, z: 0.0 },
+        { type: "O", x: -1.42, y: 1.25, z: 0.0 },
+        { type: "O", x: 1.42, y: 1.25, z: 0.0 },
+        { type: "O", x: 0.0, y: -1.12, z: 1.12 },
+        { type: "O", x: 0.0, y: -1.12, z: -1.12 }
+      ],
+      bonds: [
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Cu2SiO4",
+    formula: "Cu2SiO4",
+    name: "オルトケイ酸銅(II) (Copper(II) Orthosilicate)",
+    geometry: "オルトケイ酸塩骨格",
+    signature: "Cu(O-1,O-1)|Cu(O-1,O-1)|O(Cu-1,Si-1)|O(Cu-1,Si-1)|O(Cu-1,Si-1)|O(Cu-1,Si-1)|Si(O-1,O-1,O-1,O-1)",
+    desc: "ペリドット（Mg2SiO4）やウィレマイト（Zn2SiO4）の2価金属をCuに同価置換したケイ酸銅骨格だ。銅系シリケート触媒や古代青色顔料群の関連化学種として位置づけられる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.25, z: 0.0 },
+        { type: "O", x: 1.25, y: 0.95, z: 0.85 },
+        { type: "O", x: -1.25, y: 0.95, z: 0.85 },
+        { type: "O", x: 0.0, y: -0.95, z: 1.15 },
+        { type: "O", x: 0.0, y: 0.35, z: -1.45 },
+        { type: "Cu", x: 2.38, y: -0.25, z: 0.25 },
+        { type: "Cu", x: -2.38, y: -0.25, z: 0.25 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 5, to: 1, order: 1 },
+        { from: 5, to: 3, order: 1 },
+        { from: 6, to: 2, order: 1 },
+        { from: 6, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CuTiO3",
+    formula: "CuTiO3",
+    name: "チタン酸銅(II) (Copper(II) Titanate)",
+    geometry: "環状チタン酸塩骨格 (C2v対称)",
+    signature: "Cu(O-1,O-1)|O(Cu-1,Ti-1)|O(Cu-1,Ti-1)|O(Ti-2)|Ti(O-1,O-1,O-2)",
+    desc: "ペロブスカイト（CaTiO3）やゲイキ石（MgTiO3）の2価金属をCuに同価置換した複合酸化物だ。誘電体セラミックスやNOx分解・光触媒材料として研究されている。",
+    model3D: {
+      atoms: [
+        { type: "Cu", x: -1.85, y: 0.0, z: 0.0 },
+        { type: "O", x: -0.65, y: 1.15, z: 0.0 },
+        { type: "O", x: -0.65, y: -1.15, z: 0.0 },
+        { type: "Ti", x: 0.65, y: 0.0, z: 0.0 },
+        { type: "O", x: 2.15, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 3, to: 1, order: 1 },
+        { from: 3, to: 2, order: 1 },
+        { from: 3, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "B2O3",
+    formula: "B2O3",
+    name: "三酸化二ホウ素 / 無水ホウ酸 (Boron Trioxide)",
+    geometry: "V字型架橋酸化物構造 (C2v対称)",
+    signature: "B(O-1,O-2)|B(O-1,O-2)|O(B-1,B-1)|O(B-2)|O(B-2)",
+    desc: "三硫化二ホウ素（B2S3）の硫黄を酸素に、また酸化アルミニウム（Al2O3）のAlをBに同価置換したホウ素酸化物だ。耐熱ガラス（パイレックス等のホウケイ酸ガラス）に不可欠な主成分である。",
+    model3D: {
+      atoms: [
+        { type: "O", x: -2.25, y: 0.65, z: 0.0 },
+        { type: "B", x: -1.02, y: -0.12, z: 0.0 },
+        { type: "O", x: 0.0, y: 0.72, z: 0.0 },
+        { type: "B", x: 1.02, y: -0.12, z: 0.0 },
+        { type: "O", x: 2.25, y: 0.65, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "FeOOH",
+    formula: "FeO(OH)",
+    name: "ゲーサイト / 針鉄鉱 (Goethite)",
+    geometry: "屈曲オキシ水酸化物骨格",
+    signature: "Fe(O-1,O-2)|H(O-1)|O(Fe-1,H-1)|O(Fe-2)",
+    desc: "ズルタナイト（AlO(OH)）のAlをFeに同価置換した代表的な天然鉄鉱物（針鉄鉱）だ。旧石器時代のラスコー洞窟壁画から現代に至るまで、黄土（イエローオーカー）顔料の主成分として人類に親しまれてきた。",
+    model3D: {
+      atoms: [
+        { type: "O", x: -1.68, y: 0.42, z: 0.0 },
+        { type: "Fe", x: -0.05, y: -0.18, z: 0.0 },
+        { type: "O", x: 1.48, y: 0.55, z: 0.0 },
+        { type: "H", x: 2.28, y: -0.02, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 1 }
+      ]
+    }
+  },
+{
+    id: "Si2H6",
+    formula: "Si2H6",
+    name: "ジシラン (Disilane)",
+    geometry: "ねじれ形四面体連結構造 (D3d対称)",
+    signature: "H(Si-1)|H(Si-1)|H(Si-1)|H(Si-1)|H(Si-1)|H(Si-1)|Si(H-1,H-1,H-1,Si-1)|Si(H-1,H-1,H-1,Si-1)",
+    desc: "エタン（C2H6）の炭素2個をすべてケイ素に同価置換した水素化ケイ素だ。モノシランよりも低温で熱分解するため、最先端半導体や太陽電池のシリコン薄膜形成ガスとして重宝される。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -1.16, y: 0.0, z: 0.0 },
+        { type: "Si", x: 1.16, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.68, y: 1.38, z: 0.0 },
+        { type: "H", x: -1.68, y: -0.69, z: 1.20 },
+        { type: "H", x: -1.68, y: -0.69, z: -1.20 },
+        { type: "H", x: 1.68, y: -1.38, z: 0.0 },
+        { type: "H", x: 1.68, y: 0.69, z: -1.20 },
+        { type: "H", x: 1.68, y: 0.69, z: 1.20 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiH3OH",
+    formula: "SiH3OH",
+    name: "シラノール (Silanol)",
+    geometry: "四面体-折れ線連結構造 (Cs対称)",
+    signature: "H(O-1)|H(Si-1)|H(Si-1)|H(Si-1)|O(H-1,Si-1)|Si(H-1,H-1,H-1,O-1)",
+    desc: "メタノール（CH3OH）の炭素をケイ素に同価置換した最小のシラノール分子だ。単体では脱水縮合してシロキサン結合（Si-O-Si）を作りやすく、シリコーン樹脂やガラス表面化学の基本単位となる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -0.58, y: 0.0, z: 0.0 },
+        { type: "O", x: 1.06, y: 0.12, z: 0.0 },
+        { type: "H", x: 1.54, y: -0.72, z: 0.0 },
+        { type: "H", x: -1.12, y: 1.36, z: 0.0 },
+        { type: "H", x: -1.08, y: -0.72, z: 1.19 },
+        { type: "H", x: -1.08, y: -0.72, z: -1.19 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Si2Cl6",
+    formula: "Si2Cl6",
+    name: "ヘキサクロロジシラン (Hexachlorodisilane)",
+    geometry: "ねじれ形四面体二量体構造 (D3d対称)",
+    signature: "Cl(Si-1)|Cl(Si-1)|Cl(Si-1)|Cl(Si-1)|Cl(Si-1)|Cl(Si-1)|Si(Cl-1,Cl-1,Cl-1,Si-1)|Si(Cl-1,Cl-1,Cl-1,Si-1)",
+    desc: "ジシランの水素6個をすべて塩素に同価置換した無色液体だ。分子内に直接のSi-Si結合を持つため、半導体製造における高品質シリコン酸化膜・窒化膜の低温ALD/CVD原料として多用される。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: -1.18, y: 0.0, z: 0.0 },
+        { type: "Si", x: 1.18, y: 0.0, z: 0.0 },
+        { type: "Cl", x: -1.88, y: 1.90, z: 0.0 },
+        { type: "Cl", x: -1.88, y: -0.95, z: 1.65 },
+        { type: "Cl", x: -1.88, y: -0.95, z: -1.65 },
+        { type: "Cl", x: 1.88, y: -1.90, z: 0.0 },
+        { type: "Cl", x: 1.88, y: 0.95, z: -1.65 },
+        { type: "Cl", x: 1.88, y: 0.95, z: 1.65 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiH3F",
+    formula: "SiH3F",
+    name: "モノフルオロシラン (Fluorosilane)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "F(Si-1)|H(Si-1)|H(Si-1)|H(Si-1)|Si(F-1,H-1,H-1,H-1)",
+    desc: "フルオロメタン（CH3F）の炭素をケイ素に、またモノクロロシランの塩素をフッ素に同価置換したガス状化合物だ。極めて強いSi-F結合を持ち、フッ素ドープ酸化シリコン膜の成膜研究などで扱われる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: -0.25 },
+        { type: "F", x: 0.0, y: 0.0, z: 1.35 },
+        { type: "H", x: 0.0, y: 1.38, z: -0.75 },
+        { type: "H", x: 1.20, y: -0.69, z: -0.75 },
+        { type: "H", x: -1.20, y: -0.69, z: -0.75 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiH2F2",
+    formula: "SiH2F2",
+    name: "ジフルオロシラン (Difluorosilane)",
+    geometry: "歪んだ四面体構造 (C2v対称)",
+    signature: "F(Si-1)|F(Si-1)|H(Si-1)|H(Si-1)|Si(F-1,F-1,H-1,H-1)",
+    desc: "ジフルオロメタン（CH2F2）の炭素をケイ素に、ジクロロシランの塩素をフッ素に同価置換したハロシランだ。半導体絶縁膜や微細加工プロセスにおけるケイ素・フッ素供給源となる。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "F", x: 0.0, y: 1.30, z: 0.92 },
+        { type: "F", x: 0.0, y: -1.30, z: 0.92 },
+        { type: "H", x: 1.22, y: 0.0, z: -0.85 },
+        { type: "H", x: -1.22, y: 0.0, z: -0.85 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "SiHF3",
+    formula: "SiHF3",
+    name: "トリフルオロシラン (Trifluorosilane)",
+    geometry: "歪んだ四面体構造 (C3v対称)",
+    signature: "F(Si-1)|F(Si-1)|F(Si-1)|H(Si-1)|Si(F-1,F-1,F-1,H-1)",
+    desc: "フルオロホルム（CHF3）の炭素をケイ素に、トリクロロシランの塩素をフッ素に同価置換した分子だ。SiH4からSiF4へ至るフルオロシラン系列の最後を埋めるピースである。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: 0.20 },
+        { type: "H", x: 0.0, y: 0.0, z: 1.66 },
+        { type: "F", x: 0.0, y: 1.48, z: -0.35 },
+        { type: "F", x: 1.28, y: -0.74, z: -0.35 },
+        { type: "F", x: -1.28, y: -0.74, z: -0.35 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3SiH3",
+    formula: "CH6Si",
+    name: "メチルシラン (Methylsilane)",
+    geometry: "ねじれ形C-Si連結構造 (C3v対称)",
+    signature: "C(H-1,H-1,H-1,Si-1)|H(C-1)|H(C-1)|H(C-1)|H(Si-1)|H(Si-1)|H(Si-1)|Si(C-1,H-1,H-1,H-1)",
+    desc: "エタン（C2H6）の片方の炭素だけをケイ素に同価置換した最も単純な有機ケイ素化合物だ。パワー半導体として重要な炭化ケイ素（SiC）エピタキシャル薄膜の安全な単一原料ガスとして使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.98, y: 0.0, z: 0.0 },
+        { type: "Si", x: 0.89, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.36, y: 1.02, z: 0.0 },
+        { type: "H", x: -1.36, y: -0.51, z: 0.89 },
+        { type: "H", x: -1.36, y: -0.51, z: -0.89 },
+        { type: "H", x: 1.40, y: -1.38, z: 0.0 },
+        { type: "H", x: 1.40, y: 0.69, z: -1.20 },
+        { type: "H", x: 1.40, y: 0.69, z: 1.20 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 1, to: 7, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "Si2H6O",
+    formula: "H6OSi2",
+    name: "ジシロキサン (Disiloxane)",
+    geometry: "広角折れ線シロキサン骨格",
+    signature: "H(Si-1)|H(Si-1)|H(Si-1)|H(Si-1)|H(Si-1)|H(Si-1)|O(Si-1,Si-1)|Si(H-1,H-1,H-1,O-1)|Si(H-1,H-1,H-1,O-1)",
+    desc: "ジメチルエーテル（CH3OCH3）の2つの炭素をケイ素に同価置換した、シロキサン（Si-O-Si）結合を持つ最小の分子だ。ケイ素と酸素の軌道相互作用により、Si-O-Si結合角が約144度と大きく開く特徴がある。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.38, z: 0.0 },
+        { type: "Si", x: -1.55, y: -0.12, z: 0.0 },
+        { type: "Si", x: 1.55, y: -0.12, z: 0.0 },
+        { type: "H", x: -2.42, y: 1.06, z: 0.0 },
+        { type: "H", x: -1.85, y: -0.92, z: 1.19 },
+        { type: "H", x: -1.85, y: -0.92, z: -1.19 },
+        { type: "H", x: 2.42, y: 1.06, z: 0.0 },
+        { type: "H", x: 1.85, y: -0.92, z: 1.19 },
+        { type: "H", x: 1.85, y: -0.92, z: -1.19 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 2, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C3H10OSi",
+    formula: "C3H10OSi",
+    name: "トリメチルシラノール (Trimethylsilanol)",
+    geometry: "四面体有機シラノール構造",
+    signature: "C(H-1,H-1,H-1,Si-1)|C(H-1,H-1,H-1,Si-1)|C(H-1,H-1,H-1,Si-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(O-1)|O(H-1,Si-1)|Si(C-1,C-1,C-1,O-1)",
+    desc: "tert-ブタノール（(CH3)3COH）の中心炭素をケイ素に同価置換した有機ケイ素化合物だ。シリケート表面の疎水化処理剤として知られるほか、国際宇宙ステーションの空気浄化管理でも注目される揮発性シラノールである。",
+    model3D: {
+      atoms: [
+        { type: "Si", x: 0.0, y: 0.0, z: -0.10 },
+        { type: "O", x: 0.0, y: 0.0, z: 1.56 },
+        { type: "H", x: 0.85, y: 0.0, z: 2.02 },
+        { type: "C", x: 0.0, y: 1.76, z: -0.72 },
+        { type: "C", x: 1.52, y: -0.88, z: -0.72 },
+        { type: "C", x: -1.52, y: -0.88, z: -0.72 },
+        { type: "H", x: 0.0, y: 1.80, z: -1.81 },
+        { type: "H", x: 0.89, y: 2.28, z: -0.35 },
+        { type: "H", x: -0.89, y: 2.28, z: -0.35 },
+        { type: "H", x: 1.56, y: -0.90, z: -1.81 },
+        { type: "H", x: 1.53, y: -1.91, z: -0.35 },
+        { type: "H", x: 2.42, y: -0.37, z: -0.35 },
+        { type: "H", x: -1.56, y: -0.90, z: -1.81 },
+        { type: "H", x: -2.42, y: -0.37, z: -0.35 },
+        { type: "H", x: -1.53, y: -1.91, z: -0.35 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 3, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 4, to: 10, order: 1 },
+        { from: 4, to: 11, order: 1 },
+        { from: 5, to: 12, order: 1 },
+        { from: 5, to: 13, order: 1 },
+        { from: 5, to: 14, order: 1 }
+      ]
+    }
+  },
+{
+    id: "B(OH)3",
+    formula: "B(OH)3",
+    name: "ホウ酸 / オルトホウ酸 (Boric Acid)",
+    geometry: "平面三角形プロペラ構造 (C3h対称)",
+    signature: "B(O-1,O-1,O-1)|H(O-1)|H(O-1)|H(O-1)|O(B-1,H-1)|O(B-1,H-1)|O(B-1,H-1)",
+    desc: "水酸化アルミニウム（Al(OH)3）の中心原子をホウ素に同価置換した弱酸だ。防腐剤・眼科用洗浄液・スライム作りの架橋剤から原子炉の中性子吸収材まで幅広く利用される。",
+    model3D: {
+      atoms: [
+        { type: "B", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.37, z: 0.0 },
+        { type: "O", x: 1.19, y: -0.69, z: 0.0 },
+        { type: "O", x: -1.19, y: -0.69, z: 0.0 },
+        { type: "H", x: 0.82, y: 1.88, z: 0.0 },
+        { type: "H", x: 1.22, y: -1.65, z: 0.0 },
+        { type: "H", x: -2.04, y: -0.23, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "BN",
+    formula: "BN",
+    name: "窒化ホウ素 (Boron Nitride)",
+    geometry: "直線構造 (二原子基本単位)",
+    signature: "B(N-3)|N(B-3)",
+    desc: "窒化アルミニウム（AlN）のAlをBに同価置換したファインセラミックスの基本単位だ。炭素のC2と同電子構造を持ち、黒鉛型の六方晶（ホワイトグラファイト）やダイヤモンドに次ぐ硬さの立方晶（c-BN）を形成する。",
+    model3D: {
+      atoms: [
+        { type: "B", x: -0.66, y: 0.0, z: 0.0 },
+        { type: "N", x: 0.66, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "BP",
+    formula: "BP",
+    name: "リン化ホウ素 (Boron Phosphide)",
+    geometry: "直線構造 (二原子基本単位)",
+    signature: "B(P-3)|P(B-3)",
+    desc: "リン化アルミニウム（AlP）のAlをBに、窒化ホウ素（BN）のNをPに同価置換したIII-V族化合物半導体だ。極めて高い硬度と熱伝導率、化学的安定性を兼ね備えた耐環境材料として知られる。",
+    model3D: {
+      atoms: [
+        { type: "B", x: -0.85, y: 0.0, z: 0.0 },
+        { type: "P", x: 0.85, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "B(CH3)3",
+    formula: "B(CH3)3",
+    name: "トリメチルボラン (Trimethylborane)",
+    geometry: "平面三角形中心骨格 (C3h型)",
+    signature: "B(C-1,C-1,C-1)|C(B-1,H-1,H-1,H-1)|C(B-1,H-1,H-1,H-1)|C(B-1,H-1,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "トリメチルアルミニウム（Al(CH3)3）のAlをBに、トリメチルホスフィンのPをBに同価置換した有機ホウ素化合物だ。空気中で緑色の炎を上げて自然発火する気体であり、半導体成膜原料などにも使われる。",
+    model3D: {
+      atoms: [
+        { type: "B", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.56, z: 0.0 },
+        { type: "C", x: 1.35, y: -0.78, z: 0.0 },
+        { type: "C", x: -1.35, y: -0.78, z: 0.0 },
+        { type: "H", x: 0.0, y: 2.18, z: 0.90 },
+        { type: "H", x: 0.89, y: 1.88, z: -0.54 },
+        { type: "H", x: -0.89, y: 1.88, z: -0.54 },
+        { type: "H", x: 1.89, y: -1.09, z: 0.90 },
+        { type: "H", x: 1.18, y: -1.71, z: -0.54 },
+        { type: "H", x: 2.07, y: -0.17, z: -0.54 },
+        { type: "H", x: -1.89, y: -1.09, z: 0.90 },
+        { type: "H", x: -2.07, y: -0.17, z: -0.54 },
+        { type: "H", x: -1.18, y: -1.71, z: -0.54 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 },
+        { from: 2, to: 7, order: 1 },
+        { from: 2, to: 8, order: 1 },
+        { from: 2, to: 9, order: 1 },
+        { from: 3, to: 10, order: 1 },
+        { from: 3, to: 11, order: 1 },
+        { from: 3, to: 12, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "B(OCH3)3",
+    formula: "B(OCH3)3",
+    name: "ホウ酸トリメチル (Trimethyl Borate)",
+    geometry: "平面プロペラ型ボレート骨格",
+    signature: "B(O-1,O-1,O-1)|C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|C(H-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(B-1,C-1)|O(B-1,C-1)|O(B-1,C-1)",
+    desc: "アルミニウムメトキシド（Al(OCH3)3）のAlをBに同価置換したホウ酸エステルだ。燃焼させると鮮やかな緑色の炎色反応を示すことで有名であり、有機ホウ素試薬（ボロン酸）合成の重要原料でもある。",
+    model3D: {
+      atoms: [
+        { type: "B", x: 0.0, y: 0.0, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.37, z: 0.0 },
+        { type: "O", x: 1.19, y: -0.69, z: 0.0 },
+        { type: "O", x: -1.19, y: -0.69, z: 0.0 },
+        { type: "C", x: 1.18, y: 2.16, z: 0.0 },
+        { type: "C", x: 1.28, y: -2.10, z: 0.0 },
+        { type: "C", x: -2.46, y: -0.06, z: 0.0 },
+        { type: "H", x: 0.92, y: 3.22, z: 0.0 },
+        { type: "H", x: 1.78, y: 1.94, z: 0.89 },
+        { type: "H", x: 1.78, y: 1.94, z: -0.89 },
+        { type: "H", x: 2.33, y: -2.41, z: 0.0 },
+        { type: "H", x: 0.79, y: -2.51, z: 0.89 },
+        { type: "H", x: 0.79, y: -2.51, z: -0.89 },
+        { type: "H", x: -3.25, y: -0.81, z: 0.0 },
+        { type: "H", x: -2.57, y: 0.57, z: 0.89 },
+        { type: "H", x: -2.57, y: 0.57, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 4, to: 7, order: 1 },
+        { from: 4, to: 8, order: 1 },
+        { from: 4, to: 9, order: 1 },
+        { from: 5, to: 10, order: 1 },
+        { from: 5, to: 11, order: 1 },
+        { from: 5, to: 12, order: 1 },
+        { from: 6, to: 13, order: 1 },
+        { from: 6, to: 14, order: 1 },
+        { from: 6, to: 15, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CH3PH2",
+    formula: "CH5P",
+    name: "メチルホスフィン (Methylphosphine)",
+    geometry: "四面体-三角錐連結構造 (Cs対称)",
+    signature: "C(H-1,H-1,H-1,P-1)|H(C-1)|H(C-1)|H(C-1)|H(P-1)|H(P-1)|P(C-1,H-1,H-1)",
+    desc: "メチルアミン（CH3NH2）の窒素をリンに同価置換した最も単純な第一級有機ホスフィンだ。遷移金属錯体の配位子化学における基本モデル分子として重要である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.95, y: 0.05, z: 0.0 },
+        { type: "P", x: 0.90, y: -0.08, z: 0.0 },
+        { type: "H", x: -1.32, y: 1.08, z: 0.0 },
+        { type: "H", x: -1.36, y: -0.46, z: 0.89 },
+        { type: "H", x: -1.36, y: -0.46, z: -0.89 },
+        { type: "H", x: 1.28, y: 0.72, z: 1.10 },
+        { type: "H", x: 1.28, y: 0.72, z: -1.10 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 },
+        { from: 1, to: 6, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "P2H4",
+    formula: "P2H4",
+    name: "ジホスファン (Diphosphane)",
+    geometry: "ねじれ三角錐二量体構造 (C2対称)",
+    signature: "H(P-1)|H(P-1)|H(P-1)|H(P-1)|P(H-1,H-1,P-1)|P(H-1,H-1,P-1)",
+    desc: "ヒドラジン（N2H4）の窒素2個をすべてリンに同価置換した水素化リンだ。純粋なホスフィン（PH3）自体は室温で自然発火しないが、不純物としてこのP2H4が混ざると空気中で自然発火を引き起こす原因物質として知られる。",
+    model3D: {
+      atoms: [
+        { type: "P", x: -1.11, y: 0.0, z: 0.0 },
+        { type: "P", x: 1.11, y: 0.0, z: 0.0 },
+        { type: "H", x: -1.52, y: 1.18, z: 0.68 },
+        { type: "H", x: -1.52, y: -0.35, z: 1.32 },
+        { type: "H", x: 1.52, y: -1.18, z: 0.68 },
+        { type: "H", x: 1.52, y: 0.35, z: -1.32 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NCl3",
+    formula: "NCl3",
+    name: "三塩化窒素 (Nitrogen Trichloride)",
+    geometry: "三角錐形構造 (C3v対称)",
+    signature: "Cl(N-1)|Cl(N-1)|Cl(N-1)|N(Cl-1,Cl-1,Cl-1)",
+    desc: "三フッ化窒素（NF3）のFをClに、また三塩化リン（PCl3）のPをNに同価置換した黄色の油状液体だ。プールの水中で塩素消毒剤とアンモニア化合物が反応した際に生じる刺激臭（結合塩素）の成分としても知られる。",
+    model3D: {
+      atoms: [
+        { type: "N", x: 0.0, y: 0.0, z: 0.42 },
+        { type: "Cl", x: 0.0, y: 1.66, z: -0.22 },
+        { type: "Cl", x: 1.44, y: -0.83, z: -0.22 },
+        { type: "Cl", x: -1.44, y: -0.83, z: -0.22 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "P2Cl4",
+    formula: "P2Cl4",
+    name: "四塩化二リン (Diphosphorus Tetrachloride)",
+    geometry: "トランス三角錐二量体構造 (C2h対称)",
+    signature: "Cl(P-1)|Cl(P-1)|Cl(P-1)|Cl(P-1)|P(Cl-1,Cl-1,P-1)|P(Cl-1,Cl-1,P-1)",
+    desc: "ジホスファン（P2H4）の水素4個をすべて塩素に同価置換した無色液体だ。中心に直接のP-P単結合を持ち、低原子価リン化学における重要な合成中間体である。",
+    model3D: {
+      atoms: [
+        { type: "P", x: -1.12, y: 0.0, z: 0.0 },
+        { type: "P", x: 1.12, y: 0.0, z: 0.0 },
+        { type: "Cl", x: -1.85, y: 1.52, z: 1.18 },
+        { type: "Cl", x: -1.85, y: -1.52, z: 1.18 },
+        { type: "Cl", x: 1.85, y: -1.52, z: -1.18 },
+        { type: "Cl", x: 1.85, y: 1.52, z: -1.18 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 1, to: 5, order: 1 }
+      ]
+    }
+  },
+{
+    id: "C2H3F",
+    formula: "C2H3F",
+   name: "フッ化ビニル (Vinyl Fluoride)",
+    geometry: "平面ビニル骨格 (Cs対称)",
+    signature: "C(C-2,F-1,H-1)|C(C-2,H-1,H-1)|F(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "塩化ビニル（C2H3Cl）の塩素をフッ素に同価置換したモノマーだ。重合して得られるポリフッ化ビニル（PVF）は耐候性・耐薬品性に優れ、太陽光パネルのバックシートや建築外装フィルムに使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.66, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.66, y: 0.0, z: 0.0 },
+        { type: "F", x: 1.32, y: 1.18, z: 0.0 },
+        { type: "H", x: 1.24, y: -0.92, z: 0.0 },
+        { type: "H", x: -1.22, y: 0.93, z: 0.0 },
+        { type: "H", x: -1.22, y: -0.93, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C2H3Br",
+    formula: "C2H3Br",
+  name: "臭化ビニル / ブロモエチレン (Vinyl Bromide)",
+    geometry: "平面ビニル骨格 (Cs対称)",
+    signature: "Br(C-1)|C(Br-1,C-2,H-1)|C(C-2,H-1,H-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "塩化ビニルやフッ化ビニルのハロゲンを臭素に同価置換した化合物だ。難燃性ポリマーの共重合モノマーや有機合成におけるビニル基導入ビルディングブロックとして利用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.66, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.66, y: 0.0, z: 0.0 },
+        { type: "Br", x: 1.45, y: 1.48, z: 0.0 },
+        { type: "H", x: 1.26, y: -0.92, z: 0.0 },
+        { type: "H", x: -1.22, y: 0.93, z: 0.0 },
+        { type: "H", x: -1.22, y: -0.93, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 1, to: 3, order: 1 },
+        { from: 0, to: 4, order: 1 },
+        { from: 0, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "LiCN",
+    formula: "LiCN",
+    name: "シアン化リチウム (Lithium Cyanide)",
+    geometry: "直線構造 (C∞v対称)",
+    signature: "C(Li-1,N-3)|Li(C-1)|N(C-3)",
+    desc: "シアン化ナトリウム（NaCN）やシアン化カリウム（KCN）の1価金属をリチウムに同価置換したシアン化物だ。非水溶媒中でのシアノ化反応や有機合成試薬として用いられる。",
+    model3D: {
+      atoms: [
+        { type: "Li", x: -1.68, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.25, y: 0.0, z: 0.0 },
+        { type: "N", x: 1.41, y: 0.0, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "LiHCO3",
+    formula: "LiHCO3",
+    name: "炭酸水素リチウム (Lithium Bicarbonate)",
+    geometry: "平面炭酸水素骨格",
+    signature: "C(O-1,O-1,O-2)|H(O-1)|Li(O-1)|O(C-1,H-1)|O(C-1,Li-1)|O(C-2)",
+    desc: "炭酸水素ナトリウム（重曹、NaHCO3）のNaをLiに同価置換した炭酸水素塩だ。水溶液中で存在し、リチウム化合物の精製や炭酸塩合成の文脈で扱われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.15, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.38, z: 0.0 },
+        { type: "O", x: -1.18, y: -0.55, z: 0.0 },
+        { type: "O", x: 1.18, y: -0.55, z: 0.0 },
+        { type: "Li", x: -2.48, y: 0.05, z: 0.0 },
+        { type: "H", x: 1.96, y: -0.02, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 1 },
+        { from: 3, to: 5, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "LiSCN",
+    formula: "LiSCN",
+    name: "チオシアン酸リチウム (Lithium Thiocyanate)",
+    geometry: "屈曲チオシアナト塩構造",
+    signature: "C(N-3,S-1)|Li(S-1)|N(C-3)|S(C-1,Li-1)",
+    desc: "チオシアン酸ナトリウムやカリウムの1価金属をLiに同価置換した塩だ。高いイオン伝導性や溶解性を示すため、リチウムイオン電池の電解液添加剤や色素増感太陽電池の電解質成分として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Li", x: -2.18, y: -0.58, z: 0.0 },
+        { type: "S", x: -0.88, y: 0.50, z: 0.0 },
+        { type: "C", x: 0.75, y: 0.15, z: 0.0 },
+        { type: "N", x: 1.92, y: -0.12, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "COCl2",
+    formula: "COCl2",
+    name: "ホスゲン / 塩化カルボニル (Phosgene)",
+    geometry: "平面三角形カルボニル構造 (C2v対称)",
+    signature: "C(Cl-1,Cl-1,O-2)|Cl(C-1)|Cl(C-1)|O(C-2)",
+    desc: "フッ化カルボニル（COF2）のフッ素を塩素に同価置換した重要な工業化学原料だ。ポリカーボネート樹脂やポリウレタン原料のイソシアネートを製造する際の基幹中間体である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.12, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.32, z: 0.0 },
+        { type: "Cl", x: -1.42, y: -0.68, z: 0.0 },
+        { type: "Cl", x: 1.42, y: -0.68, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "CSCl2",
+    formula: "CSCl2",
+    name: "チオホスゲン (Thiophosgene)",
+    geometry: "平面三角形チオカルボニル構造 (C2v対称)",
+    signature: "C(Cl-1,Cl-1,S-2)|Cl(C-1)|Cl(C-1)|S(C-2)",
+    desc: "ホスゲン（COCl2）の酸素を硫黄に同価置換した赤色の液体だ。有機合成でチオカルボニル基やイソチオシアナト基を導入する際の反応性の高い試薬として使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.12, z: 0.0 },
+        { type: "S", x: 0.0, y: 1.72, z: 0.0 },
+        { type: "Cl", x: -1.42, y: -0.68, z: 0.0 },
+        { type: "Cl", x: 1.42, y: -0.68, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "NaOCN",
+    formula: "NaOCN",
+    name: "シアン酸ナトリウム (Sodium Cyanate)",
+    geometry: "屈曲シアナト塩構造",
+    signature: "C(N-3,O-1)|N(C-3)|Na(O-1)|O(C-1,Na-1)",
+    desc: "シアン酸銀（AgOCN）のAgをNaに同価置換した白色結晶だ。有機合成におけるイソシアネート類や尿素誘導体の合成原料、あるいは金属熱処理塩の成分として利用される。",
+    model3D: {
+      atoms: [
+        { type: "Na", x: -2.15, y: -0.52, z: 0.0 },
+        { type: "O", x: -0.82, y: 0.45, z: 0.0 },
+        { type: "C", x: 0.52, y: 0.12, z: 0.0 },
+        { type: "N", x: 1.68, y: -0.14, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 3 }
+      ]
+    }
+  },
+  {
+    id: "KOCN",
+    formula: "KOCN",
+    name: "シアン酸カリウム (Potassium Cyanate)",
+    geometry: "屈曲シアナト塩構造",
+    signature: "C(N-3,O-1)|K(O-1)|N(C-3)|O(C-1,K-1)",
+    desc: "シアン酸ナトリウムやシアン酸銀の1価金属をKに同価置換した化合物だ。1828年にフリードリヒ・ウェーラーがこれを用いて無機物から尿素を合成し、近代有機化学の幕を開いた歴史的物質でもある。",
+    model3D: {
+      atoms: [
+        { type: "K", x: -2.35, y: -0.52, z: 0.0 },
+        { type: "O", x: -0.85, y: 0.45, z: 0.0 },
+        { type: "C", x: 0.52, y: 0.12, z: 0.0 },
+        { type: "N", x: 1.68, y: -0.14, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 3 }
+      ]
+    }
+  },
+{
+    id: "C12H9N_CARBAZOLE",
+    formula: "C12H9N",
+    name: "カルバゾール (Carbazole)",
+    geometry: "平面三環式含窒素芳香族骨格 (C2v対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,N-1)|C(C-1,C-2,N-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(N-1)|N(C-1,C-1,H-1)",
+    desc: "2つのベンゼン環が中央のピロール環を挟んで縮合した三環式複素環化合物だ。高い正孔輸送性と発光効率を持ち、有機ELディスプレイ（OLED）のホスト材料や機能性色素の基幹骨格として活躍する。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.96, y: -1.22, z: 0.0 },
+        { type: "C", x: -3.18, y: -0.54, z: 0.0 },
+        { type: "C", x: -3.22, y: 0.86, z: 0.0 },
+        { type: "C", x: -2.04, y: 1.58, z: 0.0 },
+        { type: "C", x: -0.82, y: 0.88, z: 0.0 },
+        { type: "C", x: -0.74, y: -0.52, z: 0.0 },
+        { type: "C", x: 0.74, y: -0.52, z: 0.0 },
+        { type: "C", x: 1.96, y: -1.22, z: 0.0 },
+        { type: "C", x: 3.18, y: -0.54, z: 0.0 },
+        { type: "C", x: 3.22, y: 0.86, z: 0.0 },
+        { type: "C", x: 2.04, y: 1.58, z: 0.0 },
+        { type: "C", x: 0.82, y: 0.88, z: 0.0 },
+        { type: "N", x: 0.0, y: 1.72, z: 0.0 },
+        { type: "H", x: -1.94, y: -2.30, z: 0.0 },
+        { type: "H", x: -4.11, y: -1.09, z: 0.0 },
+        { type: "H", x: -4.18, y: 1.37, z: 0.0 },
+        { type: "H", x: -2.06, y: 2.66, z: 0.0 },
+        { type: "H", x: 1.94, y: -2.30, z: 0.0 },
+        { type: "H", x: 4.11, y: -1.09, z: 0.0 },
+        { type: "H", x: 4.18, y: 1.37, z: 0.0 },
+        { type: "H", x: 2.06, y: 2.66, z: 0.0 },
+        { type: "H", x: 0.0, y: 2.74, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 2 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 2 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 2 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 10, to: 11, order: 1 },
+        { from: 11, to: 6, order: 2 },
+        { from: 4, to: 12, order: 1 },
+        { from: 11, to: 12, order: 1 },
+        { from: 0, to: 13, order: 1 },
+        { from: 1, to: 14, order: 1 },
+        { from: 2, to: 15, order: 1 },
+        { from: 3, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 },
+        { from: 9, to: 19, order: 1 },
+        { from: 10, to: 20, order: 1 },
+        { from: 12, to: 21, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C12H8O_DIBENZOFURAN",
+    formula: "C12H8O",
+    name: "ジベンゾフラン (Dibenzofuran)",
+    geometry: "平面三環式含酸素芳香族骨格 (C2v対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|C(C-1,C-2,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,C-1)",
+    desc: "フラン環の両側にベンゼン環が縮合した剛直な平面分子だ。熱安定性が高く、有機半導体や熱媒体、医薬品合成の中間体骨格として知られる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.96, y: -1.22, z: 0.0 },
+        { type: "C", x: -3.18, y: -0.54, z: 0.0 },
+        { type: "C", x: -3.22, y: 0.86, z: 0.0 },
+        { type: "C", x: -2.04, y: 1.58, z: 0.0 },
+        { type: "C", x: -0.82, y: 0.88, z: 0.0 },
+        { type: "C", x: -0.74, y: -0.52, z: 0.0 },
+        { type: "C", x: 0.74, y: -0.52, z: 0.0 },
+        { type: "C", x: 1.96, y: -1.22, z: 0.0 },
+        { type: "C", x: 3.18, y: -0.54, z: 0.0 },
+        { type: "C", x: 3.22, y: 0.86, z: 0.0 },
+        { type: "C", x: 2.04, y: 1.58, z: 0.0 },
+        { type: "C", x: 0.82, y: 0.88, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.70, z: 0.0 },
+        { type: "H", x: -1.94, y: -2.30, z: 0.0 },
+        { type: "H", x: -4.11, y: -1.09, z: 0.0 },
+        { type: "H", x: -4.18, y: 1.37, z: 0.0 },
+        { type: "H", x: -2.06, y: 2.66, z: 0.0 },
+        { type: "H", x: 1.94, y: -2.30, z: 0.0 },
+        { type: "H", x: 4.11, y: -1.09, z: 0.0 },
+        { type: "H", x: 4.18, y: 1.37, z: 0.0 },
+        { type: "H", x: 2.06, y: 2.66, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 2 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 2 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 2 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 10, to: 11, order: 1 },
+        { from: 11, to: 6, order: 2 },
+        { from: 4, to: 12, order: 1 },
+        { from: 11, to: 12, order: 1 },
+        { from: 0, to: 13, order: 1 },
+        { from: 1, to: 14, order: 1 },
+        { from: 2, to: 15, order: 1 },
+        { from: 3, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 },
+        { from: 9, to: 19, order: 1 },
+        { from: 10, to: 20, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C12H8S_DIBENZOTHIOPHENE",
+    formula: "C12H8S",
+    name: "ジベンゾチオフェン (Dibenzothiophene)",
+    geometry: "平面三環式含硫黄芳香族骨格 (C2v対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,S-1)|C(C-1,C-2,S-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|S(C-1,C-1)",
+    desc: "ジベンゾフランの酸素を硫黄に同価置換した三環式含硫黄芳香族だ。原油の重質留分に含まれる代表的な難脱硫性硫黄化合物であり、石油精製触媒研究のモデル分子として極めて重要である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.96, y: -1.24, z: 0.0 },
+        { type: "C", x: -3.20, y: -0.56, z: 0.0 },
+        { type: "C", x: -3.24, y: 0.84, z: 0.0 },
+        { type: "C", x: -2.06, y: 1.56, z: 0.0 },
+        { type: "C", x: -0.84, y: 0.86, z: 0.0 },
+        { type: "C", x: -0.74, y: -0.54, z: 0.0 },
+        { type: "C", x: 0.74, y: -0.54, z: 0.0 },
+        { type: "C", x: 1.96, y: -1.24, z: 0.0 },
+        { type: "C", x: 3.20, y: -0.56, z: 0.0 },
+        { type: "C", x: 3.24, y: 0.84, z: 0.0 },
+        { type: "C", x: 2.06, y: 1.56, z: 0.0 },
+        { type: "C", x: 0.84, y: 0.86, z: 0.0 },
+        { type: "S", x: 0.0, y: 1.96, z: 0.0 },
+        { type: "H", x: -1.94, y: -2.32, z: 0.0 },
+        { type: "H", x: -4.13, y: -1.11, z: 0.0 },
+        { type: "H", x: -4.20, y: 1.35, z: 0.0 },
+        { type: "H", x: -2.08, y: 2.64, z: 0.0 },
+        { type: "H", x: 1.94, y: -2.32, z: 0.0 },
+        { type: "H", x: 4.13, y: -1.11, z: 0.0 },
+        { type: "H", x: 4.20, y: 1.35, z: 0.0 },
+        { type: "H", x: 2.08, y: 2.64, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 2 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 2 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 2 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 10, to: 11, order: 1 },
+        { from: 11, to: 6, order: 2 },
+        { from: 4, to: 12, order: 1 },
+        { from: 11, to: 12, order: 1 },
+        { from: 0, to: 13, order: 1 },
+        { from: 1, to: 14, order: 1 },
+        { from: 2, to: 15, order: 1 },
+        { from: 3, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 },
+        { from: 9, to: 19, order: 1 },
+        { from: 10, to: 20, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C13H10_FLUORENE",
+    formula: "C13H10",
+    name: "フルオレン (Fluorene)",
+    geometry: "平面三環式炭化水素骨格 (C2v対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,H-1,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "紫外線を当てると鮮やかな紫色の蛍光（Fluorescence）を放つことから名付けられた三環式炭化水素だ。ポリフルオレン系青色発光ポリマーやペプチド合成の保護基（Fmoc基）の母体として広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.96, y: -1.22, z: 0.0 },
+        { type: "C", x: -3.18, y: -0.54, z: 0.0 },
+        { type: "C", x: -3.22, y: 0.86, z: 0.0 },
+        { type: "C", x: -2.04, y: 1.58, z: 0.0 },
+        { type: "C", x: -0.82, y: 0.88, z: 0.0 },
+        { type: "C", x: -0.74, y: -0.52, z: 0.0 },
+        { type: "C", x: 0.74, y: -0.52, z: 0.0 },
+        { type: "C", x: 1.96, y: -1.22, z: 0.0 },
+        { type: "C", x: 3.18, y: -0.54, z: 0.0 },
+        { type: "C", x: 3.22, y: 0.86, z: 0.0 },
+        { type: "C", x: 2.04, y: 1.58, z: 0.0 },
+        { type: "C", x: 0.82, y: 0.88, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.82, z: 0.0 },
+        { type: "H", x: -1.94, y: -2.30, z: 0.0 },
+        { type: "H", x: -4.11, y: -1.09, z: 0.0 },
+        { type: "H", x: -4.18, y: 1.37, z: 0.0 },
+        { type: "H", x: -2.06, y: 2.66, z: 0.0 },
+        { type: "H", x: 1.94, y: -2.30, z: 0.0 },
+        { type: "H", x: 4.11, y: -1.09, z: 0.0 },
+        { type: "H", x: 4.18, y: 1.37, z: 0.0 },
+        { type: "H", x: 2.06, y: 2.66, z: 0.0 },
+        { type: "H", x: 0.0, y: 2.45, z: 0.89 },
+        { type: "H", x: 0.0, y: 2.45, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 2 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 2 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 2 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 10, to: 11, order: 1 },
+        { from: 11, to: 6, order: 2 },
+        { from: 4, to: 12, order: 1 },
+        { from: 11, to: 12, order: 1 },
+        { from: 0, to: 13, order: 1 },
+        { from: 1, to: 14, order: 1 },
+        { from: 2, to: 15, order: 1 },
+        { from: 3, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 },
+        { from: 9, to: 19, order: 1 },
+        { from: 10, to: 20, order: 1 },
+        { from: 12, to: 21, order: 1 },
+        { from: 12, to: 22, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C13H8O_FLUORENONE",
+    formula: "C13H8O",
+    name: "フルオレノン (9-Fluorenone)",
+    geometry: "平面三環式ケトン骨格 (C2v対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,O-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-2)",
+    desc: "フルオレンの9位メチレン基が酸化されてケトンになった鮮やかな黄色の結晶性芳香族だ。抗マラリア薬などの医薬中間体や高屈折率光学樹脂の原料モノマーとして工業的に重要である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.96, y: -1.22, z: 0.0 },
+        { type: "C", x: -3.18, y: -0.54, z: 0.0 },
+        { type: "C", x: -3.22, y: 0.86, z: 0.0 },
+        { type: "C", x: -2.04, y: 1.58, z: 0.0 },
+        { type: "C", x: -0.82, y: 0.88, z: 0.0 },
+        { type: "C", x: -0.74, y: -0.52, z: 0.0 },
+        { type: "C", x: 0.74, y: -0.52, z: 0.0 },
+        { type: "C", x: 1.96, y: -1.22, z: 0.0 },
+        { type: "C", x: 3.18, y: -0.54, z: 0.0 },
+        { type: "C", x: 3.22, y: 0.86, z: 0.0 },
+        { type: "C", x: 2.04, y: 1.58, z: 0.0 },
+        { type: "C", x: 0.82, y: 0.88, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.78, z: 0.0 },
+        { type: "H", x: -1.94, y: -2.30, z: 0.0 },
+        { type: "H", x: -4.11, y: -1.09, z: 0.0 },
+        { type: "H", x: -4.18, y: 1.37, z: 0.0 },
+        { type: "H", x: -2.06, y: 2.66, z: 0.0 },
+        { type: "H", x: 1.94, y: -2.30, z: 0.0 },
+        { type: "H", x: 4.11, y: -1.09, z: 0.0 },
+        { type: "H", x: 4.18, y: 1.37, z: 0.0 },
+        { type: "H", x: 2.06, y: 2.66, z: 0.0 },
+        { type: "O", x: 0.0, y: 3.00, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 2 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 0, order: 2 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 2 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 10, to: 11, order: 1 },
+        { from: 11, to: 6, order: 2 },
+        { from: 4, to: 12, order: 1 },
+        { from: 11, to: 12, order: 1 },
+        { from: 0, to: 13, order: 1 },
+        { from: 1, to: 14, order: 1 },
+        { from: 2, to: 15, order: 1 },
+        { from: 3, to: 16, order: 1 },
+        { from: 7, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 },
+        { from: 9, to: 19, order: 1 },
+        { from: 10, to: 20, order: 1 },
+        { from: 12, to: 21, order: 2 }
+      ]
+    }
+  },
+  {
+    id: "C13H9N_ACRIDINE",
+    formula: "C13H9N",
+    name: "アクリジン (Acridine)",
+    geometry: "平面三環式アザ芳香族骨格 (C2v対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,N-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,N-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|N(C-1,C-2)",
+    desc: "アントラセンの中央環のCH基を窒素原子に置き換えた三環式複素環化合物だ。DNAの塩基対の間に潜り込むインターカレーター（アクリジンオレンジ等）や蛍光標識色素の親骨格として分子生物学で多用される。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.42, y: -1.40, z: 0.0 },
+        { type: "C", x: -3.63, y: -0.70, z: 0.0 },
+        { type: "C", x: -3.63, y: 0.70, z: 0.0 },
+        { type: "C", x: -2.42, y: 1.40, z: 0.0 },
+        { type: "C", x: -1.21, y: 0.70, z: 0.0 },
+        { type: "C", x: -1.21, y: -0.70, z: 0.0 },
+        { type: "C", x: 1.21, y: -0.70, z: 0.0 },
+        { type: "C", x: 2.42, y: -1.40, z: 0.0 },
+        { type: "C", x: 3.63, y: -0.70, z: 0.0 },
+        { type: "C", x: 3.63, y: 0.70, z: 0.0 },
+        { type: "C", x: 2.42, y: 1.40, z: 0.0 },
+        { type: "C", x: 1.21, y: 0.70, z: 0.0 },
+        { type: "N", x: 0.0, y: 1.38, z: 0.0 },
+        { type: "C", x: 0.0, y: -1.40, z: 0.0 },
+        { type: "H", x: -2.42, y: -2.48, z: 0.0 },
+        { type: "H", x: -4.57, y: -1.24, z: 0.0 },
+        { type: "H", x: -4.57, y: 1.24, z: 0.0 },
+        { type: "H", x: -2.42, y: 2.48, z: 0.0 },
+        { type: "H", x: 2.42, y: -2.48, z: 0.0 },
+        { type: "H", x: 4.57, y: -1.24, z: 0.0 },
+        { type: "H", x: 4.57, y: 1.24, z: 0.0 },
+        { type: "H", x: 2.42, y: 2.48, z: 0.0 },
+        { type: "H", x: 0.0, y: -2.48, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 12, to: 11, order: 2 },
+        { from: 11, to: 6, order: 1 },
+        { from: 6, to: 13, order: 2 },
+        { from: 13, to: 5, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 2 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 10, to: 11, order: 1 },
+        { from: 0, to: 14, order: 1 },
+        { from: 1, to: 15, order: 1 },
+        { from: 2, to: 16, order: 1 },
+        { from: 3, to: 17, order: 1 },
+        { from: 7, to: 18, order: 1 },
+        { from: 8, to: 19, order: 1 },
+        { from: 9, to: 20, order: 1 },
+        { from: 10, to: 21, order: 1 },
+        { from: 13, to: 22, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C12H8N2_PHENAZINE",
+    formula: "C12H8N2",
+    name: "フェナジン (Phenazine)",
+    geometry: "平面三環式ジアザ芳香族骨格 (D2h対称)",
+    signature: "C(C-1,C-1,N-2)|C(C-1,C-1,N-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,N-1)|C(C-1,C-2,N-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|N(C-1,C-2)|N(C-1,C-2)",
+    desc: "アントラセンの中央環の2つのCH基をともに窒素原子へ置き換えた完全対称の三環式分子だ。緑膿菌が産生する青緑色色素ピオシアニンの母体であり、レドックスフロー電池の有機活物質としても注目されている。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.42, y: -1.40, z: 0.0 },
+        { type: "C", x: -3.63, y: -0.70, z: 0.0 },
+        { type: "C", x: -3.63, y: 0.70, z: 0.0 },
+        { type: "C", x: -2.42, y: 1.40, z: 0.0 },
+        { type: "C", x: -1.21, y: 0.70, z: 0.0 },
+        { type: "C", x: -1.21, y: -0.70, z: 0.0 },
+        { type: "C", x: 1.21, y: -0.70, z: 0.0 },
+        { type: "C", x: 2.42, y: -1.40, z: 0.0 },
+        { type: "C", x: 3.63, y: -0.70, z: 0.0 },
+        { type: "C", x: 3.63, y: 0.70, z: 0.0 },
+        { type: "C", x: 2.42, y: 1.40, z: 0.0 },
+        { type: "C", x: 1.21, y: 0.70, z: 0.0 },
+        { type: "N", x: 0.0, y: 1.38, z: 0.0 },
+        { type: "N", x: 0.0, y: -1.38, z: 0.0 },
+        { type: "H", x: -2.42, y: -2.48, z: 0.0 },
+        { type: "H", x: -4.57, y: -1.24, z: 0.0 },
+        { type: "H", x: -4.57, y: 1.24, z: 0.0 },
+        { type: "H", x: -2.42, y: 2.48, z: 0.0 },
+        { type: "H", x: 2.42, y: -2.48, z: 0.0 },
+        { type: "H", x: 4.57, y: -1.24, z: 0.0 },
+        { type: "H", x: 4.57, y: 1.24, z: 0.0 },
+        { type: "H", x: 2.42, y: 2.48, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 12, to: 11, order: 2 },
+        { from: 11, to: 6, order: 1 },
+        { from: 6, to: 13, order: 2 },
+        { from: 13, to: 5, order: 1 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 2 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 10, to: 11, order: 1 },
+        { from: 0, to: 14, order: 1 },
+        { from: 1, to: 15, order: 1 },
+        { from: 2, to: 16, order: 1 },
+        { from: 3, to: 17, order: 1 },
+        { from: 7, to: 18, order: 1 },
+        { from: 8, to: 19, order: 1 },
+        { from: 9, to: 20, order: 1 },
+        { from: 10, to: 21, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C14H8O2_ANTHRAQUINONE",
+    formula: "C14H8O2",
+    name: "アントラキノン (Anthraquinone)",
+    geometry: "平面三環式キノン骨格 (D2h対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,O-2)|C(C-1,C-1,O-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-2)|O(C-2)",
+    desc: "アリザリンなど数多くの高級染料の親骨格をなす三環式キノン化合物だ。工業的には世界中で消費される過酸化水素（H2O2）を大量生産するアントラキノン法の循環触媒として不可欠な存在である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.44, y: -1.40, z: 0.0 },
+        { type: "C", x: -3.65, y: -0.70, z: 0.0 },
+        { type: "C", x: -3.65, y: 0.70, z: 0.0 },
+        { type: "C", x: -2.44, y: 1.40, z: 0.0 },
+        { type: "C", x: -1.23, y: 0.70, z: 0.0 },
+        { type: "C", x: -1.23, y: -0.70, z: 0.0 },
+        { type: "C", x: 1.23, y: -0.70, z: 0.0 },
+        { type: "C", x: 2.44, y: -1.40, z: 0.0 },
+        { type: "C", x: 3.65, y: -0.70, z: 0.0 },
+        { type: "C", x: 3.65, y: 0.70, z: 0.0 },
+        { type: "C", x: 2.44, y: 1.40, z: 0.0 },
+        { type: "C", x: 1.23, y: 0.70, z: 0.0 },
+        { type: "C", x: 0.0, y: 1.44, z: 0.0 },
+        { type: "C", x: 0.0, y: -1.44, z: 0.0 },
+        { type: "O", x: 0.0, y: 2.66, z: 0.0 },
+        { type: "O", x: 0.0, y: -2.66, z: 0.0 },
+        { type: "H", x: -2.44, y: -2.48, z: 0.0 },
+        { type: "H", x: -4.59, y: -1.24, z: 0.0 },
+        { type: "H", x: -4.59, y: 1.24, z: 0.0 },
+        { type: "H", x: -2.44, y: 2.48, z: 0.0 },
+        { type: "H", x: 2.44, y: -2.48, z: 0.0 },
+        { type: "H", x: 4.59, y: -1.24, z: 0.0 },
+        { type: "H", x: 4.59, y: 1.24, z: 0.0 },
+        { type: "H", x: 2.44, y: 2.48, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 6, to: 7, order: 2 },
+        { from: 7, to: 8, order: 1 },
+        { from: 8, to: 9, order: 2 },
+        { from: 9, to: 10, order: 1 },
+        { from: 10, to: 11, order: 2 },
+        { from: 11, to: 6, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 12, to: 11, order: 1 },
+        { from: 12, to: 14, order: 2 },
+        { from: 5, to: 13, order: 1 },
+        { from: 13, to: 6, order: 1 },
+        { from: 13, to: 15, order: 2 },
+        { from: 0, to: 16, order: 1 },
+        { from: 1, to: 17, order: 1 },
+        { from: 2, to: 18, order: 1 },
+        { from: 3, to: 19, order: 1 },
+        { from: 7, to: 20, order: 1 },
+        { from: 8, to: 21, order: 1 },
+        { from: 9, to: 22, order: 1 },
+        { from: 10, to: 23, order: 1 }
+      ]
+    }
+  },
+
+{
+    id: "C13H10O_BENZOPHENONE",
+    formula: "C13H10O",
+    name: "ベンゾフェノン (Benzophenone)",
+    geometry: "ねじれ二環式芳香族ケトン骨格 (C2対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,O-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-2)",
+    desc: "カルボニル基の両側に2つのフェニル基がプロペラ状にねじれて結合した芳香族ケトンだ。紫外線を効率よく吸収するため、日焼け止めやプラスチックの耐候性向上剤、光重合開始剤として広く使われる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 0.0, y: 0.35, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.58, z: 0.0 },
+        { type: "C", x: -1.32, y: -0.35, z: 0.0 },
+        { type: "C", x: -1.52, y: -1.65, z: 0.48 },
+        { type: "C", x: -2.78, y: -2.24, z: 0.48 },
+        { type: "C", x: -3.86, y: -1.54, z: 0.0 },
+        { type: "C", x: -3.66, y: -0.24, z: -0.48 },
+        { type: "C", x: -2.40, y: 0.35, z: -0.48 },
+        { type: "C", x: 1.32, y: -0.35, z: 0.0 },
+        { type: "C", x: 1.52, y: -1.65, z: -0.48 },
+        { type: "C", x: 2.78, y: -2.24, z: -0.48 },
+        { type: "C", x: 3.86, y: -1.54, z: 0.0 },
+        { type: "C", x: 3.66, y: -0.24, z: 0.48 },
+        { type: "C", x: 2.40, y: 0.35, z: 0.48 },
+        { type: "H", x: -0.68, y: -2.20, z: 0.85 },
+        { type: "H", x: -2.92, y: -3.25, z: 0.85 },
+        { type: "H", x: -4.84, y: -2.00, z: 0.0 },
+        { type: "H", x: -4.49, y: 0.31, z: -0.85 },
+        { type: "H", x: -2.25, y: 1.36, z: -0.85 },
+        { type: "H", x: 0.68, y: -2.20, z: -0.85 },
+        { type: "H", x: 2.92, y: -3.25, z: -0.85 },
+        { type: "H", x: 4.84, y: -2.00, z: 0.0 },
+        { type: "H", x: 4.49, y: 0.31, z: 0.85 },
+        { type: "H", x: 2.25, y: 1.36, z: 0.85 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 8, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 2 },
+        { from: 7, to: 2, order: 1 },
+        { from: 8, to: 9, order: 2 },
+        { from: 9, to: 10, order: 1 },
+        { from: 10, to: 11, order: 2 },
+        { from: 11, to: 12, order: 1 },
+        { from: 12, to: 13, order: 2 },
+        { from: 13, to: 8, order: 1 },
+        { from: 3, to: 14, order: 1 },
+        { from: 4, to: 15, order: 1 },
+        { from: 5, to: 16, order: 1 },
+        { from: 6, to: 17, order: 1 },
+        { from: 7, to: 18, order: 1 },
+        { from: 9, to: 19, order: 1 },
+        { from: 10, to: 20, order: 1 },
+        { from: 11, to: 21, order: 1 },
+        { from: 12, to: 22, order: 1 },
+        { from: 13, to: 23, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C14H12_STILBENE",
+    formula: "C14H12",
+    name: "トランス-スチルベン (trans-Stilbene)",
+    geometry: "平面共役ジアリールエテン骨格 (C2h対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "2つのベンゼン環がエチレン二重結合でトランス型に連結された共役炭化水素だ。光照射によってシス体とトランス体の間で構造が切り替わる光異性化現象の代表モデルであり、蛍光増白剤や色素レーザーの母体となる。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.66, y: -0.18, z: 0.0 },
+        { type: "C", x: 0.66, y: 0.18, z: 0.0 },
+        { type: "C", x: -1.82, y: 0.72, z: 0.0 },
+        { type: "C", x: -1.66, y: 2.11, z: 0.0 },
+        { type: "C", x: -2.78, y: 2.94, z: 0.0 },
+        { type: "C", x: -4.06, y: 2.38, z: 0.0 },
+        { type: "C", x: -4.22, y: 0.99, z: 0.0 },
+        { type: "C", x: -3.10, y: 0.16, z: 0.0 },
+        { type: "C", x: 1.82, y: -0.72, z: 0.0 },
+        { type: "C", x: 1.66, y: -2.11, z: 0.0 },
+        { type: "C", x: 2.78, y: -2.94, z: 0.0 },
+        { type: "C", x: 4.06, y: -2.38, z: 0.0 },
+        { type: "C", x: 4.22, y: -0.99, z: 0.0 },
+        { type: "C", x: 3.10, y: -0.16, z: 0.0 },
+        { type: "H", x: -0.84, y: -1.25, z: 0.0 },
+        { type: "H", x: 0.84, y: 1.25, z: 0.0 },
+        { type: "H", x: -0.66, y: 2.54, z: 0.0 },
+        { type: "H", x: -2.65, y: 4.01, z: 0.0 },
+        { type: "H", x: -4.93, y: 3.02, z: 0.0 },
+        { type: "H", x: -5.21, y: 0.56, z: 0.0 },
+        { type: "H", x: -3.23, y: -0.91, z: 0.0 },
+        { type: "H", x: 0.66, y: -2.54, z: 0.0 },
+        { type: "H", x: 2.65, y: -4.01, z: 0.0 },
+        { type: "H", x: 4.93, y: -3.02, z: 0.0 },
+        { type: "H", x: 5.21, y: -0.56, z: 0.0 },
+        { type: "H", x: 3.23, y: 0.91, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 1, to: 8, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 6, order: 1 },
+        { from: 6, to: 7, order: 2 },
+        { from: 7, to: 2, order: 1 },
+        { from: 8, to: 9, order: 2 },
+        { from: 9, to: 10, order: 1 },
+        { from: 10, to: 11, order: 2 },
+        { from: 11, to: 12, order: 1 },
+        { from: 12, to: 13, order: 2 },
+        { from: 13, to: 8, order: 1 },
+        { from: 0, to: 14, order: 1 },
+        { from: 1, to: 15, order: 1 },
+        { from: 3, to: 16, order: 1 },
+        { from: 4, to: 17, order: 1 },
+        { from: 5, to: 18, order: 1 },
+        { from: 6, to: 19, order: 1 },
+        { from: 7, to: 20, order: 1 },
+        { from: 9, to: 21, order: 1 },
+        { from: 10, to: 22, order: 1 },
+        { from: 11, to: 23, order: 1 },
+        { from: 12, to: 24, order: 1 },
+        { from: 13, to: 25, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C12H10O_DIPHENYLETHER",
+    formula: "C12H10O",
+    name: "ジフェニルエーテル (Diphenyl Ether)",
+    geometry: "屈曲ねじれ芳香族エーテル骨格 (C2対称)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,O-1)|C(C-1,C-2,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|O(C-1,C-1)",
+    desc: "酸素原子の両側にフェニル基が結合した芳香族エーテルだ。ゼラニウムやバラに似た香気を持つため石鹸香料に用いられるほか、ビフェニルとの共融混合物は工業用高温熱媒体として有名である。",
+    model3D: {
+      atoms: [
+        { type: "O", x: 0.0, y: 0.65, z: 0.0 },
+        { type: "C", x: -1.22, y: -0.05, z: 0.0 },
+        { type: "C", x: -1.46, y: -1.34, z: 0.48 },
+        { type: "C", x: -2.72, y: -1.94, z: 0.48 },
+        { type: "C", x: -3.76, y: -1.25, z: 0.0 },
+        { type: "C", x: -3.52, y: 0.04, z: -0.48 },
+        { type: "C", x: -2.26, y: 0.64, z: -0.48 },
+        { type: "C", x: 1.22, y: -0.05, z: 0.0 },
+        { type: "C", x: 1.46, y: -1.34, z: -0.48 },
+        { type: "C", x: 2.72, y: -1.94, z: -0.48 },
+        { type: "C", x: 3.76, y: -1.25, z: 0.0 },
+        { type: "C", x: 3.52, y: 0.04, z: 0.48 },
+        { type: "C", x: 2.26, y: 0.64, z: 0.48 },
+        { type: "H", x: -0.65, y: -1.88, z: 0.85 },
+        { type: "H", x: -2.90, y: -2.94, z: 0.85 },
+        { type: "H", x: -4.74, y: -1.72, z: 0.0 },
+        { type: "H", x: -4.33, y: 0.58, z: -0.85 },
+        { type: "H", x: -2.08, y: 1.64, z: -0.85 },
+        { type: "H", x: 0.65, y: -1.88, z: -0.85 },
+        { type: "H", x: 2.90, y: -2.94, z: -0.85 },
+        { type: "H", x: 4.74, y: -1.72, z: 0.0 },
+        { type: "H", x: 4.33, y: 0.58, z: 0.85 },
+        { type: "H", x: 2.08, y: 1.64, z: 0.85 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 0, to: 7, order: 1 },
+        { from: 1, to: 2, order: 2 },
+        { from: 2, to: 3, order: 1 },
+        { from: 3, to: 4, order: 2 },
+        { from: 4, to: 5, order: 1 },
+        { from: 5, to: 6, order: 2 },
+        { from: 6, to: 1, order: 1 },
+        { from: 7, to: 8, order: 2 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 10, to: 11, order: 1 },
+        { from: 11, to: 12, order: 2 },
+        { from: 12, to: 7, order: 1 },
+        { from: 2, to: 13, order: 1 },
+        { from: 3, to: 14, order: 1 },
+        { from: 4, to: 15, order: 1 },
+        { from: 5, to: 16, order: 1 },
+        { from: 6, to: 17, order: 1 },
+        { from: 8, to: 18, order: 1 },
+        { from: 9, to: 19, order: 1 },
+        { from: 10, to: 20, order: 1 },
+        { from: 11, to: 21, order: 1 },
+        { from: 12, to: 22, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C16H10N2O2_INDIGO",
+    formula: "C16H10N2O2",
+    name: "インジゴ / 藍色素 (Indigo)",
+    geometry: "点対称平面四環式共役色素骨格 (C2h対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,O-2)|C(C-1,C-1,O-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,N-1)|C(C-1,C-2,N-1)|C(C-1,C-2,N-1)|C(C-1,C-2,N-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(N-1)|H(N-1)|N(C-1,C-1,H-1)|N(C-1,C-1,H-1)|O(C-2)|O(C-2)",
+    desc: "ジーンズや日本の伝統的な藍染めを彩る深い青色の有機色素だ。中央の二重結合を挟んで2つのインドキシル骨格が点対称に繋がり、分子内水素結合が鮮やかな青色と高い堅牢度を生み出している。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -0.68, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.68, y: 0.0, z: 0.0 },
+        { type: "C", x: -1.52, y: 1.22, z: 0.0 },
+        { type: "N", x: -1.56, y: -1.08, z: 0.0 },
+        { type: "O", x: -1.16, y: 2.38, z: 0.0 },
+        { type: "C", x: -2.90, y: 0.70, z: 0.0 },
+        { type: "C", x: -2.90, y: -0.70, z: 0.0 },
+        { type: "H", x: -1.25, y: -2.05, z: 0.0 },
+        { type: "C", x: -4.11, y: -1.40, z: 0.0 },
+        { type: "C", x: -5.32, y: -0.70, z: 0.0 },
+        { type: "C", x: -5.32, y: 0.70, z: 0.0 },
+        { type: "C", x: -4.11, y: 1.40, z: 0.0 },
+        { type: "H", x: -4.11, y: -2.48, z: 0.0 },
+        { type: "H", x: -6.26, y: -1.24, z: 0.0 },
+        { type: "H", x: -6.26, y: 1.24, z: 0.0 },
+        { type: "H", x: -4.11, y: 2.48, z: 0.0 },
+        { type: "C", x: 1.52, y: -1.22, z: 0.0 },
+        { type: "N", x: 1.56, y: 1.08, z: 0.0 },
+        { type: "O", x: 1.16, y: -2.38, z: 0.0 },
+        { type: "C", x: 2.90, y: -0.70, z: 0.0 },
+        { type: "C", x: 2.90, y: 0.70, z: 0.0 },
+        { type: "H", x: 1.25, y: 2.05, z: 0.0 },
+        { type: "C", x: 4.11, y: 1.40, z: 0.0 },
+        { type: "C", x: 5.32, y: 0.70, z: 0.0 },
+        { type: "C", x: 5.32, y: -0.70, z: 0.0 },
+        { type: "C", x: 4.11, y: -1.40, z: 0.0 },
+        { type: "H", x: 4.11, y: 2.48, z: 0.0 },
+        { type: "H", x: 6.26, y: 1.24, z: 0.0 },
+        { type: "H", x: 6.26, y: -1.24, z: 0.0 },
+        { type: "H", x: 4.11, y: -2.48, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 0, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 2, to: 4, order: 2 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 3, to: 7, order: 1 },
+        { from: 5, to: 6, order: 2 },
+        { from: 6, to: 8, order: 1 },
+        { from: 8, to: 9, order: 2 },
+        { from: 9, to: 10, order: 1 },
+        { from: 10, to: 11, order: 2 },
+        { from: 11, to: 5, order: 1 },
+        { from: 8, to: 12, order: 1 },
+        { from: 9, to: 13, order: 1 },
+        { from: 10, to: 14, order: 1 },
+        { from: 11, to: 15, order: 1 },
+        { from: 1, to: 16, order: 1 },
+        { from: 1, to: 17, order: 1 },
+        { from: 16, to: 18, order: 2 },
+        { from: 16, to: 19, order: 1 },
+        { from: 17, to: 20, order: 1 },
+        { from: 17, to: 21, order: 1 },
+        { from: 19, to: 20, order: 2 },
+        { from: 20, to: 22, order: 1 },
+        { from: 22, to: 23, order: 2 },
+        { from: 23, to: 24, order: 1 },
+        { from: 24, to: 25, order: 2 },
+        { from: 25, to: 19, order: 1 },
+        { from: 22, to: 26, order: 1 },
+        { from: 23, to: 27, order: 1 },
+        { from: 24, to: 28, order: 1 },
+        { from: 25, to: 29, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C24H12_CORONENE",
+    formula: "C24H12",
+    name: "コロネン / スーパーベンゼン (Coronene)",
+    geometry: "6回対称平面7環ナノグラフェン骨格 (D6h対称)",
+    signature: "C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-1,C-2)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)",
+    desc: "中心のベンゼン環を6つのベンゼン環が王冠（コロナ）のように取り囲む36原子の完全対称多環芳香族だ。グラフェンの最小円盤モデルであり、天然では希少な有機鉱物カルパティア石として産出する。",
+    model3D: {
+      atoms: [
+        { type: "C", x: 1.42, y: 0.0, z: 0.0 },
+        { type: "C", x: 0.71, y: 1.23, z: 0.0 },
+        { type: "C", x: -0.71, y: 1.23, z: 0.0 },
+        { type: "C", x: -1.42, y: 0.0, z: 0.0 },
+        { type: "C", x: -0.71, y: -1.23, z: 0.0 },
+        { type: "C", x: 0.71, y: -1.23, z: 0.0 },
+        { type: "C", x: 2.84, y: 0.0, z: 0.0 },
+        { type: "C", x: 3.55, y: 1.23, z: 0.0 },
+        { type: "C", x: 2.84, y: 2.46, z: 0.0 },
+        { type: "C", x: 1.42, y: 2.46, z: 0.0 },
+        { type: "C", x: 0.71, y: 3.69, z: 0.0 },
+        { type: "C", x: -0.71, y: 3.69, z: 0.0 },
+        { type: "C", x: -1.42, y: 2.46, z: 0.0 },
+        { type: "C", x: -2.84, y: 2.46, z: 0.0 },
+        { type: "C", x: -3.55, y: 1.23, z: 0.0 },
+        { type: "C", x: -2.84, y: 0.0, z: 0.0 },
+        { type: "C", x: -3.55, y: -1.23, z: 0.0 },
+        { type: "C", x: -2.84, y: -2.46, z: 0.0 },
+        { type: "C", x: -1.42, y: -2.46, z: 0.0 },
+        { type: "C", x: -0.71, y: -3.69, z: 0.0 },
+        { type: "C", x: 0.71, y: -3.69, z: 0.0 },
+        { type: "C", x: 1.42, y: -2.46, z: 0.0 },
+        { type: "C", x: 2.84, y: -2.46, z: 0.0 },
+        { type: "C", x: 3.55, y: -1.23, z: 0.0 },
+        { type: "H", x: 4.63, y: 1.23, z: 0.0 },
+        { type: "H", x: 3.38, y: 3.40, z: 0.0 },
+        { type: "H", x: 1.25, y: 4.63, z: 0.0 },
+        { type: "H", x: -1.25, y: 4.63, z: 0.0 },
+        { type: "H", x: -3.38, y: 3.40, z: 0.0 },
+        { type: "H", x: -4.63, y: 1.23, z: 0.0 },
+        { type: "H", x: -4.63, y: -1.23, z: 0.0 },
+        { type: "H", x: -3.38, y: -3.40, z: 0.0 },
+        { type: "H", x: -1.25, y: -4.63, z: 0.0 },
+        { type: "H", x: 1.25, y: -4.63, z: 0.0 },
+        { type: "H", x: 3.38, y: -3.40, z: 0.0 },
+        { type: "H", x: 4.63, y: -1.23, z: 0.0 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 0, to: 6, order: 1 },
+        { from: 1, to: 9, order: 1 },
+        { from: 2, to: 12, order: 1 },
+        { from: 3, to: 15, order: 1 },
+        { from: 4, to: 18, order: 1 },
+        { from: 5, to: 21, order: 1 },
+        { from: 6, to: 7, order: 2 },
+        { from: 7, to: 8, order: 1 },
+        { from: 8, to: 9, order: 2 },
+        { from: 9, to: 10, order: 1 },
+        { from: 10, to: 11, order: 2 },
+        { from: 11, to: 12, order: 1 },
+        { from: 12, to: 13, order: 2 },
+        { from: 13, to: 14, order: 1 },
+        { from: 14, to: 15, order: 2 },
+        { from: 15, to: 16, order: 1 },
+        { from: 16, to: 17, order: 2 },
+        { from: 17, to: 18, order: 1 },
+        { from: 18, to: 19, order: 2 },
+        { from: 19, to: 20, order: 1 },
+        { from: 20, to: 21, order: 2 },
+        { from: 21, to: 22, order: 1 },
+        { from: 22, to: 23, order: 2 },
+        { from: 23, to: 6, order: 1 },
+        { from: 7, to: 24, order: 1 },
+        { from: 8, to: 25, order: 1 },
+        { from: 10, to: 26, order: 1 },
+        { from: 11, to: 27, order: 1 },
+        { from: 13, to: 28, order: 1 },
+        { from: 14, to: 29, order: 1 },
+        { from: 16, to: 30, order: 1 },
+        { from: 17, to: 31, order: 1 },
+        { from: 19, to: 32, order: 1 },
+        { from: 20, to: 33, order: 1 },
+        { from: 22, to: 34, order: 1 },
+        { from: 23, to: 35, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C12H9NS_PHENOTHIAZINE",
+    formula: "C12H9NS",
+    name: "フェノチアジン (Phenothiazine)",
+    geometry: "蝶型折れ曲がり三環式複素環骨格 (Cs対称)",
+    signature: "C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,H-1)|C(C-1,C-2,N-1)|C(C-1,C-2,N-1)|C(C-1,C-2,S-1)|C(C-1,C-2,S-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(N-1)|N(C-1,C-1,H-1)|S(C-1,C-1)",
+    desc: "中央の環に窒素と硫黄を向かい合わせに持つ三環式複素環化合物だ。メチレンブルーなどの色素や、現代の神経精神薬理学を切り開いた抗精神病薬クロルプロマジンの親骨格として歴史的価値が高い。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -2.42, y: -1.40, z: 0.35 },
+        { type: "C", x: -3.60, y: -0.70, z: 0.62 },
+        { type: "C", x: -3.60, y: 0.70, z: 0.62 },
+        { type: "C", x: -2.42, y: 1.40, z: 0.35 },
+        { type: "C", x: -1.24, y: 0.70, z: 0.08 },
+        { type: "C", x: -1.24, y: -0.70, z: 0.08 },
+        { type: "C", x: 1.24, y: -0.70, z: 0.08 },
+        { type: "C", x: 2.42, y: -1.40, z: 0.35 },
+        { type: "C", x: 3.60, y: -0.70, z: 0.62 },
+        { type: "C", x: 3.60, y: 0.70, z: 0.62 },
+        { type: "C", x: 2.42, y: 1.40, z: 0.35 },
+        { type: "C", x: 1.24, y: 0.70, z: 0.08 },
+        { type: "N", x: 0.0, y: 1.42, z: -0.22 },
+        { type: "S", x: 0.0, y: -1.62, z: -0.28 },
+        { type: "H", x: -2.42, y: -2.48, z: 0.35 },
+        { type: "H", x: -4.52, y: -1.24, z: 0.84 },
+        { type: "H", x: -4.52, y: 1.24, z: 0.84 },
+        { type: "H", x: -2.42, y: 2.48, z: 0.35 },
+        { type: "H", x: 2.42, y: -2.48, z: 0.35 },
+        { type: "H", x: 4.52, y: -1.24, z: 0.84 },
+        { type: "H", x: 4.52, y: 1.24, z: 0.84 },
+        { type: "H", x: 2.42, y: 2.48, z: 0.35 },
+        { type: "H", x: 0.0, y: 2.42, z: -0.35 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 2 },
+        { from: 1, to: 2, order: 1 },
+        { from: 2, to: 3, order: 2 },
+        { from: 3, to: 4, order: 1 },
+        { from: 4, to: 5, order: 2 },
+        { from: 5, to: 0, order: 1 },
+        { from: 6, to: 11, order: 2 },
+        { from: 6, to: 7, order: 1 },
+        { from: 7, to: 8, order: 2 },
+        { from: 8, to: 9, order: 1 },
+        { from: 9, to: 10, order: 2 },
+        { from: 10, to: 11, order: 1 },
+        { from: 4, to: 12, order: 1 },
+        { from: 11, to: 12, order: 1 },
+        { from: 12, to: 22, order: 1 },
+        { from: 5, to: 13, order: 1 },
+        { from: 6, to: 13, order: 1 },
+        { from: 0, to: 14, order: 1 },
+        { from: 1, to: 15, order: 1 },
+        { from: 2, to: 16, order: 1 },
+        { from: 3, to: 17, order: 1 },
+        { from: 7, to: 18, order: 1 },
+        { from: 8, to: 19, order: 1 },
+        { from: 9, to: 20, order: 1 },
+        { from: 10, to: 21, order: 1 }
+      ]
+    }
+  },
+  {
+    id: "C3H5N3O6_GLYCEROL_TRINITRITE",
+    formula: "C3H5(ONO)3",
+    name: "グリセロール三亜硝酸エステル (Glycerol Trinitrite)",
+    geometry: "三枝分岐亜硝酸エステル骨格 (17原子)",
+    signature: "C(C-1,C-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|C(C-1,H-1,H-1,O-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|H(C-1)|N(O-1,O-2)|N(O-1,O-2)|N(O-1,O-2)|O(C-1,N-1)|O(C-1,N-1)|O(C-1,N-1)|O(N-2)|O(N-2)|O(N-2)",
+    desc: "グリセリン骨格の3つの水酸基すべてが3価の窒素を持つ亜硝酸エステル基（-O-N=O）へ置換された化合物だ。500分子コンプリートのフィナーレを飾る、CHEMSIMの固定価数ルールに完全適合した血管拡張系エステル類縁体である。",
+    model3D: {
+      atoms: [
+        { type: "C", x: -1.32, y: -0.25, z: 0.0 },
+        { type: "C", x: 0.0, y: 0.48, z: 0.0 },
+        { type: "C", x: 1.32, y: -0.25, z: 0.0 },
+        { type: "O", x: -2.42, y: 0.65, z: 0.0 },
+        { type: "O", x: 0.0, y: 1.88, z: 0.25 },
+        { type: "O", x: 2.42, y: 0.65, z: 0.0 },
+        { type: "N", x: -3.68, y: 0.05, z: 0.0 },
+        { type: "N", x: 0.0, y: 2.75, z: -0.82 },
+        { type: "N", x: 3.68, y: 0.05, z: 0.0 },
+        { type: "O", x: -4.62, y: 0.82, z: 0.0 },
+        { type: "O", x: 0.0, y: 3.92, z: -0.58 },
+        { type: "O", x: 4.62, y: 0.82, z: 0.0 },
+        { type: "H", x: -1.42, y: -0.88, z: 0.89 },
+        { type: "H", x: -1.42, y: -0.88, z: -0.89 },
+        { type: "H", x: 0.0, y: 0.25, z: -1.06 },
+        { type: "H", x: 1.42, y: -0.88, z: 0.89 },
+        { type: "H", x: 1.42, y: -0.88, z: -0.89 }
+      ],
+      bonds: [
+        { from: 0, to: 1, order: 1 },
+        { from: 1, to: 2, order: 1 },
+        { from: 0, to: 3, order: 1 },
+        { from: 1, to: 4, order: 1 },
+        { from: 2, to: 5, order: 1 },
+        { from: 3, to: 6, order: 1 },
+        { from: 4, to: 7, order: 1 },
+        { from: 5, to: 8, order: 1 },
+        { from: 6, to: 9, order: 2 },
+        { from: 7, to: 10, order: 2 },
+        { from: 8, to: 11, order: 2 },
+        { from: 0, to: 12, order: 1 },
+        { from: 0, to: 13, order: 1 },
+        { from: 1, to: 14, order: 1 },
+        { from: 2, to: 15, order: 1 },
+        { from: 2, to: 16, order: 1 }
+      ]
+    }
+  },
 
 
 
@@ -14101,8 +18169,19 @@ const signature = atomDescriptors.sort().join("|");
 if (!matchedMolecule) {
     console.log("[CHMISIM] actual signature:", signature);
 
-    const unlistedMol = buildUnlistedMolecule(atoms, bonds, signature);
+  const unlistedMol = buildUnlistedMolecule(atoms, bonds, signature);
     const descText = unlistedMol.desc ? `\n${unlistedMol.desc}` : "";
+    if (unlistedMol.isIsovalentAnalog) {
+      return {
+        status: "STABLE_MATCH",
+        isUnlisted: true,
+        isIsovalentAnalog: true,
+        signature,
+        molecule: unlistedMol,
+        message: `同価置換モデルを同定: [${unlistedMol.formula}] (母体: ${unlistedMol.baseName} [${unlistedMol.baseFormula}] / 置換: ${unlistedMol.swapMapText})${descText}`,
+        atomDiagnostics
+      };
+    }
     return {
       status: "STABLE_MATCH",
       isUnlisted: true,
@@ -14267,6 +18346,76 @@ const stability = analyzeBondStability(atoms, bonds);
     dynamicDesc = `既知アーカイブには未登録だが、全原子の価電子軌道は破綻なく閉殻している。最弱の ${stability.weakestLabel} 結合（${stability.weakestBde} kJ/mol）を起点に反応し得る、自然界の化学空間に潜む名もなき分子だ。`;
   }
 
+const analogMatch = findIsovalentTemplateMatch(atoms, modelBonds);
+  if (analogMatch) {
+    const { templateMol, templateToUserIdx, swapMapText, changedCount } = analogMatch;
+    const tAtoms = templateMol.model3D.atoms;
+    const tBonds = templateMol.model3D.bonds;
+
+    const inheritedCoords = new Array(n);
+    for (let tIdx = 0; tIdx < n; tIdx++) {
+      const uIdx = templateToUserIdx[tIdx];
+      const ta = tAtoms[tIdx];
+      inheritedCoords[uIdx] = { x: ta.x || 0, y: ta.y || 0, z: ta.z || 0 };
+    }
+
+    // 新元素の共有結合半径に合わせて母体の対称性を保ったまま結合長を微調整
+    for (let step = 0; step < 12; step++) {
+      const forces = Array.from({ length: n }, () => ({ x: 0, y: 0, z: 0 }));
+      modelBonds.forEach((b, bIdx) => {
+        const p1 = inheritedCoords[b.from];
+        const p2 = inheritedCoords[b.to];
+        const dx = p2.x - p1.x;
+        const dy = p2.y - p1.y;
+        const dz = p2.z - p1.z;
+        const dist = Math.hypot(dx, dy, dz) || 0.001;
+        const diff = (dist - targetLengths[bIdx]) * 0.18;
+        const fx = (dx / dist) * diff;
+        const fy = (dy / dist) * diff;
+        const fz = (dz / dist) * diff;
+        forces[b.from].x += fx; forces[b.from].y += fy; forces[b.from].z += fz;
+        forces[b.to].x -= fx;   forces[b.to].y -= fy;   forces[b.to].z -= fz;
+      });
+      for (let i = 0; i < n; i++) {
+        inheritedCoords[i].x += forces[i].x;
+        inheritedCoords[i].y += forces[i].y;
+        inheritedCoords[i].z += forces[i].z;
+      }
+    }
+
+    const igx = inheritedCoords.reduce((s, c) => s + c.x, 0) / n;
+    const igy = inheritedCoords.reduce((s, c) => s + c.y, 0) / n;
+    const igz = inheritedCoords.reduce((s, c) => s + c.z, 0) / n;
+    const analogAtoms = atoms.map((a, i) => ({
+      type: a.type,
+      x: Number((inheritedCoords[i].x - igx).toFixed(3)),
+      y: Number((inheritedCoords[i].y - igy).toFixed(3)),
+      z: Number((inheritedCoords[i].z - igz).toFixed(3))
+    }));
+
+    const baseShortName = templateMol.name.split(" (")[0];
+    return {
+      id: `ANALOG_${formula}_${templateMol.id}`,
+      formula,
+      isIsovalentAnalog: true,
+      baseName: baseShortName,
+      baseFormula: templateMol.formula,
+      swapMapText,
+      name: `${baseShortName}型・同価置換体 (${formula})`,
+      geometry: `${templateMol.geometry || "母体継承骨格"} [置換: ${swapMapText}]`,
+      signature,
+      desc: `登録分子「${templateMol.name} (${templateMol.formula})」の結合トポロジーを保ったまま、${changedCount}箇所の原子を同価置換（${swapMapText}）した類縁構造モデルだ。${dynamicDesc}`,
+      model3D: {
+        atoms: analogAtoms,
+        bonds: tBonds.map(tb => ({
+          from: templateToUserIdx[tb.from],
+          to: templateToUserIdx[tb.to],
+          order: tb.order || 1
+        }))
+      }
+    };
+  }
+
   return {
     id: `UNLISTED_${formula}`,
     formula,
@@ -14274,13 +18423,153 @@ const stability = analyzeBondStability(atoms, bonds);
     geometry: stability.hasThreeRing
       ? "動的VSEPR立体展開構造（三員環角度ひずみ内在）"
       : "動的VSEPR立体自動展開構造",
-   signature,
+    signature,
     desc: `${dynamicDesc} ${stability.nextStepHint}`,
     model3D: {
       atoms: modelAtoms,
       bonds: modelBonds
     }
   };
+}
+
+// 結合トポロジーと原子価の一致から最適な母体分子と元素対応マップを探索
+function findIsovalentTemplateMatch(userAtoms, userModelBonds) {
+  if (typeof MOLECULE_DB === "undefined" || !Array.isArray(MOLECULE_DB)) return null;
+  const n = userAtoms.length;
+  const m = userModelBonds.length;
+
+  const getValence = type => (ELEMENTS[type] ? ELEMENTS[type].valence : 0);
+
+  const buildValenceSig = (atomList, bondList) => {
+    const adj = Array.from({ length: atomList.length }, () => []);
+    bondList.forEach(b => {
+      const ord = b.order || 1;
+      const vFrom = getValence(atomList[b.from].type);
+      const vTo = getValence(atomList[b.to].type);
+      adj[b.from].push(`V${vTo}-${ord}`);
+      adj[b.to].push(`V${vFrom}-${ord}`);
+    });
+    return atomList
+      .map((a, idx) => `V${getValence(a.type)}(${adj[idx].sort().join(",")})`)
+      .sort()
+      .join("|");
+  };
+
+  const userValSig = buildValenceSig(userAtoms, userModelBonds);
+
+  const uAdj = Array.from({ length: n }, () => new Map());
+  const uNodeKey = new Array(n);
+  userModelBonds.forEach(b => {
+    const ord = b.order || 1;
+    uAdj[b.from].set(b.to, ord);
+    uAdj[b.to].set(b.from, ord);
+  });
+  for (let i = 0; i < n; i++) {
+    const degOrders = Array.from(uAdj[i].values()).sort().join(",");
+    uNodeKey[i] = `${getValence(userAtoms[i].type)}:${uAdj[i].size}:${degOrders}`;
+  }
+
+  let bestResult = null;
+
+  for (let dbIdx = 0; dbIdx < MOLECULE_DB.length; dbIdx++) {
+    const mol = MOLECULE_DB[dbIdx];
+    if (!mol.model3D || !Array.isArray(mol.model3D.atoms) || !Array.isArray(mol.model3D.bonds)) continue;
+    const tAtoms = mol.model3D.atoms;
+    const tBonds = mol.model3D.bonds;
+    if (tAtoms.length !== n || tBonds.length !== m) continue;
+    if (buildValenceSig(tAtoms, tBonds) !== userValSig) continue;
+
+    const tAdj = Array.from({ length: n }, () => new Map());
+    const tNodeKey = new Array(n);
+    tBonds.forEach(b => {
+      const ord = b.order || 1;
+      tAdj[b.from].set(b.to, ord);
+      tAdj[b.to].set(b.from, ord);
+    });
+    for (let i = 0; i < n; i++) {
+      const degOrders = Array.from(tAdj[i].values()).sort().join(",");
+      tNodeKey[i] = `${getValence(tAtoms[i].type)}:${tAdj[i].size}:${degOrders}`;
+    }
+
+    // 候補数が少ない頂点から探索順序を決定
+    const order = Array.from({ length: n }, (_, i) => i).sort((a, b) => tAdj[b].size - tAdj[a].size);
+    const mapping = new Array(n).fill(-1);
+    const usedU = new Array(n).fill(false);
+    let bestLocalMap = null;
+    let bestLocalDiff = Infinity;
+    let steps = 0;
+
+    const dfs = (pos, diffSoFar) => {
+      if (++steps > 4000) return;
+      if (diffSoFar >= bestLocalDiff) return;
+      if (pos === n) {
+        bestLocalDiff = diffSoFar;
+        bestLocalMap = mapping.slice();
+        return;
+      }
+      const tIdx = order[pos];
+      // 同一元素を優先して試行し、最小置換マップを素早く見つける
+      const candidates = [];
+      for (let uIdx = 0; uIdx < n; uIdx++) {
+        if (usedU[uIdx] || tNodeKey[tIdx] !== uNodeKey[uIdx]) continue;
+        let ok = true;
+        for (const [tNbr, reqOrd] of tAdj[tIdx].entries()) {
+          const mappedUNbr = mapping[tNbr];
+          if (mappedUNbr !== -1 && uAdj[uIdx].get(mappedUNbr) !== reqOrd) {
+            ok = false;
+            break;
+          }
+        }
+        if (ok) candidates.push(uIdx);
+      }
+      candidates.sort((a, b) => {
+        const sameA = userAtoms[a].type === tAtoms[tIdx].type ? 0 : 1;
+        const sameB = userAtoms[b].type === tAtoms[tIdx].type ? 0 : 1;
+        return sameA - sameB;
+      });
+
+      for (const uIdx of candidates) {
+        mapping[tIdx] = uIdx;
+        usedU[uIdx] = true;
+        const addDiff = userAtoms[uIdx].type === tAtoms[tIdx].type ? 0 : 1;
+        dfs(pos + 1, diffSoFar + addDiff);
+        usedU[uIdx] = false;
+        mapping[tIdx] = -1;
+        if (bestLocalDiff === 1) return;
+      }
+    };
+
+    dfs(0, 0);
+
+    if (bestLocalMap && bestLocalDiff > 0) {
+      const pairCounts = new Map();
+      for (let tIdx = 0; tIdx < n; tIdx++) {
+        const fromEl = tAtoms[tIdx].type;
+        const toEl = userAtoms[bestLocalMap[tIdx]].type;
+        if (fromEl !== toEl) {
+          const key = `${fromEl}→${toEl}`;
+          pairCounts.set(key, (pairCounts.get(key) || 0) + 1);
+        }
+      }
+      const distinctPairCount = pairCounts.size;
+      const score = bestLocalDiff * 10 + distinctPairCount;
+      if (!bestResult || score < bestResult.score) {
+        const swapMapText = Array.from(pairCounts.entries())
+          .map(([k, cnt]) => (cnt > 1 ? `${k}×${cnt}` : k))
+          .join(", ");
+        bestResult = {
+          score,
+          templateMol: mol,
+          templateToUserIdx: bestLocalMap,
+          swapMapText,
+          changedCount: bestLocalDiff
+        };
+        if (bestLocalDiff === 1) break;
+      }
+    }
+  }
+
+  return bestResult;
 }
 
 // 分子内の最弱結合（ボトルネック）・最強結合・環ひずみ・熱的安定度ランクを解析
@@ -15903,10 +20192,19 @@ if (countEl) countEl.textContent = `原子数: ${chemState.atoms.length} / ${CHE
     }
   }
 
-  if (!res) return;
+ if (!res) return;
   if (badgeEl) {
-    badgeEl.textContent = res.status;
-    badgeEl.className = res.status;
+    if (res.isIsovalentAnalog) {
+      badgeEl.textContent = "ISOVALENT_ANALOG";
+      badgeEl.className = res.status;
+      badgeEl.style.background = "#0284c7";
+      badgeEl.style.color = "#f0f9ff";
+    } else {
+      badgeEl.textContent = res.status;
+      badgeEl.className = res.status;
+      badgeEl.style.background = "";
+      badgeEl.style.color = "";
+    }
   }
   if (msgEl) msgEl.textContent = res.message;
 
@@ -16300,14 +20598,64 @@ function ensureQuantumInspectorHUD() {
   startQuantumCloudLoop();
 }
 
+function formatShellsWithCap(shellsStr) {
+  if (!shellsStr || typeof shellsStr !== "string") return shellsStr || "";
+  const shellOrder = { K: 1, L: 2, M: 3, N: 4, O: 5, P: 6 };
+  return shellsStr
+    .split(",")
+    .map((part) => {
+      const m = part.trim().match(/^([KLMNOP])\s*:\s*(\d+)$/i);
+      if (!m) return part.trim();
+      const shell = m[1].toUpperCase();
+      const count = Number(m[2]);
+      const n = shellOrder[shell];
+      const maxCap = n ? 2 * n * n : null;
+      return maxCap ? `${shell}:${count}/${maxCap}` : `${shell}:${count}`;
+    })
+    .join(", ");
+}
+
 function updateQuantumInspectorUI() {
   ensureQuantumInspectorHUD();
   const hud = document.getElementById("quantum-inspector-hud");
   if (!hud) return;
 
-  hud.style.display = chemState.inspector.visible ? "block" : "none";
+ hud.style.display = chemState.inspector.visible ? "block" : "none";
   if (!chemState.inspector.visible) return;
 
+if (!hud._pcStyle) {
+    hud._pcStyle = {
+      left: hud.style.left,
+      right: hud.style.right,
+      top: hud.style.top,
+      width: hud.style.width,
+      maxWidth: hud.style.maxWidth,
+      maxHeight: hud.style.maxHeight,
+      overflowY: hud.style.overflowY,
+      overflowX: hud.style.overflowX,
+      padding: hud.style.padding,
+      fontSize: hud.style.fontSize,
+      lineHeight: hud.style.lineHeight
+    };
+  }
+
+  const isCompact = window.innerWidth <= 600;
+  hud.style.boxSizing = "border-box";
+  if (isCompact) {
+    hud.style.left = "6px";
+    hud.style.right = "6px";
+    hud.style.top = "6px";
+    hud.style.width = "calc(100% - 12px)";
+    hud.style.maxWidth = "calc(100% - 12px)";
+    hud.style.maxHeight = "52%";
+    hud.style.overflowY = "auto";
+    hud.style.overflowX = "hidden";
+    hud.style.padding = "6px 8px";
+    hud.style.fontSize = "10px";
+    hud.style.lineHeight = "1.3";
+  } else {
+    Object.assign(hud.style, hud._pcStyle);
+  }
   let targetAtom = chemState.atoms.find(a => a.id === chemState.inspector.targetAtomId);
   if (!targetAtom && chemState.atoms.length > 0) {
     targetAtom = chemState.atoms[0];
@@ -16364,7 +20712,7 @@ if (deepEl) {
         </div>
         <div style="color:#22d3ee; font-weight:bold; margin:4px 0 2px;">[PHYSICAL CONSTANTS]</div>
         <div style="display:flex; flex-direction:column; gap:2px; font-size:10.5px; color:#cbd5e1;">
-          <div>MASS  : ${q.spec.atomicMass} | SHELLS: ${q.spec.shells}</div>
+        <div>MASS  : ${q.spec.atomicMass} | SHELLS: ${formatShellsWithCap(q.spec.shells)}</div>
           <div>RADIUS: Cov ${q.spec.covalentRadius}pm / VdW ${q.spec.vdwRadius}pm</div>
           <div>EN    : Pauling ${q.spec.paulingEN.toFixed(2)} / Mulliken ${q.spec.mullikenEN}</div>
           <div>ION/AF: IE ${q.spec.ionizationEnergy} / EA ${q.spec.electronAffinity} kJ</div>
@@ -17041,6 +21389,11 @@ function resizeAllCanvases() {
   render3DViewer();
 }
 
+
+// 図鑑
+
+
+
 function initMoleculeGallery() {
   if (window.__chemGalleryInitialized) return;
   window.__chemGalleryInitialized = true;
@@ -17137,13 +21490,21 @@ const syncGalleryToggleActive = (isOpen) => {
     const grid = document.createElement("div");
     grid.className = "gallery-grid";
 
+const METAL_SET = new Set(["Li", "Na", "K", "Mg", "Ca", "Al", "Ti", "Fe", "Ni", "Cu", "Zn", "Ag", "Au"]);
+
     MOLECULE_DB.forEach(mol => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "gallery-btn";
       btn.title = `${mol.name} (${mol.formula})`;
 
-      const nameSpan = document.createElement("span");
+      const mAtoms = (mol.model3D && Array.isArray(mol.model3D.atoms)) ? mol.model3D.atoms : [];
+      const mBonds = (mol.model3D && Array.isArray(mol.model3D.bonds)) ? mol.model3D.bonds : [];
+      const atomCount = mAtoms.length;
+      const bondCount = mBonds.length;
+      const ringCount = atomCount > 0 ? Math.max(0, bondCount - atomCount + 1) : 0;
+
+    const nameSpan = document.createElement("span");
       nameSpan.className = "g-name";
       nameSpan.textContent = mol.name.split(" (")[0];
 
@@ -17153,6 +21514,8 @@ const syncGalleryToggleActive = (isOpen) => {
 
       btn.appendChild(nameSpan);
       btn.appendChild(formulaSpan);
+
+
 
       btn.addEventListener("click", () => {
         if (chemState.drill.active) {
@@ -17216,11 +21579,18 @@ const syncGalleryToggleActive = (isOpen) => {
         chemState.nextAtomId = chemState.atoms.length + 1;
         chemState.nextBondId = chemState.bonds.length + 1;
         chemState.inspector.targetAtomId = chemState.atoms[0] ? chemState.atoms[0].id : null;
-        chemState.history.length = 0;
+      chemState.history.length = 0;
         chemState.isEraseMode = false;
 
-     modal.classList.remove("open");
-        syncGalleryToggleActive(false);
+        grid.querySelectorAll(".gallery-btn.is-selected").forEach(el => {
+          el.classList.remove("is-selected");
+          el.style.borderColor = "";
+          el.style.boxShadow = "";
+        });
+        btn.classList.add("is-selected");
+        btn.style.borderColor = "#38bdf8";
+        btn.style.boxShadow = "0 0 0 1px #38bdf8 inset";
+
         refreshSimulation();
       });
 
@@ -17229,6 +21599,20 @@ const syncGalleryToggleActive = (isOpen) => {
       btn.dataset.atoms = String((mol.model3D && Array.isArray(mol.model3D.atoms)) ? mol.model3D.atoms.length : 0);
       const enMatch = String(mol.name || "").match(/\(([^)]+)\)\s*$/);
       btn.dataset.alpha = (enMatch ? enMatch[1] : String(mol.name || "")).trim().toLowerCase();
+    const atomTypes = new Set(mAtoms.map(a => a.type));
+      const hasMetal = Array.from(atomTypes).some(t => METAL_SET.has(t));
+      const hasCarbon = atomTypes.has("C");
+      const rawText = `${mol.name || ""} ${mol.geometry || ""} ${mol.desc || ""}`;
+      const isGem = /宝石|鉱物|水晶|クォーツ|ガーネット|トパーズ|スピネル|ヒスイ|翡翠|長石|石英|誕生石|ペリドット|カイヤナイト|スフェーン|マラカイト|アズライト|ダンビュライト|クリソコラ|ウィレマイト|ペロブスカイト|クンツァイト|ダイオプサイド|モアッサナイト|ズルタナイト/.test(rawText);
+
+      const cats = ["all"];
+      if (atomCount >= 12) cats.push("large");
+      if (isGem) cats.push("gem");
+      if (ringCount >= 1) cats.push("ring");
+      if (hasCarbon && !isGem) cats.push("organic");
+      if (hasMetal) cats.push("metal");
+      btn.dataset.categories = cats.join(" ");
+
       btn.dataset.searchText = [
         mol.id,
         mol.formula,
@@ -17255,23 +21639,66 @@ const syncGalleryToggleActive = (isOpen) => {
     const hitCountSpan = document.createElement("span");
     hitCountSpan.style.cssText = "color:#94a3b8; font-size:10.5px; white-space:nowrap;";
 
+ let activeCategory = "all";
+    const filterRow = document.createElement("div");
+    filterRow.style.cssText = "display:flex; align-items:center; gap:4px; margin-top:5px; overflow-x:auto; flex-shrink:0; padding-bottom:2px;";
+
+    const filterDefs = [
+      { key: "all", label: "すべて" },
+      { key: "large", label: "大型(12+)" },
+      { key: "gem", label: "宝石・鉱物" },
+      { key: "ring", label: "環・ケージ" },
+      { key: "organic", label: "有機" },
+      { key: "metal", label: "金属・錯体" }
+    ];
+
+    const filterBtns = [];
+    const syncFilterChipStyles = () => {
+      filterBtns.forEach(({ key, el }) => {
+        const isActive = key === activeCategory;
+        el.style.background = isActive ? "#0284c7" : "#1e293b";
+        el.style.borderColor = isActive ? "#38bdf8" : "#475569";
+        el.style.color = isActive ? "#ffffff" : "#cbd5e1";
+      });
+    };
+
     const allBtns = Array.from(grid.children);
     const applyGalleryFilter = () => {
       const q = searchInput.value.trim().toLowerCase();
       const tokens = q ? q.split(/\s+/) : [];
       let matchedCount = 0;
       allBtns.forEach(btn => {
+        const cats = (btn.dataset.categories || "").split(" ");
+        const catOk = activeCategory === "all" || cats.includes(activeCategory);
         const hay = btn.dataset.searchText || "";
-        const isMatch = tokens.every(tok => hay.includes(tok));
+        const textOk = tokens.every(tok => hay.includes(tok));
+        const isMatch = catOk && textOk;
         btn.style.display = isMatch ? "" : "none";
         if (isMatch) matchedCount++;
       });
-      hitCountSpan.textContent = q ? `${matchedCount} / ${allBtns.length}件` : `全${allBtns.length}件`;
+      hitCountSpan.textContent = (q || activeCategory !== "all") ? `${matchedCount} / ${allBtns.length}件` : `全${allBtns.length}件`;
     };
+
+    filterDefs.forEach(def => {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.textContent = def.label;
+      chip.style.cssText = "padding:3px 8px; border-radius:999px; border:1px solid #475569; font-size:10px; font-weight:bold; cursor:pointer; white-space:nowrap; flex-shrink:0;";
+      chip.addEventListener("click", () => {
+        activeCategory = def.key;
+        syncFilterChipStyles();
+        applyGalleryFilter();
+      });
+      filterBtns.push({ key: def.key, el: chip });
+      filterRow.appendChild(chip);
+    });
+    syncFilterChipStyles();
 
     searchInput.addEventListener("input", applyGalleryFilter);
     clearSearchBtn.addEventListener("click", () => {
       searchInput.value = "";
+      activeCategory = "all";
+      syncFilterChipStyles();
       applyGalleryFilter();
       searchInput.focus();
     });
@@ -17281,6 +21708,7 @@ const syncGalleryToggleActive = (isOpen) => {
     searchRow.appendChild(clearSearchBtn);
     searchRow.appendChild(hitCountSpan);
     modal.appendChild(searchRow);
+    modal.appendChild(filterRow);
 
     let sortModeIndex = 0;
     const sortModes = [
@@ -17289,12 +21717,16 @@ const syncGalleryToggleActive = (isOpen) => {
         compare: (a, b) => Number(a.dataset.origIdx) - Number(b.dataset.origIdx)
       },
       {
-        label: "並替: 英名順 (A-Z)",
-        compare: (a, b) => a.dataset.alpha.localeCompare(b.dataset.alpha, "en") || (Number(a.dataset.origIdx) - Number(b.dataset.origIdx))
+        label: "並替: 原子数 (多い順)",
+        compare: (a, b) => (Number(b.dataset.atoms) - Number(a.dataset.atoms)) || (Number(a.dataset.origIdx) - Number(b.dataset.origIdx))
       },
       {
-        label: "並替: 原子数順",
+        label: "並替: 原子数 (少ない順)",
         compare: (a, b) => (Number(a.dataset.atoms) - Number(b.dataset.atoms)) || (Number(a.dataset.origIdx) - Number(b.dataset.origIdx))
+      },
+      {
+        label: "並替: 英名順 (A-Z)",
+        compare: (a, b) => a.dataset.alpha.localeCompare(b.dataset.alpha, "en") || (Number(a.dataset.origIdx) - Number(b.dataset.origIdx))
       },
       {
         label: "並替: 分子式順",
@@ -17347,6 +21779,10 @@ const syncGalleryToggleActive = (isOpen) => {
     }
   }, true);
 }
+
+//図鑑ここまで
+
+
 
 function initWheelZoom2D() {
   if (window.__chemWheelZoomInitialized) return;
@@ -17529,18 +21965,18 @@ function initApp() {
 const devLogs = [
 
 
-  {
-    tag: "",
-    date: "",
-    title: "",
+ {
+    tag: "v1.0.0",
+    date: "2026-12-04",
+    title: "CHEMSIM v1完全達成（全400分子）＆ 3SIM統合ポータル設計完了",
     details: [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "【次回実装予定】"
+      "鉱物・宝石パック（374〜400番：全27分子）を5バッチ構成で実装し、目標の25元素・400分子を達成",
+      "水晶・ペリドット・スピネル・トパーズ・ヒスイ・長石類に加え、20原子対称ケージのガーネット2種を収録",
+      "新規追加した全27分子について、3Dビューアでの人力描画確認・認識チェックを完了",
+      "量子インスペクターの電子殻表示に2n^2の最大収容数表記（K:2/2, L:8/8, M:1/18 等）を自動付与する機能を追加",
+      "3D N-body Simulation / BBSIM2 / CHEMSIMの3層スケールを束ねるダーク・コンソール型統合ポータル（index.html）を構築",
+      "3リポジトリのクリーンURL反映および各SIMのスペック表記（N-body天体数上限なし / CHEMSIM 400分子等）を確定",
+      "【次回実装予定】新規リポジトリ（parioetlaforet-arch.github.io）への統合ポータル公開、実機遷移確認、およびポータル帰還導線・サムネイル強化の検討"
     ]
   },
 
